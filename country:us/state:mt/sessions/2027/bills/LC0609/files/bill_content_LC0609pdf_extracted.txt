@@ -1,0 +1,49 @@
+Title: 
+Official Title: 
+Source: versions - LC0609.pdf
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+70th Legislature 2027 LC0609.1
+1 _____________ BILL NO. _____________
+2 INTRODUCED BY _________________________________________________
+3 BY REQUEST OF THE STATE AUDITOR
+4
+5 A BILL FOR AN ACT ENTITLED: “AN ACT REVISING AWARDS OF RESTITUTION FOR CIVIL OR
+6 ADMINISTRATIVE INSURANCE FRAUD RELATING TO THIRD PARTIES; APPLYING RESTITUTION TO
+7 INSURANCE FRAUD IN WHICH INSURANCE IS ACQUIRED AFTER THE LOSS OCCURS; PROVIDING
+8 DEFINITIONS; AND AMENDING SECTION 33-1-1211, MCA.”
+9
+10 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF MONTANA:
+11
+12 Section 1. Section 33-1-1211, MCA, is amended to read:
+13 "33-1-1211. Administrative or civil penalties -- restitution for insurance fraud to third parties.
+14 (1) If, after a hearing conducted under 33-1-701, the commissioner determines that a person has committed
+15 administrative or civil insurance fraud, the commissioner may:
+16 (a) impose any penalty provided for in 33-1-317; or
+17 (b) require the person to pay the costs of the proceeding.
+18 (2) In addition to any other penalties, the commissioner shall may require a person who commits
+19 administrative or civil insurance fraud to make restitution to:
+20 (a) to make restitution to the insurer or to any other person for all financial loss sustained as a
+21 result of the insurance fraud; or
+22 (b) to make restitution to a third party if:
+23 (i) the person was required by law or a contract to procure insurance that would cover the loss
+24 incurred by the third party;
+25 (ii) the fraud relates to the person's acquiring, or attempting to acquire, insurance to cover a loss
+26 after the loss occurs; and
+27 (iii) the third party suffers a financial loss that would have been covered by the insurance.
+28 (3) A person awarded restitution under this section or their indemnitor may file a summary
+- 1 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0609.1
+1 proceeding in district court to enforce a final order issued by the commissioner as a judgment against a person
+2 found to have committed insurance fraud.
+3 (4) (a) For the purposes of subsection (2)(a), the term "restitution" means the full financial loss
+4 sustained as a result of the insurance fraud.
+5 (b) For the purposes of subsection (2)(b), the term "restitution" means the amount the insurance
+6 policy would have paid to cover the loss based on the minimum amount of coverage provided for in the
+7 applicable law or contract."
+8 - END -
+- 2 - Authorized Print Version – ****
