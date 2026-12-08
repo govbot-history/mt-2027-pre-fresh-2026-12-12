@@ -1,0 +1,201 @@
+Title: 
+Official Title: 
+Source: versions - LC0556.pdf
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+70th Legislature 2027 LC 0556
+1 _____________ BILL NO. _____________
+2 INTRODUCED BY _________________________________________________
+(Primary Sponsor)
+3 BY REQUEST OF THE SCHOOL FUNDING INTERIM COMMISSION
+4
+5 A BILL FOR AN ACT ENTITLED: “AN ACT REVISING EDUCATION LAWS RELATED TO STATE SUPPORT
+6 FOR CURRICULUM AND INSTRUCTION; CREATING A PROCESS THROUGH WHICH HIGH QUALITY
+7 INSTRUCTIONAL MATERIALS ARE IDENTIFIED AS PART OF THE CONTENT STANDARD REVISION
+8 PROCESS; REQUIRING THE SUPERINTENDENT OF PUBLIC INSTRUCTION, CONTINGENT ON
+9 APPROPRIATION FROM THE LEGISLATURE, TO PROVIDE REDUCED-COST ACCESS TO
+10 INSTRUCTIONAL MATERIALS AND CURRICULUM-ALIGNED PROFESSIONAL DEVELOPMENT FOR
+11 SCHOOL DISTRICTS THAT CHOOSE TO ADOPT HIGH-QUALITY INSTRUCTIONAL MATERIALS;
+12 PROVIDING DEFINITIONS; PROVIDING AN APPROPRIATION; AMENDING SECTIONS 20-7-101, 20-7-113,
+13 AND 20-7-114, MCA; AND PROVIDING AN EFFECTIVE DATE.”
+14
+15 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF MONTANA:
+16
+17 NEW SECTION. Section 1. High-quality instructional materials. (1) When developing
+18 recommendations for new or revised content and performance standards under 20-7-101, the superintendent of
+19 public instruction, utilizing the applicable negotiated rulemaking committee, shall develop recommendations and
+20 cost estimates for high-quality instructional materials aligned with the content and performance standards as
+21 described in this section.
+22 (2) The intent of this section is to:
+23 (a) ensure the availability of high-quality instructional materials to school districts in the most cost-
+24 efficient manner, while respecting the supervision and control of schools in each district by elected boards of
+25 trustees;
+26 (b) support the implementation of high-quality instructional materials, including professional
+27 development for teachers and instructional leaders in a district;
+28 (c) enhance opportunities for teacher collaboration within and between schools and districts
+- 1 - LC 556
+
+70th Legislature 2027 LC 0556
+1 across the state;
+2 (d) reduce the amount of time teachers spend on developing instructional materials;
+3 (e) enable partnerships with parents in supporting effective learning for their children with
+4 transparent curricula; and
+5 (f) put Montana on par with other high-performing education systems.
+6 (3) The recommendations and cost estimates under subsection (1) must:
+7 (a) identify no fewer than three and no more than five sets of HIGH-QUALITY INSTRUCTIONAL
+8 MATERIALS for a set of content and performance standards;
+9 (b) be developed during the negotiated rulemaking process with the support of the external
+10 consultant; and
+11 (c) include cost estimates for providing access to each set of HIGH-QUALITY INSTRUCTIONAL
+12 MATERIALS based on various percentages of adoption by school districts for the appropriate grade levels. The
+13 percentages must be in 10% increments and based on the number of students, ranging from 10% of the total
+14 statewide enrollment for the appropriate grade levels to 100% of the total statewide enrollment. The cost
+15 estimates must also include the provision of curriculum-aligned professional development for teachers and
+16 instructional leaders in implementing the HIGH-QUALITY INSTRUCTIONAL MATERIALS.
+17 (4) For the purposes of this part, the following definitions apply:
+18 (a) "External consultant" means an individual or organization that:
+19 (i) possesses deep expertise with HIGH-QUALITY INSTRUCTIONAL MATERIALS and experience in
+20 supporting broad and effective implementation of HIGH-QUALITY INSTRUCTIONAL MATERIALS as part of multidistrict
+21 initiatives;
+22 (ii) does not receive financial support from publishers of HIGH-QUALITY INSTRUCTIONAL MATERIALS;
+23 and
+24 (iii) is approved by the board of public education on THE recommendation of the superintendent of
+25 public instruction to support the selection and implementation of HIGH-QUALITY INSTRUCTIONAL MATERIALS. The
+26 superintendent shall provide this recommendation to the board at the time the superintendent requests board
+27 approval to begin the content standard revision process.
+28 (b) "High-quality instructional materials" means systematic, knowledge-building materials used for
+- 2 - LC 556
+
+70th Legislature 2027 LC 0556
+1 pupil instruction by a teacher that:
+2 (i) align with, or can be readily adapted to align with, the content and performance standards
+3 adopted by the board of public education in exercising its general supervision over the public school system;
+4 (ii) are designed for, or easily adaptable to, proficiency-based learning as defined in 20-7-1601;
+5 (iii) include:
+6 (A) support for implementation at the district, school, and classroom level; and
+7 (B) initial and ongoing professional development for teachers and instructional leaders; and
+8 (iv) are recommended by the superintendent of public instruction as described in this section.
+9 (c) "Instructional leaders" means instructional coaches, school principals, and district
+10 administrators with a role in supporting instruction and curriculum implementation.
+11
+12 Section 2. Section 20-7-101, MCA, is amended to read:
+13 "20-7-101. Accreditation standards -- process for adoption. (1) (a) Accreditation standards, as
+14 defined in 20-1-101, for all schools must be adopted by the board of public education upon the
+15 recommendations of the superintendent of public instruction. The superintendent shall develop
+16 recommendations in accordance with subsection (2). For an accreditation standard that requires
+17 implementation by school districts, the recommendations presented to the board must include an economic
+18 impact statement, as described in 2-4-405, prepared in consultation with the negotiated rulemaking committee
+19 under subsection (2).
+20 (b) (i) For accreditation standards addressing academic requirements, program area standards, or
+21 content and performance standards, the economic impact statement under subsection (1)(a) must include an
+22 analysis of the ability of school districts to implement the standard within existing resources, including time. The
+23 intent of this subsection (1)(b) is to ensure that school districts have the capacity to adhere to required
+24 accreditation standards within a basic system of free quality public elementary and secondary schools.
+25 (ii) For accreditation standards addressing content and performance standards, the economic
+26 impact statement must include recommendations and cost estimates for high-quality instructional materials
+27 pursuant to [section 1].
+28 (2) The accreditation standards recommended by the superintendent of public instruction must be
+- 3 - LC 556
+
+70th Legislature 2027 LC 0556
+1 developed through the negotiated rulemaking process under Title 2, chapter 5, part 1. The superintendent may
+2 form a negotiated rulemaking committee for accreditation standards to consider multiple proposals. The
+3 negotiated rulemaking committee may not exist for longer than 2 years. The committee must represent the
+4 diverse circumstances of schools of all sizes across the state and must include representatives from the
+5 following groups:
+6 (a) school district trustees;
+7 (b) school administrators;
+8 (c) teachers;
+9 (d) school business officials;
+10 (e) parents;
+11 (f) taxpayers; and
+12 (g) for content and performance standard revisions, representatives of Montana Indian tribes, as
+13 required under 20-1-503.
+14 (3) Prior to adoption or amendment of any accreditation standard, the board shall submit each
+15 proposal, including the economic impact statement required under subsection (1), to:
+16 (a) during a regular legislative session, the joint appropriations subcommittee on education; or
+17 (b) during the legislative interim, the education interim budget committee established in 5-12-501,
+18 for review at least 1 month in advance of a scheduled committee meeting.
+19 (4) Unless the expenditures by school districts required under the proposal are determined by the
+20 appropriate committee under subsection (3) to be insubstantial expenditures that can be readily absorbed into
+21 the budgets of existing district programs, the board may not implement the standard until July 1 following:
+22 (a) under subsection (3)(a), the current legislative session; or
+23 (b) under subsection (3)(b), the next regular legislative session and shall request the
+24 superintendent of public instruction include a request in the superintendent's budget that the same legislature
+25 fund implementation of the proposed standard.
+26 (5) The provisions of this section may not be construed to reduce or limit the authority of the
+27 education interim committee to review administrative rules, including accreditation standards, within its
+28 jurisdiction pursuant to 5-5-215.
+- 4 - LC 556
+
+70th Legislature 2027 LC 0556
+1 (6) Standards for the retention of school records must be as provided in 20-1-212."
+2
+3 Section 3. Section 20-7-113, MCA, is amended to read:
+4 "20-7-113. Maintenance of curriculum guide file and publishing curriculum guides by
+5 superintendent of public instruction -- access and support for adoption of high-quality instructional
+6 materials. (1) The superintendent of public instruction shall collect and maintain a file of curriculum guides to
+7 be made available to districts for the use of schools in planning courses of instruction. The superintendent may
+8 prepare, publish, and distribute curriculum guides for the use of schools in planning courses of instruction. The
+9 superintendent may solicit the assistance of educators and other qualified persons in the preparation of
+10 curriculum guides.
+11 (2) (a) Contingent on appropriation from the legislature, the superintendent of public instruction
+12 shall, after surveying interest and preference from school districts, ensure reduced-cost access for school
+13 districts to high-quality instructional materials and associated professional development of up to three of the
+14 high-quality instructional materials recommended under [section 1] and in a manner that provides ongoing cost
+15 savings for participating school districts, if possible.
+16 (b) A school district that is provided subsidized access to and adopts high-quality instructional
+17 materials under subsection (2)(a) shall use pupil-instruction-related days as necessary to ensure curriculum-
+18 aligned professional development for teachers and instructional leaders, coordinated by the office of public
+19 instruction in collaboration with the external consultant under [section 1] for the applicable grade levels and
+20 content areas utilizing the high-quality instructional materials for the first 2 years following adoption.
+21 (c) School districts are encouraged to work with neighboring school districts in selecting the same
+22 high-quality instructional materials, especially if students frequently transfer between districts, to foster greater
+23 collaboration among teachers and greater instructional consistency and continuity for students and families.
+24 (3) In implementing this section, the superintendent may:
+25 (a) collaborate with the Montana digital academy; and
+26 (b) partner with entities that provide curriculum support and curriculum-aligned professional
+27 development."
+28
+- 5 - LC 556
+
+70th Legislature 2027 LC 0556
+1 Section 4. Section 20-7-114, MCA, is amended to read:
+2 "20-7-114. Instructional assistance by superintendent of public instruction -- support and
+3 professional development following adoption of high-quality instructional materials. (1) The
+4 superintendent of public instruction shall, at the request of the district or county superintendent, assist the
+5 schools with the planning, implementation, operation, and evaluation of instruction through inservice training
+6 and individual consultation.
+7 (2) Contingent on appropriation from the legislature, and in coordination with the external
+8 consultant under [section 1], the superintendent of public instruction shall:
+9 (a) ensure reduced-cost, curriculum-based professional learning for teachers and instructional
+10 leaders in districts adopting high-quality instructional materials under 20-7-113(2); and
+11 (b) monitor student achievement in districts adopting high-quality instructional materials through
+12 the statewide K-12 data system.
+13 (3) In implementing this section, the superintendent may:
+14 (a) collaborate with the Montana digital academy; and
+15 (b) partner with entities that provide curriculum support and curriculum-aligned professional
+16 development."
+17
+18 NEW SECTION. Section 5. Appropriation. There is appropriated $5 million from the general fund to
+19 the office of public instruction for the biennium beginning July 1, 2027. The money must be spent in providing
+20 support to school districts in the implementation of the revised English language arts content standards adopted
+21 by the board of public education that are effective July 1, 2027, to support school districts in the adoption of
+22 HIGH-QUALITY INSTRUCTIONAL MATERIALS for English language arts in the manner described in [this act]. In
+23 identifying HIGH-QUALITY INSTRUCTIONAL MATERIALS aligned with the revised standards, the superintendent of
+24 public instruction may reform the negotiated rulemaking committee that developed the recommendations for the
+25 revised English language arts content standards or identify HIGH-QUALITY INSTRUCTIONAL MATERIALS in another
+26 collaborative manner with the assistance of an external consultant.
+27
+28 NEW SECTION. Section 6. Codification instruction. [Section 1] is intended to be codified as an
+- 6 - LC 556
+
+70th Legislature 2027 LC 0556
+1 integral part of Title 20, chapter 7, part 1, and the provisions of Title 20, chapter 7, part 1, apply to [section 1].
+2
+3 NEW SECTION. Section 7. Effective date. [This act] is effective July 1, 2027.
+4 - END -
+- 7 - LC 556
