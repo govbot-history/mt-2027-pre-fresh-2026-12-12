@@ -1,13 +1,15 @@
 {
   "legislative_session": "2027",
   "identifier": "LC1698",
-  "title": "Revise charges for county-owned water systems",
+  "title": "Authorize charge for services from county-owned water or sewer system",
   "from_organization": "~{\"classification\": \"legislature\"}",
   "classification": [
     "bill"
   ],
   "subject": [
+    "Counties",
     "Local Government",
+    "Utilities",
     "Water"
   ],
   "abstracts": [],
@@ -26,6 +28,16 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-11-28T06:43:36Z"
+      }
+    },
+    {
+      "description": "(LC) Draft in Legal Review",
+      "date": "2026-12-07T16:26:56+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-08T01:42:05Z"
       }
     }
   ],
@@ -51,7 +63,7 @@
     "division_id": "ocd-division/country:us/state:mt"
   },
   "_processing": {
-    "logs_latest_update": "2026-11-28T06:43:36Z",
+    "logs_latest_update": "2026-12-08T01:42:05Z",
     "text_extraction_latest_update": "2026-12-07T21:13:39.106938Z"
   }
 }

@@ -107,16 +107,6 @@
       "_processing": {
         "log_file_created": "2026-12-05T15:28:39Z"
       }
-    },
-    {
-      "description": "(S) Introduced",
-      "date": "2026-12-04T16:14:19+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-12-05T15:28:39Z"
-      }
     }
   ],
   "sponsorships": [

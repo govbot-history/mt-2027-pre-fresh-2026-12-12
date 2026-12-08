@@ -8,6 +8,7 @@
   ],
   "subject": [
     "Law Enforcement",
+    "Public Officers and Employees",
     "Retirement"
   ],
   "abstracts": [],
@@ -26,6 +27,26 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-11-28T06:43:36Z"
+      }
+    },
+    {
+      "description": "(LC) Draft in Legal Review",
+      "date": "2026-12-06T19:16:19+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-08T01:42:05Z"
+      }
+    },
+    {
+      "description": "(LC) Draft in Edit",
+      "date": "2026-12-06T20:34:27+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-08T01:42:05Z"
       }
     }
   ],
@@ -51,7 +72,7 @@
     "division_id": "ocd-division/country:us/state:mt"
   },
   "_processing": {
-    "logs_latest_update": "2026-11-28T06:43:36Z",
+    "logs_latest_update": "2026-12-08T01:42:05Z",
     "text_extraction_latest_update": "2026-12-07T21:13:39.513404Z"
   }
 }
