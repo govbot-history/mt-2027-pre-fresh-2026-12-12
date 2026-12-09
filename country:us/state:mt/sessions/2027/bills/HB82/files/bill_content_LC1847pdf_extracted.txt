@@ -1,0 +1,400 @@
+Title: 
+Official Title: 
+Source: versions - LC1847.pdf
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+70th Legislature 2027 LC1847.1
+1 _____________ BILL NO. _____________
+2 INTRODUCED BY _________________________________________________
+3
+4 A BILL FOR AN ACT ENTITLED: “AN ACT GENERALLY REVISING LAWS CONCERNING SAWED-OFF
+5 RIFLES, SHOTGUNS, FIREARMS, AND SILENCERS; REMOVING THE REQUIREMENT THAT A SILENCER
+6 OR MUFFLING DEVICE USED TO HUNT MUST BE FEDERALLY REGISTERED; ALIGNING REFERENCES
+7 TO REGISTRATION OF SILENCERS UNDER FEDERAL LAW WITH CURRENT BUREAU OF ALCOHOL,
+8 TOBACCO, AND FIREARMS ENFORCEMENT GUIDANCE REGARDING SILENCERS; REMOVING THE
+9 PENALTY FOR POSSESSION OF A SAWED-OFF FIREARM; AMENDING SECTIONS 45-8-337, 45-8-405,
+10 87-1-201, 87-1-301, 87-1-304, AND 87-6-401, MCA; REPEALING SECTION 45-8-340, MCA; AND
+11 PROVIDING AN IMMEDIATE EFFECTIVE DATE.”
+12
+13 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF MONTANA:
+14
+15 Section 1. Section 45-8-337, MCA, is amended to read:
+16 "45-8-337. Possession of unregistered silencer or of bomb or similar device prima facie
+17 evidence of unlawful purpose. Possession of a silencer that is not registered under federal law or of a bomb
+18 or similar device charged or filled with one or more explosives is prima facie evidence of a purpose to use the
+19 same to commit an offense."
+20
+21 Section 2. Section 45-8-405, MCA, is amended to read:
+22 "45-8-405. Pattern of criminal street gang activity. (1) For purposes of this part, "pattern of criminal
+23 street gang activity" means the commission, solicitation, conspiracy, or attempt, the adjudication as a
+24 delinquent youth for the commission, attempt, or solicitation, or the conviction of two or more of the offenses
+25 listed in subsection (2) within a 3-year period, which offenses were committed on separate occasions.
+26 (2) The offenses that form a pattern of criminal street gang activity include:
+27 (a) deliberate homicide, as defined in 45-5-102;
+28 (b) assault with a weapon, as defined in 45-5-213;
+- 1 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1847.1
+1 (c) intimidation, as defined in 45-5-203;
+2 (d) kidnapping, as defined in 45-5-302;
+3 (e) aggravated kidnapping, as defined in 45-5-303;
+4 (f) robbery, as defined in 45-5-401;
+5 (g) sexual intercourse without consent, as defined in 45-5-503;
+6 (h) aggravated sex trafficking, as defined in 45-5-706;
+7 (i) child sex trafficking, as defined in 45-5-711;
+8 (j) criminal mischief, as defined in 45-6-101;
+9 (k) arson, as defined in 45-6-103;
+10 (l) burglary, as defined in 45-6-204;
+11 (m) theft, as defined in 45-6-301;
+12 (n) forgery, as defined in 45-6-325;
+13 (o) tampering with witnesses and informants, as defined in 45-7-206;
+14 (p) bringing armed individuals into the state, as defined in 45-8-106;
+15 (q) unlawful possession of a firearm by a convicted person, as defined in 45-8-313;
+16 (r) carrying a concealed weapon, as defined in 45-8-316;
+17 (s) possession of a deadly weapon by a prisoner, as defined in 45-8-318;
+18 (t) possession of a destructive device, as defined in 45-8-334;
+19 (u) possession of explosives, as defined in 45-8-335;
+20 (v) possession of a sawed-off firearm, as defined in 45-8-340;
+21 (w) (v) possession of a stolen firearm, as defined in 45-8-346;
+22 (x) (w) the sale, possession for sale, transportation, manufacture, offer for sale, offer to manufacture,
+23 or other offense involving a dangerous drug as prohibited by Title 45, chapter 9;
+24 (y) (x) use of threat to coerce criminal street gang membership or use of violence to coerce criminal
+25 street gang membership provided in 45-8-403."
+26
+27 Section 3. Section 87-1-201, MCA, is amended to read:
+28 "87-1-201. Powers and duties. (1) Except as provided in subsection (13), the department shall
+- 2 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1847.1
+1 supervise all the wildlife, fish, game, game and nongame birds, waterfowl, and the game and fur-bearing
+2 animals of the state and may implement voluntary programs that encourage hunting access on private lands
+3 and that promote harmonious relations between landowners and the hunting public. The department possesses
+4 all powers necessary to fulfill the duties prescribed by law and to bring actions in the proper courts of this state
+5 for the enforcement of the fish and game laws and the rules adopted by the department.
+6 (2) Except as provided in subsection (13), the department shall enforce all the laws of the state
+7 regarding the protection, preservation, management, and propagation of fish, game, fur-bearing animals, and
+8 game and nongame birds within the state.
+9 (3) The department has the exclusive power to spend for the protection, preservation,
+10 management, and propagation of fish, game, fur-bearing animals, and game and nongame birds all state funds
+11 collected or acquired for that purpose, whether arising from state appropriation, licenses, fines, gifts, or
+12 otherwise. Money collected or received from the sale of hunting and fishing licenses or permits, from the sale of
+13 seized game or hides, from fines or damages collected for violations of the fish and game laws, or from
+14 appropriations or received by the department from any other sources is under the control of the department and
+15 is available for appropriation to the department.
+16 (4) The department may discharge any appointee or employee of the department for cause at any
+17 time.
+18 (5) The department may dispose of all property owned by the state used for the protection,
+19 preservation, management, and propagation of fish, game, fur-bearing animals, and game and nongame birds
+20 that is of no further value or use to the state and shall turn over the proceeds from the sale to the state
+21 treasurer to be credited to the fish and game account in the state special revenue fund.
+22 (6) (a) The department may not issue firearms within this state to anyone except:
+23 (i) wardens; and
+24 (ii) other qualified employees identified, trained, and certified by the department where necessary
+25 to perform assigned duties pursuant to subsection (7).
+26 (b) Wardens, as authorized officers under 87-1-502, are the only department employees with the
+27 authority to enforce provisions of state law or administrative rule.
+28 (7) (a) Department employees may be issued a firearm as allowed in subsection (6)(a)(ii) only after
+- 3 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1847.1
+1 submitting a form of final approval as determined and approved by the department.
+2 (b) Department-issued firearms may be carried by an employee other than a warden only when the
+3 employee is engaged in work that requires the carrying of a firearm, as determined by the department.
+4 (c) When a department-issued firearm is no longer necessary to perform an employee's required
+5 duties, the employee shall return the issued firearm to secure storage in the regional office to which the
+6 employee is attached.
+7 (8) Except as provided in subsection (13), the department is authorized to make, promulgate, and
+8 enforce reasonable rules and regulations not inconsistent with the provisions of Title 87, chapter 2, that in its
+9 judgment will accomplish the purpose of chapter 2.
+10 (9) The department is authorized to promulgate rules relative to tagging, possession, or
+11 transportation of bear within or outside of the state.
+12 (10) (a) The department shall implement programs that:
+13 (i) manage wildlife, fish, game, and nongame animals in a manner that prevents the need for
+14 listing under 87-5-107 or under the federal Endangered Species Act, 16 U.S.C. 1531, et seq.;
+15 (ii) manage listed species, sensitive species, or a species that is a potential candidate for listing
+16 under 87-5-107 or under the federal Endangered Species Act, 16 U.S.C. 1531, et seq., in a manner that assists
+17 in the maintenance or recovery of those species;
+18 (iii) manage elk, deer, and antelope populations based on habitat estimates determined as
+19 provided in 87-1-322 and maintain elk, deer, and antelope population numbers at or below population estimates
+20 as provided in 87-1-323. In implementing an elk management plan, the department shall, as necessary to
+21 achieve harvest and population objectives, request that land management agencies open public lands and
+22 public roads to public access during the big game hunting season.
+23 (iv) in accordance with the forest management plan required by 87-1-622, address fire mitigation,
+24 pine beetle infestation, and wildlife habitat enhancement giving priority to forested lands in excess of 50
+25 contiguous acres in any state park, fishing access site, or wildlife management area under the department's
+26 jurisdiction.
+27 (b) In maintaining or recovering a listed species, a sensitive species, or a species that is a potential
+28 candidate for listing, the department shall seek, to the fullest extent possible, to balance maintenance or
+- 4 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1847.1
+1 recovery of those species with the social and economic impacts of species maintenance or recovery.
+2 (c) Any management plan developed by the department pursuant to this subsection (10) is subject
+3 to the requirements of Title 75, chapter 1, part 1.
+4 (d) This subsection (10) does not affect the ownership or possession, as authorized under law, of
+5 a privately held listed species, a sensitive species, or a species that is a potential candidate for listing.
+6 (11) The department shall publish an annual game count, estimating to the department's best ability
+7 the numbers of each species of game animal, as defined in 87-2-101, in the hunting districts and administrative
+8 regions of the state. In preparing the publication, the department may incorporate field observations, hunter
+9 reporting statistics, or any other suitable method of determining game numbers. The publication must include
+10 an explanation of the basis used in determining the game count.
+11 (12) The department shall report current sage grouse population numbers, including the number of
+12 leks, to the Montana sage grouse oversight team, established in 2-15-243, and the environmental quality
+13 council in accordance with 5-11-210 on an annual basis. The report must include seasonal and historic
+14 population data available from the department or any other source.
+15 (13) The department may not regulate the use or possession of firearms, firearm accessories, or
+16 ammunition, including the chemical elements of ammunition used for hunting. This does not prevent:
+17 (a) the restriction of certain hunting seasons to the use of specified hunting arms, such as the
+18 establishment of special archery seasons and the special muzzleloader heritage hunting season established in
+19 87-1-304;
+20 (b) for human safety, the restriction of certain areas to the use of only specified hunting arms,
+21 including bows and arrows, traditional handguns, and muzzleloading rifles;
+22 (c) the restriction of the use of shotguns for the hunting of deer and elk pursuant to 87-6-401(1)(f)
+23 87-6-401(1)(e);
+24 (d) the regulation of migratory game bird hunting pursuant to 87-3-403; or
+25 (e) the restriction of the use of rifles for bird hunting pursuant to 87-6-401(1)(g) or (1)(h) 87-6-
+26 401(1)(f) or (1)(g).
+27 (14) The department shall publish an annual public report that shows the number of licenses sold to
+28 nonresidents in the previous license year for each species in which the purchase of a license or permit is
+- 5 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1847.1
+1 required. The report must also show how many licenses were issued through opportunities or programs for
+2 nonresidents, such as those for the following:
+3 (a) youths;
+4 (b) college students;
+5 (c) nonresidents who were former residents;
+6 (d) nonresident licenses purchased by utilizing an outfitter preference point;
+7 (e) sponsorships by a landowner, family member, or current Montana resident; or
+8 (f) any other license opportunity or program for nonresidents.
+9 (15) The department shall publish an annual public report that shows the data on each hunting
+10 district for elk, deer, and antelope by both resident and nonresident hunters. The report must be created using
+11 currently available data and must include:
+12 (a) the estimated number of resident hunters, nonresident hunters, and total hunters who hunted in
+13 the district;
+14 (b) the estimated number of days the district was hunted by resident hunters, nonresident hunters,
+15 and total hunters;
+16 (c) the estimated average number of days that resident hunters, nonresident hunters, and total
+17 hunters used the district per hunter; and
+18 (d) the species being hunted in the district."
+19
+20 Section 4. Section 87-1-301, MCA, is amended to read:
+21 "87-1-301. Powers of commission. (1) Except as provided in subsections (6) and (7), the
+22 commission:
+23 (a) shall set the policies for the protection, preservation, management, and propagation of the
+24 wildlife, fish, game, furbearers, waterfowl, nongame species, and endangered species of the state and for the
+25 fulfillment of all other responsibilities of the department related to fish and wildlife as provided by law;
+26 (b) shall establish the hunting, fishing, and trapping rules of the department;
+27 (c) except as provided in 23-1-111 and 87-1-303(3), shall establish the rules of the department
+28 governing the use of lands owned or controlled by the department and waters under the jurisdiction of the
+- 6 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1847.1
+1 department;
+2 (d) shall adopt the rules of the individual landowners governing the public use of each landowner's
+3 private property managed by the department under active public access agreements with private landowners;
+4 (e) must have the power within the department to establish wildlife refuges and bird and game
+5 preserves;
+6 (f) shall approve all acquisitions or transfers by the department of interests in land or water, except
+7 as provided in 23-1-111 and 87-1-209(2) and (4);
+8 (g) except as provided in 23-1-111, shall review and approve the budget of the department prior to
+9 its transmittal to the office of budget and program planning;
+10 (h) except as provided in 23-1-111, shall review and approve construction projects that have an
+11 estimated cost of more than $1,000 but less than $5,000;
+12 (i) shall manage elk, deer, and antelope populations based on habitat estimates determined as
+13 provided in 87-1-322 and maintain elk, deer, and antelope population numbers at or below population estimates
+14 as provided in 87-1-323. In developing or implementing an elk management plan, the commission shall
+15 consider landowner tolerance when deciding whether to restrict elk hunting on surrounding public land in a
+16 particular hunting district. As used in this subsection (1)(i), "landowner tolerance" means the written or
+17 documented verbal opinion of an affected landowner regarding the impact upon the landowner's property within
+18 the particular hunting district where a restriction on elk hunting on public property is proposed.
+19 (j) shall set the policies for the salvage of antelope, deer, elk, or moose pursuant to 87-3-145;
+20 (k) shall comply with, adopt policies that comply with, and ensure the department implements in
+21 each region the provisions of state wildlife management plans adopted following an environmental review
+22 conducted pursuant to Title 75, chapter 1, parts 1 through 3; and
+23 (l) shall review and approve the issuance of an either-sex or antlerless elk license, permit, or
+24 combination thereof to a landowner or a landowner's designee pursuant to 87-2-513.
+25 (2) The commission may adopt rules regarding the use and type of archery equipment that may be
+26 employed for hunting and fishing purposes, taking into account applicable standards as technical innovations in
+27 archery equipment change.
+28 (3) The commission may adopt rules regarding the establishment of special licenses or permits,
+- 7 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1847.1
+1 seasons, conditions, programs, or other provisions that the commission considers appropriate to promote or
+2 enhance hunting by Montana's youth and persons with disabilities.
+3 (4) (a) The commission may adopt rules regarding nonresident big game combination licenses to:
+4 (i) separate deer licenses from nonresident elk combination licenses;
+5 (ii) set the fees for the separated deer combination licenses and the elk combination licenses
+6 without the deer tag;
+7 (iii) condition the use of the deer licenses; and
+8 (iv) limit the number of licenses sold.
+9 (b) The commission may exercise the rulemaking authority in subsection (4)(a) when it is
+10 necessary and appropriate to regulate the harvest by nonresident big game combination license holders:
+11 (i) for the biologically sound management of big game populations of elk, deer, and antelope;
+12 (ii) to control the impacts of those elk, deer, and antelope populations on uses of private property;
+13 and
+14 (iii) to ensure that elk, deer, and antelope populations are at a sustainable level as provided in 87-
+15 1-321 through 87-1-325.
+16 (5) (a) Subject to the provisions of subsection (5)(b), the commission may adopt rules to:
+17 (i) limit the number of nonresident mountain lion hunters in designated hunting districts; and
+18 (ii) determine the conditions under which nonresidents may hunt mountain lion in designated
+19 hunting districts.
+20 (b) The commission shall adopt rules for the use of and set quotas for the sale of Class D-4
+21 nonresident hound licenses by hunting district, portions of a hunting district, group of districts, or administrative
+22 regions.
+23 (c) The commission shall consider, but is not limited to consideration of, the following factors:
+24 (i) harvest of lions by resident and nonresident hunters;
+25 (ii) history of quota overruns;
+26 (iii) composition, including age and sex, of the lion harvest;
+27 (iv) historical outfitter use;
+28 (v) conflicts among hunter groups;
+- 8 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1847.1
+1 (vi) availability of public and private lands; and
+2 (vii) whether restrictions on nonresident hunters are more appropriate than restrictions on all
+3 hunters.
+4 (6) The commission may not regulate the use or possession of firearms, firearm accessories, or
+5 ammunition, including the chemical elements of ammunition used for hunting. This does not prevent:
+6 (a) the restriction of certain hunting seasons to the use of specified hunting arms, such as the
+7 establishment of special archery seasons and the special muzzleloader heritage hunting season established in
+8 87-1-304;
+9 (b) for human safety, the restriction of certain areas to the use of only specified hunting arms,
+10 including bows and arrows, traditional handguns, and muzzleloading rifles;
+11 (c) the restriction of the use of shotguns for the hunting of deer and elk pursuant to 87-6-401(1)(f)
+12 87-6-401(1)(e);
+13 (d) the regulation of migratory game bird hunting pursuant to 87-3-403; or
+14 (e) the restriction of the use of rifles for bird hunting pursuant to 87-6-401(1)(g) or (1)(h) 87-6-
+15 401(1)(f) or (1)(g).
+16 (7) Pursuant to 23-1-111, the commission does not oversee department activities related to the
+17 administration of state parks, primitive parks, state recreational areas, public camping grounds, state historic
+18 sites, state monuments, and other heritage and recreational resources, land, and water administered pursuant
+19 to Title 23, chapter 1, and Title 23, chapter 2, parts 1, 4, and 9."
+20
+21 Section 5. Section 87-1-304, MCA, is amended to read:
+22 "87-1-304. Fixing of seasons and bag and possession limits. (1) Subject to the provisions of 87-5-
+23 302 and subsections (7) through (10) of this section, the commission may:
+24 (a) fix seasons, bag limits, possession limits, and season limits;
+25 (b) open or close or shorten or lengthen seasons on any species of game, bird, fish, or fur-bearing
+26 animal as defined by 87-2-101;
+27 (c) declare areas open to the hunting of deer, antelope, elk, moose, sheep, goat, mountain lion,
+28 bear, wild buffalo or bison, and wolf by persons holding an archery stamp and the required license, permit, or
+- 9 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1847.1
+1 tag and designate times when only bows and arrows may be used to hunt deer, antelope, elk, moose, sheep,
+2 goat, mountain lion, bear, wild buffalo or bison, and wolf in those areas;
+3 (d) subject to the provisions of 87-1-301(6), restrict areas and species to hunting with only
+4 specified hunting arms, including bow and arrow, for the reasons of safety or of providing diverse hunting
+5 opportunities and experiences; and
+6 (e) declare areas open to special license holders only and issue special licenses in a limited
+7 number when the commission determines, after proper investigation, that a special season is necessary to
+8 ensure the maintenance of an adequate supply of game birds, fish, or animals or fur-bearing animals. The
+9 commission may declare a special season and issue special licenses when game birds, animals, or fur-bearing
+10 animals are causing damage to private property or when a written complaint of damage has been filed with the
+11 commission by the owner of that property. In determining to whom special licenses must be issued, the
+12 commission may, when more applications are received than the number of animals to be killed, award permits
+13 to those chosen under a drawing system. The procedures used for awarding the permits from the drawing
+14 system must be determined by the commission.
+15 (2) The commission may adopt rules governing the use of livestock and vehicles by archers during
+16 special archery seasons.
+17 (3) Subject to the provisions of 87-5-302 and subsection (7) of this section, the commission may
+18 divide the state into fish and game districts and create fish, game, or fur-bearing animal districts throughout the
+19 state. The commission may declare a closed season for hunting, fishing, or trapping in any of those districts
+20 and later may open those districts to hunting, fishing, or trapping.
+21 (4) The commission may declare a closed season on any species of game, fish, game birds, or fur-
+22 bearing animals threatened with undue depletion from any cause. The commission may close any area or
+23 district of any stream, public lake, or public water or portions thereof to hunting, trapping, or fishing for limited
+24 periods of time when necessary to protect a recently stocked area, district, water, spawning waters, spawn-
+25 taking waters, or spawn-taking stations or to prevent the undue depletion of fish, game, fur-bearing animals,
+26 game birds, and nongame birds. The commission may open the area or district upon consent of a majority of
+27 the property owners affected.
+28 (5) The commission may authorize the director to open or close any special season upon 12 hours'
+- 10 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1847.1
+1 notice to the public.
+2 (6) The commission may declare certain fishing waters closed to fishing except by persons under
+3 15 years of age. The purpose of this subsection is to provide suitable fishing waters for the exclusive use and
+4 enjoyment of juveniles under 15 years of age, at times and in areas the commission in its discretion considers
+5 advisable and consistent with its policies relating to fishing.
+6 (7) In an area immediately adjacent to a national park, the commission may not:
+7 (a) prohibit the hunting or trapping of wolves; or
+8 (b) close the area to wolf hunting or trapping unless a wolf harvest quota established by the
+9 commission for that area has been met.
+10 (8) The commission may authorize a wolf trapping season that opens the first Monday after
+11 Thanksgiving and closes March 15 of the following calendar year, except that the commission may adjust the
+12 dates for specific wolf management units based on regional recommendations.
+13 (9) There is established a special muzzleloader heritage hunting season that begins on the second
+14 Saturday after the end of the regular season and lasts 9 days. During this season, subject to the provisions of
+15 87-6-401(1)(i) 87-6-401(1)(h) and rules adopted by the commission, a person may take a deer or elk with a
+16 valid license or permit using plain lead projectiles and a muzzleloading rifle that is charged with loose black
+17 powder, loose pyrodex, or an equivalent loose black powder substitute and ignited by a flintlock, wheel lock,
+18 matchlock, or percussion mechanism using a percussion or musket cap. The muzzleloading rifle must be a
+19 minimum of 45 caliber and may not have more than two barrels."
+20 (10) (a) Except on privately owned lands that are not a part of a hunting access program pursuant
+21 to 87-1-246 through 87-1-249 and 87-1-265, the commission shall allow residents as defined in 87-2-102 to
+22 begin hunting 10 days prior to nonresidents for all upland game birds, including ring-necked pheasant, but
+23 excluding mountain grouse.
+24 (b) For the purposes of this subsection (10), "mountain grouse" means blue grouse, spruce
+25 (Franklin) grouse, and ruffed grouse.
+26 (11) For the purpose of shed hunting as defined in 87-2-101 in a wildlife management area, the
+27 commission shall allow a resident as defined in 87-2-102 access to the area 7 days in advance of a
+28 nonresident. A nonresident who violates this subsection (11) is subject to the penalties provided for in 87-2-
+- 11 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1847.1
+1 530."
+2
+3 Section 6. Section 87-6-401, MCA, is amended to read:
+4 "87-6-401. Unlawful use of equipment while hunting. (1) A person may not:
+5 (a) hunt or attempt to hunt any game animal or game bird by the aid or with the use of any snare,
+6 except as allowed in 87-3-127 and 87-3-128, set gun, projected artificial light, trap, salt lick, or bait;
+7 (b) use any recorded or electrically amplified bird or animal calls or sounds or recorded or
+8 electrically amplified imitations of bird or animal calls or sounds to hunt wildlife except for predatory animals,
+9 wolves, and those birds not protected by state or federal law;
+10 (c) while hunting, use any device or mechanism devised to silence, muffle, or minimize the report
+11 of any firearm, whether the device or mechanism is operated from or attached to any firearm. This subsection
+12 (1)(c) does not prohibit the use of a device or mechanism registered with the bureau of alcohol, tobacco,
+13 firearms and explosives to silence, muffle, or minimize the report of a firearm when hunting wildlife.
+14 (d) (c) while hunting, use any electronic motion-tracking device or mechanism, as defined by
+15 commission rule, that is designed to track the motion of a game animal and relay information on the animal's
+16 movement to the hunter. A radio-tracking collar attached to a dog that is used by a hunter engaged in lawful
+17 hunting activities is not considered a motion-tracking device or mechanism for purposes of this subsection
+18 (1)(d) (1)(c).
+19 (e) (d) while hunting, use archery equipment that has been prohibited by rule of the commission;
+20 (f) (e) use a shotgun to hunt deer or elk except with weapon type and loads as specified by the
+21 department;
+22 (g) (f) use a rifle to hunt or shoot upland game birds unless the use of rifles is permitted by the
+23 department. This does not prohibit the shooting of wild waterfowl from blinds over decoys with a shotgun only,
+24 not larger than a number 10 gauge, fired from the shoulder.
+25 (h) (g) use a rifle to hunt or shoot wild turkey during the spring wild turkey season; or
+26 (i) (h) during the special muzzleloader heritage hunting season established in 87-1-304, use a
+27 muzzleloading rifle that requires insertion of a cap or primer into the open breech of the barrel, is capable of
+28 being loaded from the breech, or is mounted with an optical magnification device. Use of preprepared paper or
+- 12 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1847.1
+1 metallic cartridges, sabots, gas checks, or other similar power and range-enhancing manufactured loads that
+2 enclose the projectile from the rifling or bore of the firearm is also prohibited.
+3 (2) A person convicted of a violation of this section shall be fined not less than $50 or more than
+4 $1,000 or be imprisoned in the county detention center for not more than 6 months, or both. In addition, the
+5 person, upon conviction or forfeiture of bond or bail, may be subject to forfeiture of any current hunting, fishing,
+6 or trapping license issued by this state and the privilege to hunt, fish, or trap in this state or to use state lands,
+7 as defined in 77-1-101, for recreational purposes for a period of time set by the court.
+8 (3) A person convicted of hunting while using projected artificial light as described in subsection
+9 (1)(a) may be subject to the additional penalties provided in 87-6-901 through 87-6-903.
+10 (4) A violation of this section may also result in an order to pay restitution pursuant to 87-6-905
+11 through 87-6-907."
+12
+13 NEW SECTION. Section 7. Repealer. The following section of the Montana Code Annotated is
+14 repealed:
+15 45-8-340. Sawed-off firearm -- penalty.
+16
+17 NEW SECTION. Section 8. Effective date. [This act] is effective on passage and approval.
+18 - END -
+- 13 - Authorized Print Version – ****

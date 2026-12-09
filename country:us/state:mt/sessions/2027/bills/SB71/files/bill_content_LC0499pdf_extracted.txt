@@ -1,0 +1,842 @@
+Title: 
+Official Title: 
+Source: versions - LC0499.pdf
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+70th Legislature 2027 LC 0499
+1 _____________ BILL NO. _____________
+2 INTRODUCED BY _________________________________________________
+(Primary Sponsor)
+3 BY REQUEST OF THE CHILDREN, FAMILIES, HEALTH AND HUMAN SERVICES INTERIM COMMITTEE
+4
+5 A BILL FOR AN ACT ENTITLED: “AN ACT ADOPTING THE SOCIAL WORK LICENSURE COMPACT; AND
+6 PROVIDING FOR A MULTISTATE LICENSE FOR SOCIAL WORKERS.”
+7
+8 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF MONTANA:
+9
+10 NEW SECTION. Section 1. Enactment -- provisions. The social work licensure compact is enacted
+11 into law and entered into with all jurisdictions legally joining the compact, in the form substantially as
+12 follows:
+13 SECTION 1
+14 PURPOSE
+15 The purpose of this compact is to facilitate interstate practice of regulated social workers by improving
+16 public access to competent social work services. The compact preserves the regulatory authority of states to
+17 protect public health and safety through the current system of state licensure.
+18 This compact is designed to achieve the following objectives:
+19 (1) increase public access to social work services;
+20 (2) reduce overly burdensome and duplicative requirements associated with holding multiple
+21 licenses;
+22 (3) enhance the member states' ability to protect the public's health and safety;
+23 (4) encourage the cooperation of member states in regulating multistate practice;
+24 (5) promote mobility and address workforce shortages by eliminating the necessity for licenses in
+25 multiple states by providing for the mutual recognition of other member state licenses;
+26 (6) support military families;
+27 (7) facilitate the exchange of licensure and disciplinary information among member states;
+28 (8) authorize all member states to hold a regulated social worker accountable for abiding by a
+- 1 - LC 499
+
+70th Legislature 2027 LC 0499
+1 member state's laws, regulations, and applicable professional standards in the member state in which the client
+2 is located at the time care is rendered; and
+3 (9) allow for the use of telehealth to facilitate increased access to regulated social work services.
+4 SECTION 2
+5 DEFINITIONS
+6 As used in this compact, and except as otherwise provided, the following definitions apply:
+7 (1) "Active military member" means any individual with full-time duty status in the active armed
+8 forces of the United States, including members of the national guard and reserve.
+9 (2) "Adverse action" means any administrative, civil, equitable, or criminal action permitted by a
+10 state's laws that is imposed by a licensing authority or other authority against a regulated social worker,
+11 including actions against an individual's license or multistate authorization to practice, such as revocation,
+12 suspension, probation, monitoring of the licensee, limitation on the licensee's practice, or any other
+13 encumbrance on licensure affecting a regulated social worker's authorization to practice, including issuance of
+14 a cease and desist action.
+15 (3) "Alternative program" means a nondisciplinary monitoring or practice remediation process
+16 approved by a licensing authority to address practitioners with an impairment.
+17 (4) "Charter member states" means member states who have enacted legislation to adopt this
+18 compact where such legislation predates the effective date of this compact as described in section 14.
+19 (5) "Compact commission" or "commission" means the government agency whose membership
+20 consists of all states that have enacted this compact, which is known as the social work licensure compact
+21 commission, as described in section 10, and which shall operate as an instrumentality of the member states.
+22 (6) "Current significant investigative information" means:
+23 (a) investigative information that a licensing authority, after a preliminary inquiry that includes
+24 notification and an opportunity for the regulated social worker to respond, has reason to believe is not
+25 groundless and, if proved true, would indicate more than a minor infraction as may be defined by the
+26 commission; or
+27 (b) investigative information that indicates that the regulated social worker represents an
+28 immediate threat to public health and safety, as may be defined by the commission, regardless of whether the
+- 2 - LC 499
+
+70th Legislature 2027 LC 0499
+1 regulated social worker has been notified and has had an opportunity to respond.
+2 (7) "Data system" means a repository of information about licensees, including continuing
+3 education, examination, licensure, current significant investigative information, disqualifying event, multistate
+4 licenses, and adverse action information or other information as required by the commission.
+5 (8) "Disqualifying event" means any adverse action or incident that results in an encumbrance that
+6 disqualifies or makes the licensee ineligible to either obtain, retain, or renew a multistate license.
+7 (9) "Domicile" means the jurisdiction in which the licensee resides and intends to remain
+8 indefinitely.
+9 (10) "Encumbrance" means a revocation or suspension of, or any limitation on, the full and
+10 unrestricted practice of social work licensed and regulated by a licensing authority.
+11 (11) "Executive committee" means a group of delegates elected or appointed to act on behalf of,
+12 and within the powers granted to them by, the compact and commission.
+13 (12) "Home state" means the member state that is the licensee's primary domicile.
+14 (13) "Impairment" means a condition or conditions that may impair a practitioner's ability to engage
+15 in full and unrestricted practice as a regulated social worker without some type of intervention and may include
+16 alcohol and drug dependence, mental health impairment, and neurological or physical impairments.
+17 (14) "Licensee" or "licensees" means an individual who currently holds a license from a state to
+18 practice as a regulated social worker.
+19 (15) "Licensing authority" means the board or agency of a member state, or equivalent, that is
+20 responsible for the licensing and regulation of regulated social workers.
+21 (16) "Member state" means a state, commonwealth, district, or territory of the United States of
+22 America that has enacted this compact.
+23 (17) "Multistate authorization to practice" means a legally authorized privilege to practice, which is
+24 equivalent to a license, associated with a multistate license permitting the practice of social work in a remote
+25 state.
+26 (18) "Multistate license" means a license to practice as a regulated social worker issued by a home
+27 state licensing authority that authorizes the regulated social worker to practice in all member states under
+28 multistate authorization to practice.
+- 3 - LC 499
+
+70th Legislature 2027 LC 0499
+1 (19) "Qualifying national exam" means a national licensing examination approved by the
+2 commission.
+3 (20) "Regulated social worker" means any clinical, master's or bachelor's social worker licensed by
+4 a member state regardless of the title used by that member state.
+5 (21) "Remote state" means a member state other than the licensee's home state.
+6 (22) "Rule", "rules", "rule of the commission", or "rules of the commission" means a regulation or
+7 regulations duly promulgated by the commission, as authorized by the compact, that has the force of law.
+8 (23) "Single state license" means a social work license issued by any state that authorizes practice
+9 only within the issuing state and does not include multistate authorization to practice in any member state.
+10 (24) "Social work" or "social work services" means the application of social work theory, knowledge,
+11 methods, ethics, and the professional use of self to restore or enhance social, psychosocial, or biopsychosocial
+12 functioning of individuals, couples, families, groups, organizations, and communities through the care and
+13 services provided by a regulated social worker as set forth in the member state's statutes and regulations in the
+14 state where the services are being provided.
+15 (25) "State" means any state, commonwealth, district, or territory of the United States of America
+16 that regulates the practice of social work.
+17 (26) "Unencumbered license" means a license that authorizes a regulated social worker to engage
+18 in the full and unrestricted practice of social work.
+19 SECTION 3
+20 STATE PARTICIPATION IN THE COMPACT
+21 (1) To be eligible to participate in the compact, a potential member state must currently meet all
+22 the following criteria:
+23 (a) license and regulate the practice of social work at either the clinical, master's, or bachelor's
+24 category;
+25 (b) require applicants for licensure to graduate from a program that:
+26 (i) is operated by a college or university recognized by the licensing authority;
+27 (ii) is accredited, or in candidacy by an institution that subsequently becomes accredited, by an
+28 accrediting agency recognized by either:
+- 4 - LC 499
+
+70th Legislature 2027 LC 0499
+1 (A) the council for higher education accreditation, or its successor; or
+2 (B) the U.S. department of education; and
+3 (iii) corresponds to the licensure sought as outlined in section 4;
+4 (c) require applicants for clinical licensure to complete a period of supervised practice; and
+5 (d) have a mechanism in place for receiving, investigating, and adjudicating complaints about
+6 licensees.
+7 (2) To maintain membership in the compact a member state shall:
+8 (a) require that applicants for a multistate license pass a qualifying national exam for the
+9 corresponding category of multistate license sought as outlined in section 4;
+10 (b) participate fully in the commission's data system, including using the commission's unique
+11 identifier as defined in rules;
+12 (c) notify the commission, in compliance with the terms of the compact and rules, of any adverse
+13 action or the availability of current significant investigative information regarding a licensee;
+14 (d) implement procedures for considering the criminal history records of applicants for a multistate
+15 license. Such procedures must include the submission of fingerprints or other biometric-based information by
+16 applicants for the purpose of obtaining an applicant's criminal history record information from the federal bureau
+17 of investigation and the agency responsible for retaining that state's criminal records.
+18 (e) comply with the rules of the commission;
+19 (f) require an applicant to obtain or retain a license in the home state and meet the home state's
+20 qualifications for licensure or renewal of licensure, as well as all other applicable home state laws;
+21 (g) authorize a licensee holding a multistate license in any member state to practice in accordance
+22 with the terms of the compact and rules of the commission; and
+23 (h) designate a delegate to participate in the commission meetings.
+24 (3) A member state meeting the requirements of sections 3(1) and 3(2) of this compact shall
+25 designate the categories of social work licensure that are eligible for issuance of a multistate license for
+26 applicants in such member state. To the extent that any member state does not meet the requirements for
+27 participation in the compact at any category of social work licensure, such member state may choose, but is not
+28 obligated to, issue a multistate license to applicants that otherwise meet the requirements of section 4 for
+- 5 - LC 499
+
+70th Legislature 2027 LC 0499
+1 issuance of a multistate license in such category or categories of licensure.
+2 (4) The home state may charge a fee for granting the multistate license.
+3
+4 SECTION 4
+5 SOCIAL WORKER PARTICIPATION IN THE COMPACT
+6 (1) To be eligible for a multistate license under the terms and provisions of the compact, an
+7 applicant, regardless of category:
+8 (a) must hold or be eligible for an active, unencumbered license in the home state;
+9 (b) shall pay any applicable fees, including any state fee, for the multistate license;
+10 (c) shall submit, in connection with an application for a multistate license, fingerprints or other
+11 biometric data for the purpose of obtaining criminal history record information from the federal bureau of
+12 investigation and the agency responsible for retaining that state's criminal records;
+13 (d) shall notify the home state of any adverse action, encumbrance, or restriction on any
+14 professional license taken by any member state or nonmember state within 30 days from the date the action is
+15 taken;
+16 (e) shall meet any continuing competence requirements established by the home state; and
+17 (f) shall abide by the laws, regulations, and applicable standards in the member state where the
+18 client is located at the time care is rendered.
+19 (2) An applicant for a clinical-category multistate license must meet all the following requirements:
+20 (a) fulfill a competency requirement that must be satisfied by either:
+21 (i) passage of a clinical-category qualifying national exam; or
+22 (ii) licensure of the applicant in their home state at the clinical category, beginning prior to such
+23 time as a qualifying national exam was required by the home state and accompanied by a period of continuous
+24 social work licensure thereafter, all of which may be further governed by the rules of the commission; or
+25 (iii) the substantial equivalency of the foregoing competency requirements that the commission
+26 may determine by rule;
+27 (b) attain at least a master's degree in social work from a program that is:
+28 (i) operated by a college or university recognized by the licensing authority; and
+- 6 - LC 499
+
+70th Legislature 2027 LC 0499
+1 (ii) accredited, or in candidacy that subsequently becomes accredited, by an accrediting agency
+2 recognized by either:
+3 (A) the council for higher education accreditation or its successor; or
+4 (B) the U.S. department of education; and
+5 (c) fulfill a practice requirement that must be satisfied by demonstrating completion of either:
+6 (i) a period of postgraduate supervised clinical practice equal to a minimum of 3,000 hours;
+7 (ii) a minimum of 2 years of full-time postgraduate supervised clinical practice; or
+8 (iii) the substantial equivalency of the foregoing practice requirements that the commission may
+9 determine by rule.
+10 (3) An applicant for a master's-category multistate license must meet all the following
+11 requirements:
+12 (a) fulfill a competency requirement that must be satisfied by either:
+13 (i) passage of a master's-category qualifying national exam;
+14 (ii) licensure of the applicant in their home state at the master's category, beginning prior to such
+15 time as a qualifying national exam was required by the home state at the master's category and accompanied
+16 by a continuous period of social work licensure thereafter, all of which may be further governed by the rules of
+17 the commission; or
+18 (iii) the substantial equivalency of the foregoing competency requirements that the commission
+19 may determine by rule; and
+20 (b) attain at least a master's degree in social work from a program that is:
+21 (i) operated by a college or university recognized by the licensing authority; and
+22 (ii) accredited, or in candidacy that subsequently becomes accredited, by an accrediting agency
+23 recognized by either:
+24 (A) the council for higher education accreditation or its successor; or
+25 (B) the U.S. department of education.
+26 (4) An applicant for a bachelor's-category multistate license must meet all the following
+27 requirements:
+28 (a) fulfill a competency requirement that must be satisfied by either:
+- 7 - LC 499
+
+70th Legislature 2027 LC 0499
+1 (i) passage of a bachelor's-category qualifying national exam;
+2 (ii) licensure of the applicant in their home state at the bachelor's category, beginning prior to such
+3 time as a qualifying national exam was required by the home state and accompanied by a period of continuous
+4 social work licensure thereafter, all of which may be further governed by the rules of the commission; or
+5 (iii) the substantial equivalency of the foregoing competency requirements that the commission
+6 may determine by rule; and
+7 (b) attain at least a bachelor's degree in social work from a program that is:
+8 (i) operated by a college or university recognized by the licensing authority; and
+9 (ii) accredited, or in candidacy that subsequently becomes accredited, by an accrediting agency
+10 recognized by either:
+11 (A) the council for higher education accreditation or its successor; or
+12 (B) the U.S. department of education.
+13 (5) The multistate license for a regulated social worker is subject to the renewal requirements of
+14 the home state. The regulated social worker must maintain compliance with the requirements of section 4(1) to
+15 be eligible to renew a multistate license.
+16 (6) The regulated social worker's services in a remote state are subject to that member state's
+17 regulatory authority. A remote state may, in accordance with due process and that member state's laws,
+18 remove a regulated social worker's multistate authorization to practice in the remote state for a specific period,
+19 impose fines, and take any other necessary actions to protect the health and safety of its citizens.
+20 (7) If a multistate license is encumbered, the regulated social worker's multistate authorization to
+21 practice must be deactivated in all remote states until the multistate license is no longer encumbered.
+22 (8) If a multistate authorization to practice is encumbered in a remote state, the regulated social
+23 worker's multistate authorization to practice may be deactivated in that state until the multistate authorization to
+24 practice is no longer encumbered.
+25 SECTION 5
+26 ISSUANCE OF A MULTISTATE LICENSE
+27 (1) Upon receipt of an application for multistate license, the home state licensing authority shall
+28 determine the applicant's eligibility for a multistate license in accordance with section 4 of this compact.
+- 8 - LC 499
+
+70th Legislature 2027 LC 0499
+1 (2) If such applicant is eligible pursuant to section 4 of this compact, the home state licensing
+2 authority shall issue a multistate license that authorizes the applicant or regulated social worker to practice in all
+3 member states under a multistate authorization to practice.
+4 (3) Upon issuance of a multistate license, the home state licensing authority shall designate
+5 whether the regulated social worker holds a multistate license in the bachelor's, master's, or clinical category of
+6 social work.
+7 (4) A multistate license issued by a home state to a resident in that state must be recognized by all
+8 compact member states as authorizing social work practice under a multistate authorization to practice
+9 corresponding to each category of licensure regulated in each member state.
+10 SECTION 6
+11 AUTHORITY OF INTERSTATE COMPACT COMMISSION
+12 AND MEMBER STATE LICENSING AUTHORITIES
+13 (1) Nothing in this compact, nor any rule of the commission, may be construed to limit, restrict, or
+14 in any way reduce the ability of a member state to enact and enforce laws, regulations, or other rules related to
+15 the practice of social work in that state, where those laws, regulations, or other rules are not inconsistent with
+16 the provisions of this compact.
+17 (2) Nothing in this compact may affect the requirements established by a member state for the
+18 issuance of a single state license.
+19 (3) Nothing in this compact, nor any rule of the commission, may be construed to limit, restrict, or
+20 in any way reduce the ability of a member state to take adverse action against a licensee's single state license
+21 to practice social work in that state.
+22 (4) Nothing in this compact, nor any rule of the commission, may be construed to limit, restrict, or
+23 in any way reduce the ability of a remote state to take adverse action against a licensee's multistate
+24 authorization to practice in that state.
+25 (5) Nothing in this compact, nor any rule of the commission, may be construed to limit, restrict, or
+26 in any way reduce the ability of a licensee's home state to take adverse action against a licensee's multistate
+27 license based upon information provided by a remote state.
+28 SECTION 7
+- 9 - LC 499
+
+70th Legislature 2027 LC 0499
+1 REISSUANCE OF A MULTISTATE LICENSE BY A NEW HOME STATE
+2 (1) A licensee can hold a multistate license, issued by their home state, in only one member state
+3 at any given time.
+4 (2) (a) If a licensee changes their home state by moving between two member states:
+5 (i) the licensee shall immediately apply for the reissuance of their multistate license in their new
+6 home state. The licensee shall pay all applicable fees and notify the prior home state in accordance with the
+7 rules of the commission.
+8 (ii) upon receipt of an application to reissue a multistate license, the new home state shall verify
+9 that the multistate license is active, unencumbered, and eligible for reissuance under the terms of the compact
+10 and the rules of the commission. The multistate license issued by the prior home state will be deactivated and
+11 all member states notified in accordance with the applicable rules adopted by the commission.
+12 (iii) prior to the reissuance of the multistate license, the new home state shall conduct procedures
+13 for considering the criminal history records of the licensee. Such procedures must include the submission of
+14 fingerprints or other biometric-based information by applicants for the purpose of obtaining an applicant's
+15 criminal history record information from the federal bureau of investigation and the agency responsible for
+16 retaining that state's criminal records.
+17 (iv) if required for initial licensure, the new home state may require completion of jurisprudence
+18 requirements in the new home state.
+19 (b) Notwithstanding any other provision of this compact, if a licensee does not meet the
+20 requirements set forth in this compact for the reissuance of a multistate license by the new home state, then the
+21 licensee must be subject to the new home state requirements for the issuance of a single state license in that
+22 state.
+23 (3) If a licensee changes their primary state of residence by moving from a member state to a
+24 nonmember state, or from a nonmember state to a member state, then the licensee must be subject to the state
+25 requirements for the issuance of a single state license in the new home state.
+26 (4) Nothing in this compact may interfere with a licensee's ability to hold a single state license in
+27 multiple states; however, for the purposes of this compact, a licensee may have only one home state and only
+28 one multistate license.
+- 10 - LC 499
+
+70th Legislature 2027 LC 0499
+1 (5) Nothing in this compact may interfere with the requirements established by a member state for
+2 the issuance of a single state license.
+3 SECTION 8
+4 MILITARY FAMILIES
+5 An active military member or their spouse shall designate a home state where the individual has a
+6 multistate license. The individual may retain their home state designation during the period the service member
+7 is on active duty.
+8 SECTION 9
+9 ADVERSE ACTIONS
+10 (1) (a) In addition to the other powers conferred by state law, a remote state must have the
+11 authority, in accordance with existing state due process law, to take adverse action against a regulated social
+12 worker's multistate authorization to practice only within that member state and issue subpoenas for both
+13 hearings and investigations that require the attendance and testimony of witnesses as well as the production of
+14 evidence. Subpoenas issued by a licensing authority in a member state for the attendance and testimony of
+15 witnesses or the production of evidence from another member state must be enforced in the latter state by any
+16 court of competent jurisdiction according to the practice and procedure of that court applicable to subpoenas
+17 issued in proceedings pending before it. The issuing licensing authority shall pay any witness fees, travel
+18 expenses, mileage, and other fees required by the service statutes of the state in which the witnesses or
+19 evidence are located.
+20 (b) Only the home state has the power to take adverse action against a regulated social worker's
+21 multistate license.
+22 (2) For purposes of taking adverse action, the home state shall give the same priority and effect to
+23 reported conduct received from a member state as it would if the conduct had occurred within the home state.
+24 In so doing, the home state shall apply its own state laws to determine appropriate action.
+25 (3) The home state shall complete any pending investigations of a regulated social worker who
+26 changes their home state during the course of the investigations. The home state shall also have the authority
+27 to take appropriate action and shall promptly report the conclusions of the investigations to the administrator of
+28 the data system. The administrator of the data system shall promptly notify the new home state of any adverse
+- 11 - LC 499
+
+70th Legislature 2027 LC 0499
+1 actions.
+2 (4) A member state, if otherwise permitted by state law, may recover from the affected regulated
+3 social worker the costs of investigations and dispositions of cases resulting from any adverse action taken
+4 against that regulated social worker.
+5 (5) A member state may take adverse action based on the factual findings of another member
+6 state, provided that the member state follows its own procedures for taking the adverse action.
+7 (6) (a) In addition to the authority granted to a member state by its respective social work practice
+8 act or other applicable state law, any member state may participate with other member states in joint
+9 investigations of licensees.
+10 (b) Member states shall share any investigative, litigation, or compliance materials in furtherance
+11 of any joint or individual investigation initiated under the compact.
+12 (7) If adverse action is taken by the home state against the multistate license of a regulated social
+13 worker, the regulated social worker's multistate authorization to practice in all other member states must be
+14 deactivated until all encumbrances have been removed from the multistate license. All home state disciplinary
+15 orders that impose adverse action against the license of a regulated social worker must include a statement
+16 that the regulated social worker's multistate authorization to practice is deactivated in all member states until all
+17 conditions of the decision, order, or agreement are satisfied.
+18 (8) If a member state takes adverse action, it shall promptly notify the administrator of the data
+19 system. The administrator of the data system shall promptly notify the home state and all other member states
+20 of any adverse actions by remote states.
+21 (9) Nothing in this compact may override a member state's decision that participation in an
+22 alternative program may be used in lieu of adverse action.
+23 (10) Nothing in this compact may authorize a member state to demand the issuance of subpoenas
+24 for attendance and testimony of witnesses or the production of evidence from another member state for lawful
+25 actions within that member state.
+26 (11) Nothing in this compact may authorize a member state to impose discipline against a regulated
+27
+28 social worker who holds a multistate authorization to practice for lawful actions within another member
+- 12 - LC 499
+
+70th Legislature 2027 LC 0499
+1 state.
+2 SECTION 10
+3 ESTABLISHMENT OF SOCIAL WORK LICENSURE COMPACT COMMISSION
+4 (1) The compact member states hereby create and establish a joint government agency whose
+5 membership consists of all member states that have enacted the compact known as the social work licensure
+6 compact commission. The commission is an instrumentality of the compact states acting jointly and not an
+7 instrumentality of any one state. The commission shall come into existence on or after the effective date of the
+8 compact as set forth in section 14.
+9 (2) (a) Each member state must have and be limited to one delegate selected by that member
+10 state's state licensing authority.
+11 (b) The delegate must be either:
+12 (i) a current member of the state licensing authority at the time of appointment who is a regulated
+13 social worker or public member of the state licensing authority; or
+14 (ii) an administrator of the state licensing authority or their designee.
+15 (c) The commission shall by rule or bylaw establish a term of office for delegates and may by rule
+16 or bylaw establish term limits.
+17 (d) The commission may recommend removal or suspension of any delegate from office.
+18 (e) A member state's state licensing authority shall fill any vacancy of its delegate occurring on the
+19 commission within 60 days of the vacancy.
+20 (f) Each delegate must be entitled to one vote on all matters before the commission requiring a
+21 vote by commission delegates.
+22 (g) A delegate shall vote in person or by such other means as provided in the bylaws. The bylaws
+23 may provide for delegates to meet by telecommunication, videoconference, or other means of communication.
+24 (h) The commission shall meet at least once during each calendar year. Additional meetings may
+25 be held as set forth in the bylaws. The commission may meet by telecommunication, video conference, or other
+26 similar electronic means.
+27 (3) The commission must have the following powers:
+28 (a) establish the fiscal year of the commission;
+- 13 - LC 499
+
+70th Legislature 2027 LC 0499
+1 (b) establish code of conduct and conflict of interest policies;
+2 (c) establish and amend rules and bylaws;
+3 (d) maintain its financial records in accordance with the bylaws;
+4 (e) meet and take such actions as are consistent with the provisions of this compact, the
+5 commission's rules, and the bylaws;
+6 (f) initiate and conclude legal proceedings or actions in the name of the commission, provided that
+7 the standing of any state licensing board to sue or be sued under applicable law may not be affected;
+8 (g) maintain and certify records and information provided to a member state as the authenticated
+9 business records of the commission and designate an agent to do so on the commission's behalf;
+10 (h) purchase and maintain insurance and bonds;
+11 (i) borrow, accept, or contract for services of personnel, including but not limited to employees of a
+12 member state;
+13 (j) conduct an annual financial review;
+14 (k) hire employees, elect or appoint officers, fix compensation, define duties, grant such individuals
+15 appropriate authority to carry out the purposes of the compact, and establish the commission's personnel
+16 policies and programs relating to conflicts of interest, qualifications of personnel, and other related personnel
+17 matters;
+18 (l) assess and collect fees;
+19 (m) accept all appropriate gifts, donations, grants of money, other sources of revenue, equipment,
+20 supplies, materials, and services, and receive, utilize, and dispose of the same, provided that at all times the
+21 commission shall avoid any appearance of impropriety or conflict of interest;
+22 (n) lease, purchase, retain, own, hold, improve, or use any property, real, personal, or mixed, or
+23 any undivided interest therein;
+24 (o) sell, convey, mortgage, pledge, lease, exchange, abandon, or otherwise dispose of any
+25 property real, personal, or mixed;
+26 (p) establish a budget and make expenditures;
+27 (q) borrow money;
+28 (r) appoint committees, including standing committees, composed of members, state regulators,
+- 14 - LC 499
+
+70th Legislature 2027 LC 0499
+1 state legislators or their representatives, and consumer representatives, and such other interested persons as
+2 may be designated in this compact and the bylaws;
+3 (s) provide and receive information from, and cooperate with, law enforcement agencies;
+4 (t) establish and elect an executive committee, including a chair and a vice chair;
+5 (u) determine whether a state's adopted language is materially different from the model compact
+6 language such that the state would not qualify for participation in the compact; and
+7 (v) perform such other functions as may be necessary or appropriate to achieve the purposes of
+8 this compact.
+9 (4) (a) The executive committee must have the power to act on behalf of the commission
+10 according to the terms of this compact. The powers, duties, and responsibilities of the executive committee
+11 must include the following:
+12 (i) oversee the day-to-day activities of the administration of the compact, including enforcement
+13 and compliance with the provisions of the compact, its rules and bylaws, and other such duties as deemed
+14 necessary;
+15 (ii) recommend to the commission changes to the rules or bylaws, changes to this compact
+16 legislation, fees charged to compact member states, fees charged to licensees, and other fees;
+17 (iii) ensure compact administration services are appropriately provided, including by contract;
+18 (iv) prepare and recommend the budget;
+19 (v) maintain financial records on behalf of the commission;
+20 (vi) monitor compact compliance of member states and provide compliance reports to the
+21 commission;
+22 (vii) establish additional committees as necessary;
+23 (viii) exercise the powers and duties of the commission during the interim between commission
+24 meetings, except for adopting and amending rules, adopting or amending bylaws, and exercising any other
+25 powers and duties expressly reserved to the commission by rule or bylaw; and
+26 (ix) other duties as provided in the rules or bylaws of the commission.
+27 (b) The executive committee must be composed of up to 11 members:
+28 (i) the chair and vice chair of the commission must be voting members of the executive
+- 15 - LC 499
+
+70th Legislature 2027 LC 0499
+1 committee;
+2 (ii) the commission shall elect five voting members from the current membership of the
+3 commission; and
+4 (iii) up to four ex-officio, nonvoting members from four recognized national social work
+5 organizations. The ex-officio members must be selected by their respective organizations.
+6 (c) The commission may remove any member of the executive committee as provided in the
+7 commission's bylaws.
+8 (d) The executive committee shall meet at least annually.
+9 (i) Executive committee meetings must be open to the public, except that the executive committee
+10 may meet in a closed, nonpublic meeting as provided in subsection (6)(b).
+11 (ii) The executive committee shall give 7 days' notice of its meetings, posted on its website, and as
+12 determined to provide notice to persons with an interest in the business of the commission.
+13 (iii) The executive committee may hold a special meeting in accordance with subsection (6)(a)(ii) of
+14 this section.
+15 (5) The commission shall adopt and provide to the member states an annual report.
+16 (6) (a) All meetings must be open to the public, except that the commission may meet in a closed,
+17 nonpublic meeting as provided in subsection (6)(b) of this section.
+18 (i) Public notice for all meetings of the full commission of meetings must be given in the same
+19 manner as required under the rulemaking provisions in section 12, except that the commission may hold a
+20 special meeting as provided in subsection (6)(a)(ii) of this section.
+21 (ii) The commission may hold a special meeting when it must meet to conduct emergency
+22 business by giving 48 hours' notice to all commissioners, on the commission's website, and by other means as
+23 provided in the commission's rules. The commission’s legal counsel shall certify that the commission's need to
+24 meet qualifies as an emergency.
+25 (b) The commission or the executive committee or other committees of the commission may
+26 convene in a closed, nonpublic meeting for the commission or executive committee or other committees of the
+27 commission to receive legal advice or to discuss:
+28 (i) noncompliance of a member state with its obligations under the compact;
+- 16 - LC 499
+
+70th Legislature 2027 LC 0499
+1 (ii) the employment, compensation, discipline, or other matters, practices, or procedures related to
+2 specific employees;
+3 (iii) current or threatened discipline of a licensee by the commission or by a member state's
+4 licensing authority;
+5 (iv) current, threatened, or reasonably anticipated litigation;
+6 (v) negotiation of contracts for the purchase, lease, or sale of goods, services, or real estate;
+7 (vi) accusing any person of a crime or formally censuring any person;
+8 (vii) trade secrets or commercial or financial information that is privileged or confidential;
+9 (viii) information of a personal nature where disclosure would constitute a clearly unwarranted
+10 invasion of personal privacy;
+11 (ix) investigative records compiled for law enforcement purposes;
+12 (x) information related to any investigative reports prepared by or on behalf of or for use of the
+13 commission or other committee charged with responsibility of investigation or determination of compliance
+14 issues pursuant to the compact;
+15 (xi) matters specifically exempted from disclosure by federal or member state law; or
+16 (xii) other matters as promulgated by the commission by rule.
+17 (c) If a meeting or portion of a meeting is closed, the presiding officer shall state that the meeting
+18 will be closed and reference each relevant exempting provision. Such reference must be recorded in the
+19 minutes.
+20 (d) The commission shall keep minutes that fully and clearly describe all matters discussed in a
+21 meeting and shall provide a full and accurate summary of actions taken and the reasons therefore, including a
+22 description of the views expressed. All documents considered in connection with an action must be identified in
+23 such minutes. All minutes and documents of a closed meeting must remain under seal, subject to release only
+24 by a majority vote of the commission or order of a court of competent jurisdiction.
+25 (7) The commission:
+26 (a) shall pay or provide for the payment of the reasonable expenses of its establishment,
+27 organization, and ongoing activities;
+28 (b) may accept all appropriate revenue sources as provided in subsection (3)(m) of this section;
+- 17 - LC 499
+
+70th Legislature 2027 LC 0499
+1 (c) may levy on and collect an annual assessment from each member state and impose fees on
+2 licensees of member states to whom it grants a multistate license to cover the cost of the operations and
+3 activities of the commission and its staff, which must be in a total amount sufficient to cover its annual budget
+4 as approved each year for which revenue is not provided by other sources. The aggregate annual assessment
+5 amount for member states must be allocated based upon a formula that the commission shall promulgate by
+6 rule.
+7 (d) may not incur obligations of any kind prior to securing the funds adequate to meet the same.
+8 The commission may not pledge the credit of any of the member states, except by and with the authority of the
+9 member state.
+10 (e) shall keep accurate accounts of all receipts and disbursements. The receipts and
+11 disbursements of the commission must be subject to the financial review and accounting procedures
+12 established under its bylaws. However, all receipts and disbursements of funds handled by the commission
+13 must be subject to an annual financial review by a certified or licensed public accountant, and the report of the
+14 financial review must be included in and become part of the annual report of the commission.
+15 (8) (a) The members, officers, executive director, employees, and representatives of the
+16 commission must be immune from suit and liability, both personally and in their official capacity, for any claim
+17 for damage to or loss of property or personal injury or other civil liability caused by or arising out of any actual or
+18 alleged act, error, or omission that occurred, or that the person against whom the claim is made had a
+19 reasonable basis for believing occurred within the scope of commission employment, duties, or responsibilities;
+20 provided that nothing in this subsection (8)(a) may be construed to protect any such person from suit or liability
+21 for any damage, loss, injury, or liability caused by the intentional or willful or wanton misconduct of that person.
+22 The procurement of insurance of any type by the commission may not in any way compromise or limit the
+23 immunity granted hereunder.
+24 (b) The commission shall defend any member, officer, executive director, employee, and
+25 representative of the commission in any civil action seeking to impose liability arising out of any actual or
+26 alleged act, error, or omission that occurred within the scope of commission employment, duties, or
+27 responsibilities, or as determined by the commission that the person against whom the claim is made had a
+28 reasonable basis for believing occurred within the scope of commission employment, duties, or responsibilities;
+- 18 - LC 499
+
+70th Legislature 2027 LC 0499
+1 provided that nothing herein may be construed to prohibit that person from retaining their own counsel at their
+2 own expense; and provided further, that the actual or alleged act, error, or omission did not result from that
+3 person's intentional or willful or wanton misconduct.
+4 (c) The commission shall indemnify and hold harmless any member, officer, executive director,
+5 employee, and representative of the commission for the amount of any settlement or judgment obtained against
+6 that person arising out of any actual or alleged act, error, or omission that occurred within the scope of
+7 commission employment, duties, or responsibilities, or that such person had a reasonable basis for believing
+8 occurred within the scope of commission employment, duties, or responsibilities, provided that the actual or
+9 alleged act, error, or omission did not result from the intentional or willful or wanton misconduct of that person.
+10 (d) Nothing herein may be construed as a limitation on the liability of any licensee for professional
+11 malpractice or misconduct, which must be governed solely by any other applicable state laws.
+12 (e) Nothing in this compact may be interpreted to waive or otherwise abrogate a member state's
+13 state action immunity or state action affirmative defense with respect to antitrust claims under the Sherman Act,
+14 Clayton Act, or any other state or federal antitrust or anticompetitive law or regulation.
+15 (f) Nothing in this compact may be construed to be a waiver of sovereign immunity by the member
+16 states or by the commission.
+17 SECTION 11
+18 DATA SYSTEM
+19 (1) The commission shall provide for the development, maintenance, operation, and utilization of a
+20 coordinated data system.
+21 (2) The commission shall assign each applicant for a multistate license a unique identifier, as
+22 determined by the rules of the commission.
+23 (3) Notwithstanding any other provision of state law to the contrary, a member state shall submit a
+24 uniform data set to the data system on all individuals to whom this compact is applicable as required by the
+25 rules of the commission, including:
+26 (a) identifying information;
+27 (b) licensure data;
+28 (c) adverse actions against a license and information related thereto;
+- 19 - LC 499
+
+70th Legislature 2027 LC 0499
+1 (d) nonconfidential information related to alternative program participation, the beginning and
+2 ending dates of such participation, and other information related to such participation not made confidential
+3 under member state law;
+4 (e) any denial of application for licensure and the reasons for such denial;
+5 (f) the presence of current significant investigative information; and
+6 (g) other information that may facilitate the administration of this compact or the protection of the
+7 public, as determined by the rules of the commission.
+8 (4) The records and information provided to a member state pursuant to this compact or through
+9 the data system, when certified by the commission or an agent thereof, constitutes the authenticated business
+10 records of the commission and must be entitled to any associated hearsay exception in any relevant judicial,
+11 quasi-judicial, or administrative proceedings in a member state.
+12 (5) Current significant investigative information pertaining to a licensee in any member state will
+13 only be available to other member states.
+14 (6) It is the responsibility of the member states to report any adverse action against a licensee and
+15 to monitor the database to determine whether adverse action has been taken against a licensee. Adverse
+16 action information pertaining to a licensee in any member state will be available to any other member state.
+17 (7) Member states contributing information to the data system may designate information that may
+18 not be shared with the public without the express permission of the contributing state.
+19 (8) Any information submitted to the data system that is subsequently expunged pursuant to
+20 federal law or the laws of the member state contributing the information must be removed from the data system.
+21 SECTION 12
+22 RULEMAKING
+23 (1) The commission shall promulgate reasonable rules to effectively and efficiently implement and
+24 administer the purposes and provisions of the compact. A rule is invalid and has no force or effect only if a court
+25 of competent jurisdiction holds that the rule is invalid because the commission exercised its rulemaking
+26 authority in a manner that is beyond the scope and purposes of the compact, or the powers granted hereunder,
+27 or based upon another applicable standard of review.
+28 (2) The rules of the commission must have the force of law in each member state, provided
+- 20 - LC 499
+
+70th Legislature 2027 LC 0499
+1 however that where the rules of the commission conflict with the laws of the member state that establish the
+2 member state's laws, regulations, and applicable standards that govern the practice of social work as held by a
+3 court of competent jurisdiction, the rules of the commission are ineffective in that state to the extent of the
+4 conflict.
+5 (3) The commission shall exercise its rulemaking powers pursuant to the criteria set forth in this
+6 section and the rules adopted thereunder. Rules become binding on the day following adoption or the date
+7 specified in the rule or amendment, whichever is later.
+8 (4) If a majority of the legislatures of the member states rejects a rule or portion of a rule, by
+9 enactment of a statute or resolution in the same manner used to adopt the compact within 4 years of the date of
+10 adoption of the rule, then such rule must have no further force and effect in any member state.
+11 (5) Rules must be adopted at a regular or special meeting of the commission.
+12 (6) Prior to adoption of a proposed rule, the commission shall hold a public hearing and allow
+13 persons to provide oral and written comments, data, facts, opinions, and arguments.
+14 (7) Prior to adoption of a proposed rule by the commission, and at least 30 days in advance of the
+15 meeting at which the commission will hold a public hearing on the proposed rule, the commission shall provide
+16 a notice of proposed rulemaking:
+17 (a) on the website of the commission or other publicly accessible platform;
+18 (b) to persons who have requested notice of the commission's notices of proposed rulemaking;
+19 and
+20 (c) in such other ways as the commission may by rule specify.
+21 (8) The notice of proposed rulemaking must include:
+22 (a) the time, date, and location of the public hearing at which the commission will hear public
+23 comments on the proposed rule and, if different, the time, date, and location of the meeting where the
+24 commission will consider and vote on the proposed rule;
+25 (b) if the hearing is held via telecommunication, video conference, or other electronic means, the
+26 commission shall include the mechanism for access to the hearing in the notice of proposed rulemaking;
+27 (c) the text of the proposed rule and the reason therefor;
+28 (d) a request for comments on the proposed rule from any interested person; and
+- 21 - LC 499
+
+70th Legislature 2027 LC 0499
+1 (e) the manner in which interested persons may submit written comments.
+2 (9) All hearings will be recorded. A copy of the recording and all written comments and documents
+3 received by the commission in response to the proposed rule must be available to the public.
+4 (10) Nothing in this section may be construed as requiring a separate hearing on each rule. Rules
+5 may be grouped for the convenience of the commission at hearings required by this section.
+6 (11) The commission shall, by majority vote of all members, take final action on the proposed rule
+7 based on the rulemaking record and the full text of the rule.
+8 (a) The commission may adopt changes to the proposed rule provided the changes do not enlarge
+9 the original purpose of the proposed rule.
+10 (b) The commission shall provide an explanation of the reasons for substantive changes made to
+11 the proposed rule as well as reasons for substantive changes not made that were recommended by
+12 commenters.
+13 (c) The commission shall determine a reasonable effective date for the rule. Except for an
+14 emergency as provided in subsection (12), the effective date of the rule must be no sooner than 30 days after
+15 issuing the notice that it adopted or amended the rule.
+16 (12) Upon determination that an emergency exists, the commission may consider and adopt an
+17 emergency rule within 48 hours' notice, with opportunity to comment, provided that the usual rulemaking
+18 procedures provided in the compact and in this section must be retroactively applied to the rule as soon as
+19 reasonably possible, in no event later than 90 days after the effective date of the rule. For the purposes of this
+20 provision, an emergency rule is one that must be adopted immediately to:
+21 (a) meet an imminent threat to public health, safety, or welfare;
+22 (b) prevent a loss of commission or member state funds;
+23 (c) meet a deadline for the promulgation of a rule that is established by federal law or rule; or
+24 (d) protect public health and safety.
+25 (13) The commission or an authorized committee of the commission may direct revisions to a
+26 previously adopted rule for purposes of correcting typographical errors, errors in format, errors in consistency,
+27 or grammatical errors. Public notice of any revisions must be posted on the website of the commission. The
+28 revision must be subject to challenge by any person for a period of 30 days after posting. The revision may be
+- 22 - LC 499
+
+70th Legislature 2027 LC 0499
+1 challenged only on grounds that the revision results in a material change to a rule. A challenge must be made
+2 in writing and delivered to the commission prior to the end of the notice period. If no challenge is made, the
+3 revision will take effect without further action. If the revision is challenged, the revision may not take effect
+4 without the approval of the commission.
+5 (14) No member state's rulemaking requirements may apply under this compact.
+6 SECTION 13
+7 OVERSIGHT, DISPUTE RESOLUTION, AND ENFORCEMENT
+8 (1) (a) The executive and judicial branches of state government in each member state shall
+9 enforce this compact and take all actions necessary and appropriate to implement the compact.
+10 (b) Except as otherwise provided in this compact, venue is proper and judicial proceedings by or
+11 against the commission must be brought solely and exclusively in a court of competent jurisdiction where the
+12 principal office of the commission is located. The commission may waive venue and jurisdictional defenses to
+13 the extent it adopts or consents to participate in alternative dispute resolution proceedings. Nothing herein may
+14 affect or limit the selection or propriety of venue in any action against a licensee for professional malpractice,
+15 misconduct, or any such similar matter.
+16 (c) The commission is entitled to receive service of process in any proceeding regarding the
+17 enforcement or interpretation of the compact and must have standing to intervene in such a proceeding for all
+18 purposes. Failure to provide the commission service of process shall render a judgment or order void as to the
+19 commission, this compact, or promulgated rules.
+20 (2) Default, technical assistance, and termination:
+21 (a) If the commission determines that a member state has defaulted in the performance of its
+22 obligations or responsibilities under this compact or the promulgated rules, the commission shall provide written
+23 notice to the defaulting state. The notice of default must describe the default, the proposed means of curing the
+24 default, and any other action that the commission may take, and must offer training and specific technical
+25 assistance regarding the default.
+26 (b) The commission shall provide a copy of the notice of default to the other member states.
+27 (3) If a state in default fails to cure the default, the defaulting state may be terminated from the
+28 compact upon an affirmative vote of a majority of the delegates of the member states, and all rights, privileges
+- 23 - LC 499
+
+70th Legislature 2027 LC 0499
+1 and benefits conferred on that state by this compact may be terminated on the effective date of termination. A
+2 cure of the default does not relieve the offending state of obligations or liabilities incurred during the period of
+3 default.
+4 (4) Termination of membership in the compact may be imposed only after all other means of
+5 securing compliance have been exhausted. Notice of intent to suspend or terminate must be given by the
+6 commission to the governor, the majority and minority leaders of the defaulting state's legislature, the defaulting
+7 state's state licensing authority, and each of the member states' state licensing authority.
+8 (5) A state that has been terminated is responsible for all assessments, obligations, and liabilities
+9 incurred through the effective date of termination, including obligations that extend beyond the effective date of
+10 termination.
+11 (6) Upon the termination of a state's membership from this compact, that state shall immediately
+12 provide notice to all licensees within that state of such termination. The terminated state shall continue to
+13 recognize all licenses granted pursuant to this compact for a minimum of 6 months after the date of said notice
+14 of termination.
+15 (7) The commission may not bear any costs related to a state that is found to be in default or that
+16 has been terminated from the compact unless agreed upon in writing between the commission and the
+17 defaulting state.
+18 (8) The defaulting state may appeal the action of the commission by petitioning the U.S. district
+19 court for the District of Columbia or the federal district where the commission has its principal offices. The
+20 prevailing party must be awarded all costs of such litigation, including reasonable attorney fees.
+21 (9) (a) Upon request by a member state, the commission shall attempt to resolve disputes related
+22 to the compact that arise among member states and between member and nonmember states.
+23 (b) The commission shall promulgate a rule providing for both mediation and binding dispute
+24 resolution for disputes as appropriate.
+25 (10) (a) By majority vote as provided by rule, the commission may initiate legal action against a
+26 member state in default in the U.S. district court for the District of Columbia or the federal district where
+27 the commission has its principal offices to enforce compliance with the provisions of the compact and its
+28 promulgated rules. The relief sought may include both injunctive relief and damages. In the event judicial
+- 24 - LC 499
+
+70th Legislature 2027 LC 0499
+1 enforcement is necessary, the prevailing party must be awarded all costs of such litigation, including
+2 reasonable attorney fees. The remedies herein may not be the exclusive remedies of the commission. The
+3 commission may pursue any other remedies available under federal or the defaulting member state's law.
+4 (b) A member state may initiate legal action against the commission in the U.S. district court for the
+5 District of Columbia or the federal district where the commission has its principal offices to enforce compliance
+6 with the provisions of the compact and its promulgated rules. The relief sought may include both injunctive relief
+7 and damages. In the event judicial enforcement is necessary, the prevailing party must be awarded all costs of
+8 such litigation, including reasonable attorney fees.
+9 (c) No person other than a member state may enforce this compact against the commission.
+10 SECTION 14
+11 EFFECTIVE DATE, WITHDRAWAL, AND AMENDMENT
+12 (1) The compact must come into effect on the date on which the compact statute is enacted into
+13 law in the seventh member state.
+14 (a) On or after the effective date of the compact, the commission shall convene and review the
+15 enactment of each of the first seven member states, or charter member states, to determine if the statute
+16 enacted by each such charter member state is materially different than the model compact statute.
+17 (i) A charter member state whose enactment is found to be materially different from the model
+18 compact statute must be entitled to the default process set forth in section 13.
+19 (ii) If any member state is later found to be in default, or is terminated or withdraws from the
+20 compact, the commission shall remain in existence and the compact must remain in effect even if the number
+21 of member states should be less than seven.
+22 (b) Member states enacting the compact after the seven initial charter member states are subject
+23 to the process set forth in section 10(3)(u) to determine if their enactments are materially different from the
+24 model compact statute and whether they qualify for participation in the compact.
+25 (c) All actions taken for the benefit of the commission or in furtherance of the purposes of the
+26 administration of the compact prior to the effective date of the compact or the commission coming into
+27 existence must be considered to be actions of the commission unless specifically repudiated by the
+28 commission.
+- 25 - LC 499
+
+70th Legislature 2027 LC 0499
+1 (d) Any state that joins the compact after the commission's initial adoption of the rules and bylaws
+2 must be subject to the rules and bylaws as they exist on the date on which the compact becomes law in that
+3 state. Any rule that has been previously adopted by the commission has the full force and effect of law on the
+4 day the compact becomes law in that state.
+5 (2) Any member state may withdraw from this compact by enacting a statute repealing the same.
+6 (a) A member state's withdrawal may not take effect until 180 days after enactment of the
+7 repealing statute.
+8 (b) Withdrawal may not affect the continuing requirement of the withdrawing state's licensing
+9 authority to comply with the investigative and adverse action reporting requirements of this compact prior to the
+10 effective date of withdrawal.
+11 (c) Upon the enactment of a statute withdrawing from this compact, a state shall immediately
+12 provide notice of such withdrawal to all licensees within that state. Notwithstanding any subsequent statutory
+13 enactment to the contrary, such withdrawing state shall continue to recognize all licenses granted pursuant to
+14 this compact for a minimum of 180 days after the date of such notice of withdrawal.
+15 (3) Nothing contained in this compact may be construed to invalidate or prevent any licensure
+16 agreement or other cooperative arrangement between a member state and a nonmember state that does not
+17 conflict with the provisions of this compact.
+18 (4) This compact may be amended by the member states. No amendment to this compact may
+19 become effective and binding upon any member state until it is enacted into the laws of all member states.
+20 SECTION 15
+21 CONSTRUCTION AND SEVERABILITY
+22 (1) This compact and the commission's rulemaking authority must be liberally construed to
+23 effectuate the purposes and the implementation and administration of the compact. Provisions of the compact
+24 expressly authorizing or requiring the promulgation of rules may not be construed to limit the commission's
+25 rulemaking authority solely for those purposes.
+26 (2) The provisions of this compact are severable and if any phrase, clause, sentence, or provision
+27 of this compact is held by a court of competent jurisdiction to be contrary to the constitution of any member
+28 state, a state seeking participation in the compact, or of the United States, or the applicability thereof to any
+- 26 - LC 499
+
+70th Legislature 2027 LC 0499
+1 government, agency, person, or circumstance is held to be unconstitutional by a court of competent jurisdiction,
+2 the validity of the remainder of this compact and the applicability thereof to any other government, agency,
+3 person, or circumstance may not be affected thereby.
+4 (3) Notwithstanding subsection (2) of this section, the commission may deny a state's participation
+5 in the compact or, in accordance with the requirements of section 13(2), terminate a member state's
+6 participation in the compact, if it determines that a constitutional requirement of a member state is a material
+7 departure from the compact. Otherwise, if this compact is held to be contrary to the constitution of any member
+8 state, the compact must remain in full force and effect as to the remaining member states and in full force and
+9 effect as to the member state affected as to all severable matters.
+10 SECTION 16
+11 CONSISTENT EFFECT AND CONFLICT WITH OTHER STATE LAWS
+12 (1) A licensee providing services in a remote state under a multistate authorization to practice shall
+13 adhere to the laws and regulations, including laws, regulations, and applicable standards, of the remote state
+14 where the client is located at the time care is rendered.
+15 (2) Nothing herein may prevent or inhibit the enforcement of any other law of a member state that
+16 is not inconsistent with the compact.
+17 (3) Any laws, statutes, regulations, or other legal requirements in a member state in conflict with
+18 the compact are superseded to the extent of the conflict.
+19 (4) All permissible agreements between the commission and the member states are binding in
+20 accordance with their terms.
+21
+22 NEW SECTION. Section 2. Codification instruction. [Section 1] is intended to be codified as an
+23 integral part of Title 37, chapter 39, and the provisions of Title 37, chapter 39, apply to [section 1].
+24
+25 - END -
+- 27 - LC 499

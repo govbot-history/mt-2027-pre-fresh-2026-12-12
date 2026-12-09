@@ -1,0 +1,206 @@
+Title: 
+Official Title: 
+Source: versions - LC0126.pdf
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+70th Legislature 2027 LC0126.1
+1 _____________ BILL NO. _____________
+2 INTRODUCED BY _________________________________________________
+3
+4 A BILL FOR AN ACT ENTITLED: “AN ACT REQUIRING A RIGHT OF APPRAISAL IN AUTOMOBILE
+5 INSURANCE POLICIES; PROVIDING FOR REQUIRED POLICY LANGUAGE; ALLOWING PARTIES TO
+6 INVOKE THE RIGHT TO APPRAISAL; PROVIDING TIMEFRAMES FOR THE DISPUTE RESOLUTION
+7 PROCESS; PROVIDING FOR THE APPOINTMENT OF UMPIRES; PROVIDING FOR A PRIVATE RIGHT OF
+8 ACTION FOR FAILURE TO COMPLY AND ENFORCEMENT BY THE COMMISSIONER OF INSURANCE;
+9 PROVIDING RULEMAKING AUTHORITY; AMENDING SECTIONS 33-18-201 AND 33-18-242, MCA; AND
+10 PROVIDING AN APPLICABILITY DATE.”
+11
+12 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF MONTANA:
+13
+14 NEW SECTION. Section 1. Right of appraisal -- required language in policy -- neutral experts --
+15 appointment of umpire -- rulemaking. (1) (a) An automobile insurance policy issued or delivered in the state
+16 must include a provision allowing the right to appraisal. The right to appraisal provision required by this section
+17 is intended to provide a type of dispute resolution process solely to determine the property loss when that
+18 amount is in dispute between the insurer and the policyholder or claimant. This section applies only to
+19 automobile insurance policies delivered, issued for delivery, or renewed in this state by an authorized insurer,
+20 as defined in 33-1-201. Except for fraud, or material misrepresentation relevant to the appraisal, the amount of
+21 loss determined by the appraisal process under this section is binding as to the insurer, policyholder, and
+22 claimant. The invocation of appraisal must be made within 180 days of the latter of a total loss acceptance
+23 offer, a total loss settlement offer, or completion of auto repairs.
+24 (b) The right to appraisal provision required by this section must include the following language or
+25 corresponding language that the insurer certifies is at least as favorable to the insured:
+26 "If . . . (the insurance company) . . . and the policyholder or claimant are unable to agree as to the
+27 amount of the property loss, either the insurer, policyholder, or claimant may make a written demand for an
+28 appraisal, and within 10 business days each party shall select a neutral expert and notify the other party of its
+- 1 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0126.1
+1 selection.
+2 The neutral experts shall inspect the vehicle that is the subject of the claim, appraise the actual cash
+3 value and the amount of loss, make separate findings regarding the amount of loss for each element of loss,
+4 and exchange their completed appraisals. The neutral experts shall complete the required review of the vehicle
+5 and exchange their written appraisal reports within 30 calendar days of being selected.
+6 If the neutral experts are unable to agree on the losses, the selected neutral experts shall appoint an
+7 umpire and submit their differences to the umpire.
+8 If the neutral experts do not appoint an umpire within 10 business days, either neutral expert may notify
+9 the commissioner and the commissioner shall randomly select a registered and competent umpire within 5
+10 business days.
+11 The amount of loss must be determined either by agreement of the two neutral experts or the umpire
+12 decision. An agreement by the neutral experts or the umpire decision is binding."
+13 (c) Each party is responsible for its appraisal expenses, and each party shall equally share the
+14 cost of the umpire.
+15 (2) (a) If the insurer and the policyholder or claimant fail to agree on the amount of a repair or a
+16 total loss, the policyholder or claimant has the right to exercise the right to appraisal process.
+17 (b) At the time the policyholder or claimant invokes appraisal, the insurer shall release the funds
+18 the insurer previously identified as covering the amount of loss.
+19 (c) The chosen neutral experts shall inspect the damaged motor vehicle within 10 business days
+20 after the written demand is received. The time limitation set forth in this subsection (2)(c) may be extended by
+21 mutual agreement between the insurer and the policyholder or claimant. The neutral expert selected by the
+22 insurer may not be:
+23 (i) an employee of the insurer or the insurer's affiliates; or
+24 (ii) employed by the repair facility that will conduct any repair on the vehicle.
+25 (d) If the neutral experts fail to inspect the damaged motor vehicle within the 10 business days, the
+26 neutral experts forfeit any right to inspect the damaged vehicle prior to repairs, and appraisals or any
+27 negotiations must be limited to labor time and the price of parts and may not, unless objective evidence to the
+28 contrary is provided by a neutral expert, involve disputes as to the existence of damage or the scope of repair.
+- 2 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0126.1
+1 (e) (i) If the neutral experts agree, the decision is mutually binding.
+2 (ii) If the two neutral experts fail to agree on the actual cash value or the amount of loss, the
+3 neutral experts may agree to appoint an umpire. The insurer may not submit the name of any adjuster currently
+4 employed by the insurer or any of its affiliates to be considered for the position of umpire. The decision made by
+5 an umpire selected by the neutral experts is mutually binding.
+6 (iii) If the two neutral experts are unable to agree upon an umpire within 10 business days, the
+7 neutral experts shall notify the commissioner. The commissioner shall randomly select a registered competent
+8 umpire within 5 business days. The umpire shall produce the appraisal within 15 days of selection. The neutral
+9 experts shall then submit their appraisal reports to the appointed umpire. The umpire shall make a binding
+10 decision setting the amount of the loss within 15 days.
+11 (f) The insurer shall pay the agreed-upon amount of award within 10 business days of the final
+12 appraisal settlement or decision.
+13 (3) (a) An appraisal under this section does not affect any applicable policy terms or provisions,
+14 and an appraisal award must be made in compliance with applicable policy terms and Montana law.
+15 (b) At the time of the initial offer to settle a claim, an insurer shall notify policyholders or claimants
+16 of the right to appraisal.
+17 (c) Insurers shall submit data on appraisal use, outcomes, and dollar-value changes in claims so
+18 the commissioner can provide the legislature and the public with more transparency and insight into the
+19 process. This requirement must be completed once a year in a format outlined by the commissioner in rule.
+20 (4) An insurer may only dispose of a total loss at an approved salvage yard pursuant to 75-10-520.
+21 The insurer may not abandon the vehicle for any reason at a storage facility, tow yard, body shop, or any other
+22 location where the vehicle may be located that is not in compliance with 75-10-520. An insurer's violation of 75-
+23 10-520 is an unfair trade practice under Title 33, chapter 18, and subject to enforcement by the commissioner
+24 under this title.
+25 (5) The commissioner may adopt rules relating to implementing standard right to appraisal
+26 notification language and format and the equitable rotation system for appointing umpires.
+27 (6) For the purposes of this section, the following definitions apply:
+28 (a) "Actual cash value" means the preloss fair market value of a motor vehicle immediately before
+- 3 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0126.1
+1 the occurrence of the loss, reflecting the price in an open and competitive retail market. Actual cash value must
+2 consider the vehicle’s condition, mileage, options, equipment, prior damage, market factors, and any other
+3 objectively measurable elements that affect market value. Except as allowed in 27-1-306, actual cash value
+4 does not mean "book" value or a depreciated cost formula and must represent the actual replacement value as
+5 of the date of loss.
+6 (b) "Amount of loss" refers solely to the valuation of the vehicle's physical damage and repair-
+7 related expenses arising from the loss, including necessary storage, towing, teardown, and original equipment
+8 manufacturer required repairs. Any losses due to rental expenses, loss-of-use damages, inconvenience
+9 damages, or other consequential damages or expenses would be separate from this section. Nothing in this
+10 section may be construed to impair, limit, or otherwise affect a policyholder's or claimant's right to pursue
+11 recovery of such damages outside of the right to appraisal process.
+12 (c) "Neutral expert" means a Montana-licensed adjuster with demonstrated experience in
+13 automobile damage and vehicle valuation who has not received payment or compensation of any type from the
+14 insurer, policyholder, or claimant named in the claim for the previous 30 days.
+15 (d) "Umpire" means a person selected by the neutral experts or, if the neutral experts cannot
+16 agree, by the commissioner. An umpire is required to hold an active Montana adjuster license and must
+17 demonstrate experience in automobile damage and vehicle valuations.
+18
+19 Section 2. Section 33-18-201, MCA, is amended to read:
+20 "33-18-201. Unfair claim settlement practices prohibited. A person may not, with such frequency
+21 as to indicate a general business practice, do any of the following:
+22 (1) misrepresent pertinent facts or insurance policy provisions relating to coverages at issue;
+23 (2) fail to acknowledge and act reasonably promptly upon communications with respect to claims
+24 arising under insurance policies;
+25 (3) fail to adopt and implement reasonable standards for the prompt investigation of claims arising
+26 under insurance policies;
+27 (4) refuse to pay claims without conducting a reasonable investigation based on all available
+28 information;
+- 4 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0126.1
+1 (5) fail to affirm or deny coverage of claims within a reasonable time after proof of loss statements
+2 have been completed;
+3 (6) neglect to attempt in good faith to effectuate prompt, fair, and equitable settlements of claims in
+4 which liability has become reasonably clear;
+5 (7) compel insureds to institute litigation to recover amounts due under an insurance policy by
+6 offering substantially less than the amounts ultimately recovered in actions brought by the insureds;
+7 (8) attempt to settle a claim for less than the amount to which a reasonable person would have
+8 believed the person was entitled by reference to written or printed advertising material accompanying or made
+9 part of an application;
+10 (9) attempt to settle claims on the basis of an application that was altered without notice to or
+11 knowledge or consent of the insured;
+12 (10) make claims payments to insureds or beneficiaries not accompanied by statements setting
+13 forth the coverage under which the payments are being made;
+14 (11) make known to insureds or claimants a policy of appealing from arbitration awards in favor of
+15 insureds or claimants for the purpose of compelling them to accept settlements or compromises less than the
+16 amount awarded in arbitration;
+17 (12) delay the investigation or payment of claims by requiring an insured, claimant, or physician of
+18 either to submit a preliminary claim report and then requiring the subsequent submission of formal proof of loss
+19 forms, both of which submissions contain substantially the same information;
+20 (13) fail to promptly settle claims, if liability has become reasonably clear, under one portion of the
+21 insurance policy coverage in order to influence settlements under other portions of the insurance policy
+22 coverage;
+23 (14) fail to promptly provide a reasonable explanation of the basis in the insurance policy in relation
+24 to the facts or applicable law for denial of a claim or for the offer of a compromise settlement; or
+25 (15) upon request of a policyholder or a producer designated by a policyholder, fail to provide a list
+26 of claims charged against a policy as required by 33-15-1126; or
+27 (16) fail to allow a party the right to appraisal or otherwise fail to comply with [section 1], including
+28 an insurer's failure to comply with 75-10-520."
+- 5 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0126.1
+1
+2 Section 3. Section 33-18-242, MCA, is amended to read:
+3 "33-18-242. Independent cause of action -- burden of proof. (1) An insured or a third-party
+4 claimant has an independent cause of action against an insurer for actual damages caused by the insurer's
+5 violation of 33-18-201(1), (4), (5), (6), (9), or (13), or (16).
+6 (2) In an action under this section, a plaintiff is not required to prove that the violations were of
+7 such frequency as to indicate a general business practice.
+8 (3) An insured who has suffered damages as a result of the handling of an insurance claim may
+9 bring an action against the insurer for breach of the insurance contract, for fraud, or pursuant to this section, but
+10 not under any other theory or cause of action. An insured may not bring an action for bad faith in connection
+11 with the handling of an insurance claim.
+12 (4) A third-party claimant who has suffered damages as a result of the handling of an insurance
+13 claim may bring an action against the insurer for fraud or pursuant to this section, but not under any other
+14 theory or cause of action. A third-party claimant may not bring an action for bad faith in connection with the
+15 handling of an insurance claim.
+16 (5) In an action under this section, the court or jury may award such damages as were proximately
+17 caused by the violation of 33-18-201(1), (4), (5), (6), (9), or (13), or (16). Exemplary damages may also be
+18 assessed in accordance with 27-1-221.
+19 (6) An insurer may not be held liable under this section if the insurer had a reasonable basis in law
+20 or in fact for contesting the claim or the amount of the claim, whichever is in issue.
+21 (7) (a) An insured may file an action under this section, together with any other cause of action the
+22 insured has against the insurer. Actions may be bifurcated for trial where justice so requires.
+23 (b) A third-party claimant may not file an action under this section until after the underlying claim
+24 has been settled or a judgment entered in favor of the claimant on the underlying claim.
+25 (8) The period prescribed for commencement of an action under this section is:
+26 (a) for an insured, within 2 years from the date of the violation of 33-18-201; and
+27 (b) for a third-party claimant, within 1 year from the date of the settlement of or the entry of
+28 judgment on the underlying claim.
+- 6 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0126.1
+1 (9) As used in this section, the term "insurer" does not include a person, firm, or corporation
+2 utilizing a captive insurance company to pay claims made against it, unless that captive insurance group is a
+3 captive risk retention group."
+4
+5 NEW SECTION. Section 4. Codification instruction. [Section 1] is intended to be codified as an
+6 integral part of Title 33, chapter 15, and the provisions of Title 33, chapter 15, apply to [section 1].
+7
+8 NEW SECTION. Section 5. Applicability. [This act] applies to motor vehicle insurance policies
+9 issued or renewed on or after January 1, 2028.
+10 - END -
+- 7 - Authorized Print Version – ****

@@ -1,0 +1,272 @@
+Title: 
+Official Title: 
+Source: versions - LC0521.pdf
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+70th Legislature 2027 LC 0521
+1 _____________ BILL NO. _____________
+2 INTRODUCED BY _________________________________________________
+(Primary Sponsor)
+3 BY REQUEST OF THE DEPARTMENT OF NATURAL RESOURCES AND CONSERVATION
+4
+5 A BILL FOR AN ACT ENTITLED: “AN ACT REVISING LAWS RELATED TO SAGE GROUSE MANAGEMENT;
+6 TRANSFERRING THE MONTANA SAGE GROUSE OVERSIGHT TEAM FROM THE GOVERNOR'S OFFICE
+7 TO THE DEPARTMENT OF NATURAL RESOURCES AND CONSERVATION; REVISING MEMBERSHIP OF
+8 THE OVERSIGHT TEAM; REVISING GRANT ELIGIBILITY UNDER THE MONTANA GREATER SAGE
+9 GROUSE ACT; REVISING LEASES AND EASEMENT REQUIREMENTS UNDER THE MONTANA GREATER
+10 SAGE GROUSE ACT; PROVIDING DEFINITIONS; AMENDING SECTIONS 2-15-243, 87-1-201, 87-5-903, 87-
+11 5-910, AND 87-5-912, MCA; AND PROVIDING AN EFFECTIVE DATE.”
+12
+13 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF MONTANA:
+14
+15 Section 1. Section 2-15-243, MCA, is amended to read:
+16 "2-15-243. Montana sage grouse oversight team -- composition. (1) There is a Montana sage
+17 grouse oversight team. The oversight team is attached to the governor's office department of natural resources
+18 and conversation for administrative purposes only, as prescribed in 2-15-121.
+19 (2) The oversight team consists of:
+20 (a) the directors or their designees of the departments of:
+21 (i) environmental quality;
+22 (ii) fish, wildlife, and parks;
+23 (iii) natural resources and conservation; and
+24 (iv) transportation;
+25 (b) the administrator of the division of oil and gas conservation within the department of natural
+26 resources and conservation;
+27 (c) one member of the rangeland resources committee established in 2-15-3305;
+28 (d) one member of the senate appointed by the president of the senate;
+- 1 - LC 521
+
+70th Legislature 2027 LC 0521
+1 (e) one member of the house of representatives appointed by the speaker of the house; and
+2 (f) a designated representative of the governor. The governor's designated representative is the
+3 presiding officer of the oversight team.
+4 (3) The director of the department of natural resources and conservation or their designee is the
+5 presiding officer of the oversight team.
+6 (3) (4) The oversight team shall meet at least quarterly to fulfill the requirements of Title 87, chapter 5,
+7 part 9. Each meeting must be recorded electronically.
+8 (4) (5) Unless otherwise provided by law, each member is entitled to be reimbursed for travel
+9 expenses, as provided for in 2-18-501 through 2-18-503, incurred while performing oversight team duties."
+10
+11 Section 2. Section 87-1-201, MCA, is amended to read:
+12 "87-1-201. Powers and duties. (1) Except as provided in subsection (13), the department shall
+13 supervise all the wildlife, fish, game, game and nongame birds, waterfowl, and the game and fur-bearing
+14 animals of the state and may implement voluntary programs that encourage hunting access on private lands
+15 and that promote harmonious relations between landowners and the hunting public. The department possesses
+16 all powers necessary to fulfill the duties prescribed by law and to bring actions in the proper courts of this state
+17 for the enforcement of the fish and game laws and the rules adopted by the department.
+18 (2) Except as provided in subsection (13), the department shall enforce all the laws of the state
+19 regarding the protection, preservation, management, and propagation of fish, game, fur-bearing animals, and
+20 game and nongame birds within the state.
+21 (3) The department has the exclusive power to spend for the protection, preservation,
+22 management, and propagation of fish, game, fur-bearing animals, and game and nongame birds all state funds
+23 collected or acquired for that purpose, whether arising from state appropriation, licenses, fines, gifts, or
+24 otherwise. Money collected or received from the sale of hunting and fishing licenses or permits, from the sale of
+25 seized game or hides, from fines or damages collected for violations of the fish and game laws, or from
+26 appropriations or received by the department from any other sources is under the control of the department and
+27 is available for appropriation to the department.
+28 (4) The department may discharge any appointee or employee of the department for cause at any
+- 2 - LC 521
+
+70th Legislature 2027 LC 0521
+1 time.
+2 (5) The department may dispose of all property owned by the state used for the protection,
+3 preservation, management, and propagation of fish, game, fur-bearing animals, and game and nongame birds
+4 that is of no further value or use to the state and shall turn over the proceeds from the sale to the state
+5 treasurer to be credited to the fish and game account in the state special revenue fund.
+6 (6) (a) The department may not issue firearms within this state to anyone except:
+7 (i) wardens; and
+8 (ii) other qualified employees identified, trained, and certified by the department where necessary
+9 to perform assigned duties pursuant to subsection (7).
+10 (b) Wardens, as authorized officers under 87-1-502, are the only department employees with the
+11 authority to enforce provisions of state law or administrative rule.
+12 (7) (a) Department employees may be issued a firearm as allowed in subsection (6)(a)(ii) only after
+13 submitting a form of final approval as determined and approved by the department.
+14 (b) Department-issued firearms may be carried by an employee other than a warden only when the
+15 employee is engaged in work that requires the carrying of a firearm, as determined by the department.
+16 (c) When a department-issued firearm is no longer necessary to perform an employee's required
+17 duties, the employee shall return the issued firearm to secure storage in the regional office to which the
+18 employee is attached.
+19 (8) Except as provided in subsection (13), the department is authorized to make, promulgate, and
+20 enforce reasonable rules and regulations not inconsistent with the provisions of Title 87, chapter 2, that in its
+21 judgment will accomplish the purpose of chapter 2.
+22 (9) The department is authorized to promulgate rules relative to tagging, possession, or
+23 transportation of bear within or outside of the state.
+24 (10) (a) The department shall implement programs that:
+25 (i) manage wildlife, fish, game, and nongame animals in a manner that prevents the need for
+26 listing under 87-5-107 or under the federal Endangered Species Act, 16 U.S.C. 1531, et seq.;
+27 (ii) manage listed species, sensitive species, or a species that is a potential candidate for listing
+28 under 87-5-107 or under the federal Endangered Species Act, 16 U.S.C. 1531, et seq., in a manner that assists
+- 3 - LC 521
+
+70th Legislature 2027 LC 0521
+1 in the maintenance or recovery of those species;
+2 (iii) manage elk, deer, and antelope populations based on habitat estimates determined as
+3 provided in 87-1-322 and maintain elk, deer, and antelope population numbers at or below population estimates
+4 as provided in 87-1-323. In implementing an elk management plan, the department shall, as necessary to
+5 achieve harvest and population objectives, request that land management agencies open public lands and
+6 public roads to public access during the big game hunting season.
+7 (iv) in accordance with the forest management plan required by 87-1-622, address fire mitigation,
+8 pine beetle infestation, and wildlife habitat enhancement giving priority to forested lands in excess of 50
+9 contiguous acres in any state park, fishing access site, or wildlife management area under the department's
+10 jurisdiction.
+11 (b) In maintaining or recovering a listed species, a sensitive species, or a species that is a potential
+12 candidate for listing, the department shall seek, to the fullest extent possible, to balance maintenance or
+13 recovery of those species with the social and economic impacts of species maintenance or recovery.
+14 (c) Any management plan developed by the department pursuant to this subsection (10) is subject
+15 to the requirements of Title 75, chapter 1, part 1.
+16 (d) This subsection (10) does not affect the ownership or possession, as authorized under law, of
+17 a privately held listed species, a sensitive species, or a species that is a potential candidate for listing.
+18 (11) The department shall publish an annual game count, estimating to the department's best ability
+19 the numbers of each species of game animal, as defined in 87-2-101, in the hunting districts and administrative
+20 regions of the state. In preparing the publication, the department may incorporate field observations, hunter
+21 reporting statistics, or any other suitable method of determining game numbers. The publication must include
+22 an explanation of the basis used in determining the game count.
+23 (12) The department shall report current sage grouse population numbers, including the number of
+24 leks, to the Montana sage grouse oversight team, established in 2-15-243, and the environmental quality
+25 council in accordance with 5-11-210 on an annual basis. The report must include seasonal and historic
+26 population data available from the department or any other source.
+27 (13) The department may not regulate the use or possession of firearms, firearm accessories, or
+28 ammunition, including the chemical elements of ammunition used for hunting. This does not prevent:
+- 4 - LC 521
+
+70th Legislature 2027 LC 0521
+1 (a) the restriction of certain hunting seasons to the use of specified hunting arms, such as the
+2 establishment of special archery seasons and the special muzzleloader heritage hunting season established in
+3 87-1-304;
+4 (b) for human safety, the restriction of certain areas to the use of only specified hunting arms,
+5 including bows and arrows, traditional handguns, and muzzleloading rifles;
+6 (c) the restriction of the use of shotguns for the hunting of deer and elk pursuant to 87-6-401(1)(f);
+7 (d) the regulation of migratory game bird hunting pursuant to 87-3-403; or
+8 (e) the restriction of the use of rifles for bird hunting pursuant to 87-6-401(1)(g) or (1)(h).
+9 (14) The department shall publish an annual public report that shows the number of licenses sold to
+10 nonresidents in the previous license year for each species in which the purchase of a license or permit is
+11 required. The report must also show how many licenses were issued through opportunities or programs for
+12 nonresidents, such as those for the following:
+13 (a) youths;
+14 (b) college students;
+15 (c) nonresidents who were former residents;
+16 (d) nonresident licenses purchased by utilizing an outfitter preference point;
+17 (e) sponsorships by a landowner, family member, or current Montana resident; or
+18 (f) any other license opportunity or program for nonresidents.
+19 (15) The department shall publish an annual public report that shows the data on each hunting
+20 district for elk, deer, and antelope by both resident and nonresident hunters. The report must be created using
+21 currently available data and must include:
+22 (a) the estimated number of resident hunters, nonresident hunters, and total hunters who hunted in
+23 the district;
+24 (b) the estimated number of days the district was hunted by resident hunters, nonresident hunters,
+25 and total hunters;
+26 (c) the estimated average number of days that resident hunters, nonresident hunters, and total
+27 hunters used the district per hunter; and
+28 (d) the species being hunted in the district."
+- 5 - LC 521
+
+70th Legislature 2027 LC 0521
+1
+2 Section 3. Section 87-5-903, MCA, is amended to read:
+3 "87-5-903. Definitions. As used in this part, unless the context clearly indicates otherwise, the
+4 following definitions apply:
+5 (1) "Connectivity area" means an area that provides an important linkage among populations of
+6 sage grouse, particularly between core areas or priority populations in adjacent states and across international
+7 borders.
+8 (2) "Conservation bank" means a site or group of sites established through an agreement with the
+9 United States fish and wildlife service to provide ecological functions and services expressed as credits that are
+10 conserved and managed for sage grouse habitat and populations and used to offset debits occurring
+11 elsewhere.
+12 (3) "Core area" means an area that has the highest conservation value for sage grouse and has
+13 the greatest number of displaying male sage grouse and associated sage grouse habitat.
+14 (4) "Credit" means a defined unit of trade representing the accrual or attainment of resource
+15 functions or value at a proposed project site.
+16 (5) "Debit" means a defined unit of trade representing the loss of resource functions or value at an
+17 impact or project site. The unit of measure is the same as that for a credit within a specific mitigation system.
+18 (6) "Department" means the department of natural resources and conservation.
+19 (7) "Easement" means a conservation easement that is perpetual in duration.
+20 (7) (8) "General habitat" means an area providing habitat for sage grouse but not identified as a core
+21 area or connectivity area.
+22 (8) (9) "Habitat exchange" means a market-based system that facilitates the exchange of credits and
+23 debits between interested parties.
+24 (9) (10) "Habitat quantification tool" means the scientific method used to evaluate vegetation and
+25 environmental conditions related to the quality and quantity of sage grouse habitat and to quantify and calculate
+26 the value of credits and debits.
+27 (11) "Lease" means a conservation lease that is for a specifically limited duration.
+28 (10) (12) "Oversight team" means the Montana sage grouse oversight team established
+- 6 - LC 521
+
+70th Legislature 2027 LC 0521
+1 in 2-15-243.
+2 (13) "Permitting agency" means a state agency or other instrumentality of state government that has
+3 jurisdiction to review, approve, or authorize a project developer's request for new land uses or activities in a
+4 core area, connectivity area, or general habitat area.
+5 (11) (14) "Project developer" means an entity proposing an action that will result in a
+6 debit.
+7 (12) (15) "Sage grouse" means the greater sage-grouse (Centrocercus urophasianus)."
+8
+9 Section 4. Section 87-5-910, MCA, is amended to read:
+10 "87-5-910. Grants -- eligibility. (1) Subject to the provisions of 87-5-912, to be eligible to receive
+11 funds pursuant to this part, a proposed project must maintain, enhance, restore, expand, or benefit sage grouse
+12 habitat and populations for the heritage of Montana and its people through voluntary, incentive-based efforts,
+13 including:
+14 (a) reduction of conifer encroachment;
+15 (b) reduction of the spread of invasive weeds that harm sagebrush health or sage grouse habitat;
+16 (c) maintenance, restoration, or improvement of sagebrush health or quality;
+17 (d) purchase or acquisition or issuance of leases, term conservation easements, or permanent
+18 conservation easements that conserve or maintain sage grouse habitat, protect grazing lands, or conserve
+19 sage grouse populations;
+20 (e) incentives to reduce the conversion of grazing land to cropland;
+21 (f) restoration of cropland to grazing land;
+22 (g) modification of fire management to conserve sage grouse habitat and populations;
+23 (h) demarcation of fences to reduce sage grouse collisions;
+24 (i) reduction of unnatural perching platforms for raptors;
+25 (j) reduction of unnatural safe havens for predators;
+26 (k) sage grouse habitat enhancement that provides project developers the ability to use improved
+27 habitat for compensatory mitigation under 87-5-911;
+28 (l) establishment of a habitat exchange to develop and market credits consistent with the
+- 7 - LC 521
+
+70th Legislature 2027 LC 0521
+1 purposes of this part. The habitat exchange must be authorized by the United States fish and wildlife service
+2 and must use the habitat quantification tool to quantify and calculate the value of credits and debits. Funds may
+3 be allocated to a habitat exchange:
+4 (i) if the funds are used:
+5 (A) to create and market credits in a manner consistent with the habitat quantification tool;
+6 (B) for operational purposes, including monitoring the effectiveness of projects; or
+7 (C) for costs associated with establishing the habitat exchange; and
+8 (ii) if the habitat exchange reimburses the state for its proportionate share of proceeds generated
+9 from the sale of credits created with funds distributed pursuant to this part. Any proceeds received by the state
+10 pursuant to this subsection (1)(l)(ii) must be deposited in the sage grouse stewardship account established in
+11 87-5-909 and must be used only to acquire additional credits or for operational purposes, including monitoring
+12 the long-term effectiveness of compensatory mitigation projects.
+13 (m) other project proposals that the oversight team determines are consistent with the purposes of
+14 this part.
+15 (2) Projects proposed by grant applicants may involve land owned by multiple landowners,
+16 including state and federal land, provided that the majority of the involved acres are privately held and that the
+17 proposed project benefits sage grouse across all of the land included in the project.
+18 (3) Grants may be awarded only to organizations and agencies that hold and maintain
+19 conservation easements or leases or that are directly involved in sage grouse habitat mitigation and
+20 enhancement activities approved by the oversight team.
+21 (4) (3) Grants may not be used to supplement or replace the operating budget of an agency or
+22 organization except for budget items that directly relate to the purposes of the grant.
+23 (5) (4) If a grant is awarded to a proposed project that uses matching funds from a source that
+24 prohibits the generation of credits for compensatory mitigation, the oversight team, when possible, shall allocate
+25 the credits generated by the proposed project on a pro rata basis and make available for compensatory
+26 mitigation under 87-5-911 only those credits attributable to funds awarded pursuant to this section and any
+27 unrestricted matching funds."
+28
+- 8 - LC 521
+
+70th Legislature 2027 LC 0521
+1 Section 5. Section 87-5-912, MCA, is amended to read:
+2 "87-5-912. Leases and conservation easements. A lease or conservation easement selected to
+3 receive funds pursuant to this part binds the parties involved to an agreement. If funds are paid to a party for
+4 the acquisition of a lease or easement, in which the state is a third-party beneficiary to the lease or easement
+5 with the contingent right to enforce the terms of the lease or easement if the grantee fails to do so. The
+6 agreement must provide that the lease or easement may not be transferred for value, sold, or extinguished
+7 without consent of the department. The state may take legal action to enforce the terms of the lease or
+8 easement or to recover from the proceeds of the transfer for value, sale, or extinguishment the state's pro rata
+9 share of the proceeds based on the funds the state provided pursuant to this part for the creation of the lease or
+10 easement."
+11
+12 NEW SECTION. Section 6. Effective date. [This act] is effective July 1, 2027.
+13 - END -
+- 9 - LC 521

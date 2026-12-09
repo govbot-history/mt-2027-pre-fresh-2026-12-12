@@ -1,0 +1,224 @@
+Title: 
+Official Title: 
+Source: versions - LC0040.pdf
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+70th Legislature 2027 LC0040.1
+1 _____________ BILL NO. _____________
+2 INTRODUCED BY _________________________________________________
+3
+4 A BILL FOR AN ACT ENTITLED: “AN ACT GENERALLY REVISING LAWS RELATING TO SOCIAL
+5 INSURANCE BENEFITS; EXEMPTING FEDERAL OLD-AGE, SURVIVORS, AND DISABILITY INSURANCE
+6 BENEFITS FROM MONTANA INDIVIDUAL INCOME TAX; AMENDING SECTION 15-30-2120, MCA; AND
+7 PROVIDING A DELAYED EFFECTIVE DATE AND AN APPLICABILITY DATE.”
+8
+9 WHEREAS, Social Security is the federal Old-Age, Survivors, and Disability Insurance program
+10 established under Title II of the Social Security Act; and
+11 WHEREAS, this social insurance program provides benefits to eligible workers and their families upon
+12 retirement, disability, or death; and
+13 WHEREAS, exempting these social insurance benefits from Montana individual income tax allows
+14 beneficiaries to retain more of the benefits provided for their economic security.
+15
+16 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF MONTANA:
+17
+18 Section 1. Section 15-30-2120, MCA, is amended to read:
+19 "15-30-2120. Adjustments to federal taxable income to determine Montana taxable income. (1)
+20 The items in subsection (2) are added to and the items in subsection (3) are subtracted from federal taxable
+21 income to determine Montana taxable income.
+22 (2) The following are added to federal taxable income:
+23 (a) to the extent that it is not exempt from taxation by Montana under federal law, interest from
+24 obligations of a territory or another state or any political subdivision of a territory or another state and exempt-
+25 interest dividends attributable to that interest except to the extent already included in federal taxable income;
+26 (b) that portion of a shareholder's income under subchapter S. of Chapter 1 of the Internal
+27 Revenue Code that has been reduced by any federal taxes paid by the subchapter S. corporation on the
+28 income;
+- 1 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0040.1
+1 (c) depreciation or amortization taken on a title plant as defined in 33-25-105;
+2 (d) the recovery during the tax year of an amount deducted in any prior tax year to the extent that
+3 the amount recovered reduced the taxpayer's Montana income tax in the year deducted;
+4 (e) an item of income, deduction, or expense to the extent that it was used to calculate federal
+5 taxable income if the item was also used to calculate a credit against a Montana income tax liability;
+6 (f) a deduction for an income distribution from an estate or trust to a beneficiary that was included
+7 in the federal taxable income of an estate or trust in accordance with sections 651 and 661 of the Internal
+8 Revenue Code, 26 U.S.C. 651 and 661;
+9 (g) a withdrawal from a medical care savings account provided for in Title 15, chapter 61, used for
+10 a purpose other than an eligible medical expense or long-term care of the employee or account holder or a
+11 dependent of the employee or account holder;
+12 (h) a withdrawal from a first-time home buyer savings account provided for in Title 15, chapter 63,
+13 used for a purpose other than for eligible costs for the purchase of a single-family residence;
+14 (i) for a taxpayer that deducts the qualified business income deduction pursuant to section 199A
+15 of the Internal Revenue Code, 26 U.S.C. 199A, an amount equal to the qualified business income deduction
+16 claimed;
+17 (j) for an individual taxpayer that deducts state income taxes pursuant to section 164(a)(3) of the
+18 Internal Revenue Code, 26 U.S.C. 164(a)(3), an additional amount equal to the state income tax deduction
+19 claimed, not to exceed the amount required to reduce the federal itemized amount computed under section 161
+20 of the Internal Revenue Code, 26 U.S.C. 161, to the amount of the federal standard deduction allowable under
+21 section 63(c) of the Internal Revenue Code, 26 U.S.C. 63(c); and
+22 (k) for a pass-through entity, estate, or trust, the amount of state income taxes deducted pursuant
+23 to section 164(a)(3) of the Internal Revenue Code, 26 U.S.C. 164(a)(3).
+24 (3) To the extent they are included as income or gain or not already excluded as a deduction or
+25 expense in determining federal taxable income, the following are subtracted from federal taxable income:
+26 (a) a deduction for an income distribution from an estate or trust to a beneficiary in accordance
+27 with sections 651 and 661 of the Internal Revenue Code, 26 U.S.C. 651 and 661, recalculated according to the
+28 additions and subtractions in subsections (2) and (3)(b) through (3)(r);
+- 2 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0040.1
+1 (b) if exempt from taxation by Montana under federal law:
+2 (i) interest from obligations of the United States government and exempt-interest dividends
+3 attributable to that interest; and
+4 (ii) railroad retirement benefits;
+5 (c) (i) salary received from the armed forces by residents of Montana who are serving on active
+6 duty in the regular armed forces and who entered into active duty from Montana;
+7 (ii) the salary received by residents of Montana for active duty in the national guard. For the
+8 purposes of this subsection (3)(c)(ii), "active duty" means duty performed under an order issued to a national
+9 guard member pursuant to:
+10 (A) Title 10, U.S.C.; or
+11 (B) Title 32, U.S.C., for a homeland defense activity, as defined in 32 U.S.C. 901, or a contingency
+12 operation, as defined in 10 U.S.C. 101, and the person was a member of a unit engaged in a homeland
+13 defense activity or contingency operation.
+14 (iii) the amount received by a beneficiary pursuant to 10-1-1201; and
+15 (iv) all payments made under the World War I bonus law, the Korean bonus law, and the veterans'
+16 bonus law. Any income tax that has been or may be paid on income received from the World War I bonus law,
+17 Korean bonus law, and the veterans' bonus law is considered an overpayment and must be refunded upon the
+18 filing of an amended return and a verified claim for refund on forms prescribed by the department in the same
+19 manner as other income tax refund claims are paid.
+20 (d) annual contributions and income in a medical care savings account provided for in Title 15,
+21 chapter 61, and any withdrawal for payment of eligible medical expenses or for the long-term care of the
+22 employee or account holder or a dependent of the employee or account holder;
+23 (e) contributions or earnings withdrawn from a family education savings account provided for in
+24 Title 15, chapter 62, or from a qualified tuition program established and maintained by another state as
+25 provided in section 529(b)(1)(A)(ii) of the Internal Revenue Code, 26 U.S.C. 529(b)(1)(A)(ii), for qualified
+26 education expenses, as defined in 15-62-103, of a designated beneficiary;
+27 (f) interest and other income related to contributions that were made prior to January 1, 2024, that
+28 are retained in a first-time home buyer savings account provided for in Title 15, chapter 63, and any withdrawal
+- 3 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0040.1
+1 for payment of eligible costs for the first-time purchase of a single-family residence;
+2 (g) for each taxpayer that has attained the age of 65, an additional subtraction of $5,500;
+3 (h) the amount of a scholarship to an eligible student by a student scholarship organization
+4 pursuant to 15-30-3104;
+5 (i) a payment received by a private landowner for providing public access to public land pursuant
+6 to Title 76, chapter 17, part 1;
+7 (j) the amount of any refund or credit for overpayment of income taxes imposed by this state or
+8 any other taxing jurisdiction to the extent included in gross income for federal income tax purposes but not
+9 previously allowed as a deduction for Montana income tax purposes;
+10 (k) the recovery during the tax year of any amount deducted in any prior tax year to the extent that
+11 the recovered amount did not reduce the taxpayer's Montana income tax in the year deducted;
+12 (l) the amount of the gain recognized from the sale or exchange of a mobile home park as
+13 provided in 15-31-163;
+14 (m) payments from the Montana end of watch trust as provided in 2-15-2041;
+15 (n) (i) subject to subsection (9), a portion of military pensions or military retirement income as
+16 calculated pursuant to subsection (8) that is received by a retired member of:
+17 (A) the armed forces of the United States, as defined in 10 U.S.C. 101;
+18 (B) the Montana army national guard or the army national guard of other states;
+19 (C) the Montana air national guard or the air national guard of other states; or
+20 (D) a reserve component, as defined in 38 U.S.C. 101, of the United States armed forces; and
+21 (ii) subject to subsection (9), up to 50% of all income received as survivor benefits for military
+22 service provided for in subsections (3)(n)(i)(A) through (3)(n)(i)(D);
+23 (o) subject to subsection (10), for each taxpayer that is a qualified volunteer firefighter or volunteer
+24 emergency care provider, an additional subtraction of $3,000;
+25 (p) income received from the manufacture of ammunition components by an entity, owner, or
+26 partner engaged in the primary business of the manufacture of ammunition components as provided in 30-20-
+27 207; and
+28 (q) income attributable to providing a bona fide loan in an arms'-length transaction to a
+- 4 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0040.1
+1 manufacturer of ammunition components as provided in 30-20-208; and
+2 (r) the amount of federal old-age, survivors, and disability insurance benefits paid under Title II of
+3 the Social Security Act, 42 U.S.C. 401 through 434, included in federal taxable income pursuant to section 86 of
+4 the Internal Revenue Code, 26 U.S.C. 86.
+5 (4) (a) A taxpayer who, in determining federal taxable income, has reduced the taxpayer's
+6 business deductions:
+7 (i) by an amount for wages and salaries for which a federal tax credit was elected under sections
+8 38 and 51(a) of the Internal Revenue Code, 26 U.S.C. 38 and 51(a), is allowed to deduct the amount of the
+9 wages and salaries paid regardless of the credit taken; or
+10 (ii) for which a federal tax credit was elected under the Internal Revenue Code is allowed to
+11 deduct the amount of the business expense paid when there is no corresponding state income tax credit or
+12 deduction, regardless of the credit taken.
+13 (b) The deductions in subsection (4)(a) must be made in the year that the wages, salaries, or
+14 business expenses were used to compute the credit. In the case of a partnership or small business corporation,
+15 the deductions in subsection (4)(a) must be made to determine the amount of income or loss of the partnership
+16 or small business corporation.
+17 (5) (a) An individual, a head of household, or a married individual who files a separate return on a
+18 separate form pursuant to 15-30-2113 who contributes to one or more accounts established under the Montana
+19 family education savings program or to a qualified tuition program established and maintained by another state
+20 as provided in section 529(b)(1)(A)(ii) of the Internal Revenue Code, 26 U.S.C. 529(b)(1)(A)(ii), may reduce
+21 taxable income by the lesser of $4,500 or the amount of the contribution. Married taxpayers who file a joint
+22 return are entitled to a reduction, not in excess of $9,000, for their contributions to the accounts. The reduction
+23 in taxable income under this subsection (5)(a) applies only to contributions to an account of which the account
+24 owner is the taxpayer, the taxpayer's spouse, or the taxpayer's child or stepchild if the taxpayer's child or
+25 stepchild is a Montana resident. The provisions of subsection (2)(d) do not apply to withdrawals of contributions
+26 that reduced federal taxable income.
+27 (b) Contributions made pursuant to this subsection (5) are subject to the recapture tax provided for
+28 in 15-62-208.
+- 5 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0040.1
+1 (6) (a) An individual, a head of household, or a married individual who files a separate return on a
+2 separate form pursuant to 15-30-2113 who contributes to one or more accounts established under the Montana
+3 achieving a better life experience program or to a qualified program established and maintained by another
+4 state may reduce taxable income by the lesser of $3,000 or the amount of the contribution. Married taxpayers
+5 filing a joint return are entitled to a reduction, not to exceed $6,000, for their contributions to the accounts. The
+6 reduction in taxable income under this subsection (6)(a) applies only to contributions to an account for which
+7 the account owner is the taxpayer, the taxpayer's spouse, or the taxpayer's child or stepchild if the taxpayer's
+8 child or stepchild is a Montana resident. The provisions of subsection (2)(d) do not apply to withdrawals of
+9 contributions that reduced taxable income.
+10 (b) Contributions made pursuant to this subsection (6) are subject to the recapture tax provided in
+11 53-25-118.
+12 (7) (a) By November 1 of each year, the department shall multiply the subtractions from federal
+13 taxable income in subsections (3)(g) and (3)(o) by the inflation factor for that tax year for a taxpayer that either:
+14 (i) has attained the age of 65; or
+15 (ii) is a qualified volunteer firefighter or volunteer emergency care provider.
+16 (b) The department shall round the results in subsection (7)(a) to the nearest $10. The resulting
+17 amounts are effective for that tax year and must be used as the basis for the subtraction from federal taxable
+18 income determined under subsections (3)(g) and (3)(o).
+19 (8) (a) Subject to subsection (9), the subtraction in subsection (3)(n)(i) is equal to the lesser of:
+20 (i) the amount of Montana source wage income on the return; or
+21 (ii) 50% of the taxpayer's military pension or military retirement income.
+22 (b) For the purposes of subsection (8)(a)(i), "Montana source wage income" means:
+23 (i) wages, salary, tips, and other compensation for services performed in the state;
+24 (ii) net income from a trade, business, profession, or occupation carried on in the state; and
+25 (iii) net income from farming activities carried on in the state.
+26 (9) The subtractions in subsection (3)(n):
+27 (a) may only be claimed by a person who:
+28 (i) became a resident of the state on or after June 30, 2023; or
+- 6 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0040.1
+1 (ii) was a resident of the state before receiving military pension or military retirement income and
+2 remained a resident after receiving military pension or military retirement income;
+3 (b) may only be claimed for 5 consecutive years after satisfying the provisions of subsection (9)(a);
+4 and
+5 (c) are not available if a taxpayer claimed the exemption before becoming a nonresident.
+6 (10) To be entitled to the subtraction in subsection (3)(o), a taxpayer, during the year for which the
+7 deduction is claimed, must have:
+8 (a) been a volunteer firefighter as defined in 19-17-102 or a volunteer emergency care provider as
+9 defined in 50-6-202;
+10 (b) been an active, nonpaid member during the entire calendar year of the same volunteer fire
+11 company organized under the provisions of Title 7, chapter 33, part 21, 22, 23, or 24, or the same emergency
+12 medical service as defined in 50-6-302; and
+13 (c) completed a minimum of 30 hours of training as specified in 19-17-108(3) for volunteer
+14 firefighters or completed the number of training hours prescribed by the state board of medical examiners for
+15 emergency care providers.
+16 (11) For the subtraction under subsection (5) from federal taxable income for a taxpayer who
+17 contributes to one or more accounts established under the Montana family education savings program or to a
+18 qualified tuition program, the total amount of the contributions for each tax year after 2025 is determined by
+19 multiplying the amount in subsection (5)(a) by an inflation factor determined by dividing the consumer price
+20 index fund for June of the previous tax year by the consumer price index for June 2024 and rounding the
+21 resulting figure to the nearest $100 increment. (Subsections (3)(p) and (3)(q) terminate December 31, 2035--
+22 sec. 11, Ch. 675, L. 2025.)"
+23
+24 NEW SECTION. Section 2. Effective date. [This act] is effective January 1, 2028.
+25
+26 NEW SECTION. Section 3. Applicability. [This act] applies to individual income tax years beginning
+27 after December 31, 2027.
+28 - END -
+- 7 - Authorized Print Version – ****
