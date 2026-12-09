@@ -1,13 +1,14 @@
 {
   "legislative_session": "2027",
   "identifier": "LC0328",
-  "title": "Generally revise tax laws",
+  "title": "Generally revise coal severance tax",
   "from_organization": "~{\"classification\": \"legislature\"}",
   "classification": [
     "bill"
   ],
   "subject": [
-    "Taxation"
+    "Taxation",
+    "Taxation--Coal"
   ],
   "abstracts": [],
   "other_titles": [],
@@ -46,6 +47,26 @@
       "_processing": {
         "log_file_created": "2026-11-28T06:43:36Z"
       }
+    },
+    {
+      "description": "(LC) Draft Taken Off Hold",
+      "date": "2026-12-08T21:58:33+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-09T20:51:04Z"
+      }
+    },
+    {
+      "description": "(LC) Draft Taken Off Hold",
+      "date": "2026-12-08T22:00:32+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-09T20:51:04Z"
+      }
     }
   ],
   "sponsorships": [],
@@ -70,7 +91,7 @@
     "division_id": "ocd-division/country:us/state:mt"
   },
   "_processing": {
-    "logs_latest_update": "2026-11-28T06:43:36Z",
+    "logs_latest_update": "2026-12-09T20:51:04Z",
     "text_extraction_latest_update": "2026-12-08T23:24:05.381715Z"
   }
 }

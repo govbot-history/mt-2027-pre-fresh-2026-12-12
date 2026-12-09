@@ -52,11 +52,73 @@
       "_processing": {
         "log_file_created": "2026-12-03T06:26:50Z"
       }
+    },
+    {
+      "description": "(LC) Draft in Input/Proofing",
+      "date": "2026-12-08T19:05:32+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-09T20:51:03Z"
+      }
+    },
+    {
+      "description": "(LC) Draft in Final Drafter Review",
+      "date": "2026-12-08T21:35:27+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-09T20:51:03Z"
+      }
+    },
+    {
+      "description": "(LC) Draft in Assembly",
+      "date": "2026-12-09T00:39:12+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-09T20:51:03Z"
+      }
+    },
+    {
+      "description": "(LC) Draft Ready for Delivery",
+      "date": "2026-12-09T15:52:33+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-09T20:51:03Z"
+      }
+    },
+    {
+      "description": "(LC) Draft Delivered to Requester",
+      "date": "2026-12-09T16:35:07+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-09T20:51:03Z"
+      }
     }
   ],
   "sponsorships": [],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "LC0605.pdf",
+      "links": [
+        {
+          "url": "https://api.legmt.gov/docs/v1/documents/getContent?documentId=16914598",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [
@@ -76,7 +138,7 @@
     "division_id": "ocd-division/country:us/state:mt"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-03T06:26:50Z",
+    "logs_latest_update": "2026-12-09T20:51:03Z",
     "text_extraction_latest_update": "2026-12-08T23:24:04.428266Z"
   }
 }

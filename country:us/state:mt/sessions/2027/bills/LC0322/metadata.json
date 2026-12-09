@@ -1,13 +1,14 @@
 {
   "legislative_session": "2027",
   "identifier": "LC0322",
-  "title": "Repeal per capita fees",
+  "title": "Repeal livestock per capita fees",
   "from_organization": "~{\"classification\": \"legislature\"}",
   "classification": [
     "bill"
   ],
   "subject": [
     "Livestock",
+    "Revenue, State",
     "Taxation--Agriculture/Livestock"
   ],
   "abstracts": [],

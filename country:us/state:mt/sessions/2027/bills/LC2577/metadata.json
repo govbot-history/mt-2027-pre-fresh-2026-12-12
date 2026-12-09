@@ -37,6 +37,16 @@
       "_processing": {
         "log_file_created": "2026-12-04T14:32:46Z"
       }
+    },
+    {
+      "description": "(LC) Draft Taken Off Hold",
+      "date": "2026-12-09T19:05:13+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-09T20:51:03Z"
+      }
     }
   ],
   "sponsorships": [],
@@ -61,7 +71,7 @@
     "division_id": "ocd-division/country:us/state:mt"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-04T14:32:46Z",
+    "logs_latest_update": "2026-12-09T20:51:03Z",
     "text_extraction_latest_update": "2026-12-08T23:24:05.440888Z"
   }
 }

@@ -17,7 +17,18 @@
       "identifier": "ocd-bill-mt-2027-lc1889"
     }
   ],
-  "actions": [],
+  "actions": [
+    {
+      "description": "(LC) Drafter Assigned",
+      "date": "2026-11-19T13:51:10+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-09T20:51:03Z"
+      }
+    }
+  ],
   "sponsorships": [],
   "related_bills": [],
   "versions": [],
@@ -40,6 +51,7 @@
     "division_id": "ocd-division/country:us/state:mt"
   },
   "_processing": {
-    "text_extraction_latest_update": "2026-12-08T23:24:05.584014Z"
+    "text_extraction_latest_update": "2026-12-08T23:24:05.584014Z",
+    "logs_latest_update": "2026-12-09T20:51:03Z"
   }
 }

@@ -1,7 +1,7 @@
 {
   "legislative_session": "2027",
   "identifier": "LC0525",
-  "title": "Authorize counties to enter into contracts and agreements for improvement, repair, and maintenance of public roads and bridges under their jurisdiction",
+  "title": "Authorize county agreements for maintenance of roads and bridges",
   "from_organization": "~{\"classification\": \"legislature\"}",
   "classification": [
     "bill"

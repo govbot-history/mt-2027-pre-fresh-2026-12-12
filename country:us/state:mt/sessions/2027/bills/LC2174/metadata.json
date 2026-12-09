@@ -1,14 +1,16 @@
 {
   "legislative_session": "2027",
   "identifier": "LC2174",
-  "title": "Revise laws related to Indian education for all",
+  "title": "Establish Indian education for all grant program",
   "from_organization": "~{\"classification\": \"legislature\"}",
   "classification": [
     "bill"
   ],
   "subject": [
+    "Appropriations",
     "Education - K-12",
-    "Indians"
+    "Indians",
+    "Rule Making"
   ],
   "abstracts": [],
   "other_titles": [],
