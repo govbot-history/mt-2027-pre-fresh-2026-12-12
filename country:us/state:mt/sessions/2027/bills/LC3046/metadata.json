@@ -26,6 +26,16 @@
       "_processing": {
         "log_file_created": "2026-12-09T20:51:03Z"
       }
+    },
+    {
+      "description": "(LC) Draft in Legal Review",
+      "date": "2026-12-09T22:41:41+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-10T22:41:51Z"
+      }
     }
   ],
   "sponsorships": [],
@@ -40,7 +50,8 @@
     }
   ],
   "extras": {
-    "bill_draft_number": "LC3046"
+    "bill_draft_number": "LC3046",
+    "by_request_of": "(S) Rules"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/state:mt/government",
@@ -49,7 +60,7 @@
     "division_id": "ocd-division/country:us/state:mt"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-09T20:51:03Z",
+    "logs_latest_update": "2026-12-10T22:41:51Z",
     "text_extraction_latest_update": "2026-12-10T02:45:26.721668Z"
   }
 }
