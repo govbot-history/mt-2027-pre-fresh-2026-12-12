@@ -1,0 +1,25 @@
+Title: 
+Official Title: 
+Source: versions - LC0884.pdf
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+70th Legislature 2027 LC 0884
+1 _____________ BILL NO. _____________
+2 INTRODUCED BY _________________________________________________
+(Primary Sponsor)
+3
+4 A BILL FOR AN ACT ENTITLED: “AN ACT REPEALING THE SUNSET ON HOUSE BILL 740, CHAPTER 474,
+5 LAWS OF 2025; REPEALING SECTION 8, CHAPTER 474, LAWS OF 2025; AND PROVIDING AN
+6 IMMEDIATE EFFECTIVE DATE.”
+7
+8 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF MONTANA:
+9
+10
+11 NEW SECTION. Section 1. Repealer. Section 8, Chapter 474, Laws of 2025, is repealed.
+12
+13 NEW SECTION. Section 2. Effective date. [This act] is effective on passage and approval.
+14 - END -
+- 1 - LC 884

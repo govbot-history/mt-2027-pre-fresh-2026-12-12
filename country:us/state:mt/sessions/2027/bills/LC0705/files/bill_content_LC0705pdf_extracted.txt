@@ -1,0 +1,143 @@
+Title: 
+Official Title: 
+Source: versions - LC0705.pdf
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+70th Legislature 2027 LC0705.1
+1 _____________ BILL NO. _____________
+2 INTRODUCED BY _________________________________________________
+3
+4 A BILL FOR AN ACT ENTITLED: “AN ACT REVISING BOARD OF HORSERACING LAWS TO GIVE THE
+5 BOARD THE OPTION TO ALLOW INDIAN RELAY RACES; PROVIDING RULEMAKING AUTHORITY;
+6 AMENDING SECTIONS 23-4-101, 23-4-104, AND 23-4-105, MCA; AND PROVIDING AN IMMEDIATE
+7 EFFECTIVE DATE.”
+8
+9 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF MONTANA:
+10
+11 Section 1. Section 23-4-101, MCA, is amended to read:
+12 "23-4-101. Definitions. Unless the context requires otherwise, in this chapter the following definitions
+13 apply:
+14 (1) "Advance deposit wagering" means a form of parimutuel wagering in which a person deposits
+15 money in an account with an advance deposit wagering hub operator licensed by the board to conduct advance
+16 deposit wagering. The money is used to pay for parimutuel wagers made in person, by telephone, or through a
+17 communication by other electronic means on horse or greyhound races held in or outside this state.
+18 (2) "Advance deposit wagering hub operator" means a simulcast and interactive wagering hub
+19 business licensed by the board that, through a subscriber-based service located in this or another state,
+20 conducts parimutuel wagering on the races that it simulcasts and on other races that it carries in its wagering
+21 menu and that uses a computer that registers bets and divides the total amount bet among those who won.
+22 (3) "Board" means the board of horseracing provided for in 2-15-1809.
+23 (4) "Board of stewards" means a board composed of three stewards who supervise race meets.
+24 (5) "Department" means the department of commerce provided for in Title 2, chapter 15, part 18.
+25 (6) "Fantasy sports league" has the meaning provided in 23-5-801.
+26 (7) "Immediate family" means the spouse, parents, children, grandchildren, brothers, or sisters of
+27 an official or licensee regulated by this chapter who have a permanent or continuous residence in the
+28 household of the official or licensee and all other persons who have a permanent or continuous residence in the
+- 1 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0705.1
+1 household of the official or licensee.
+2 (8) "Indian relay race" means a horse race in which a rider completes successive portions of the
+3 race using different horses and makes one or more horse exchanges with the assistance of team members.
+4 (8) (9) "Match bronc ride" means a saddle bronc riding contest consisting of two sections known as a
+5 "long go" and a "short go" in which the win, place, and show winners are determined by judges of the rides for
+6 each go.
+7 (9) (10) "Minor" means a person under 18 years of age.
+8 (10) (11) "Montana wager" means a parimutuel wager that is placed at a race track in Montana
+9 or on a race being conducted in Montana or any parimutuel wager placed by a Montana resident on a race
+10 conducted outside of Montana.
+11 (11) (12) "Parimutuel facility" means a facility licensed by the board at which fantasy sports
+12 leagues are conducted and wagering on the outcome under a parimutuel system is permitted.
+13 (12) (13) "Parimutuel network" means an association licensed by the board to compile and
+14 distribute fantasy sports league rosters and weekly point totals for licensed parimutuel facilities and to manage
+15 statewide parimutuel wagering pools on fantasy sports leagues.
+16 (13) (14) "Persons" means individuals, firms, corporations, fair boards, and associations.
+17 (14) (15) (a) "Race meet" means racing of registered horses or mules, match bronc rides, Indian
+18 relay races, and wild horse rides at which the parimutuel system of wagering is used. The term includes
+19 horseraces, mule races, and greyhound races that are simulcast.
+20 (b) The term does not include live greyhound racing.
+21 (15) (16) "Racing" means live racing of registered horses or mules and simulcast racing of
+22 horses, mules, and greyhounds.
+23 (16) (17) "Simulcast" means a live broadcast of an actual horserace, mule race, or greyhound
+24 race at the time it is run. The term includes races of local or national prominence.
+25 (17) (18) "Simulcast facility" means a facility at which horseraces, mule races, or greyhound
+26 races are simulcast and wagering on the outcome is permitted under the parimutuel system.
+27 (18) (19) "Simulcast parimutuel network" means an association that has contracted with the
+28 board to receive or originate intrastate and interstate simulcast race signals, relay the race signals to licensed
+- 2 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0705.1
+1 simulcast facilities, and manage statewide parimutuel wagering pools on simulcast races or has been licensed
+2 by the board to operate a statewide parimutuel wagering pool for fantasy sports leagues. The board may act as
+3 a simulcast parimutuel network provider with respect to simulcast races.
+4 (19) (20) "Source market fee" means the portion of a wager made with a licensed advance
+5 deposit wagering hub operator by a Montana resident that is paid to the board.
+6 (20) (21) "Steward" means an official hired by the department and by persons sponsoring a race
+7 meet to regulate and control the day-to-day conduct and operation of a sanctioned meet.
+8 (21) (22) "Wild horse ride" means a wild horse riding contest in which three-person teams
+9 attempt to saddle a wild horse and ride it completely around a track with the first to do so declared the winner."
+10
+11 Section 2. Section 23-4-104, MCA, is amended to read:
+12 "23-4-104. Duties Powers and duties of board. (1) The board shall adopt rules to govern race
+13 meets and the parimutuel system. These rules shall include the following:
+14 (1) (a) definitions;
+15 (2) (b) auditing;
+16 (3) (c) supervision of the parimutuel system;
+17 (4) (d) corrupt practices;
+18 (5) (e) supervision, duties, and responsibilities of the executive secretary, presiding steward, racing
+19 secretary, and other racing officials;
+20 (6) (f) licensing of all personnel who have anything to do with the substantive operation of racing;
+21 (7) (g) the establishment of dates for race meets and meetings in the best interests of breeding and
+22 racing in this state;
+23 (8) (h) the veterinary practices and standards that must be observed in connection with race meets;
+24 (9) (i) absolute responsibility of trainers for the condition of horses and mules, regardless of the acts
+25 of third parties;
+26 (10) (j) licensing or renewal of a license of a person whose license has been suspended by the board
+27 or another horseracing jurisdiction;
+28 (11) (k) setting license fees commensurate with the cost of issuing a license;
+- 3 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0705.1
+1 (12) (l) the time, conduct, and supervision of simulcast races and fantasy sports leagues and
+2 parimutuel betting on simulcast races and fantasy sports leagues;
+3 (13) (m)licensing, approval, and regulation of simulcast facilities; and
+4 (14) (n) licensing, approval, and regulation of match bronc rides and wild horse rides.
+5 (2) (a) The board may adopt rules for the licensing, approval, and regulation of Indian relay races
+6 at which parimutuel wagering is conducted. In adopting the rules, the board shall consult with tribal
+7 governments and established Indian relay racing organizations and shall recognize established Indian relay
+8 competition rules as reasonably necessary.
+9 (b) Nothing in this subsection (2):
+10 (i) gives the board authority over an Indian relay race when parimutuel wagering is not conducted;
+11 or
+12 (ii) supersedes the authority of a federally recognized Indian tribe over an Indian relay race
+13 conducted on land subject to the tribe's jurisdiction."
+14
+15 Section 3. Section 23-4-105, MCA, is amended to read:
+16 "23-4-105. Authority of board. (1) The board shall license and regulate racing, match bronc rides,
+17 and wild horse rides and review race meets held in this state under this chapter. The board may license and
+18 regulate Indian relay race meets held in this state under this chapter. All percentages withheld from amounts
+19 wagered, amounts set aside pursuant to 23-4-202(4)(d), percentages collected pursuant to 23-4-204(3),
+20 percentages collected pursuant to 23-4-302(3) and (5)(b), and money collected pursuant to 23-4-304(1)(a) and
+21 (1)(b) must be deposited in a state special revenue account and are statutorily appropriated to the board as
+22 provided in 17-7-502. The board shall then distribute all funds collected under 23-4-202(4)(d), 23-4-204(3), 23-
+23 4-302(3) and (5)(b), and 23-4-304(1)(a) and (1)(b) to live race purses or for other purposes for the good of the
+24 existing horseracing industry. If the board decides to authorize new forms of racing, including new forms of
+25 simulcast racing, not currently authorized in Montana, the board shall do so after holding public hearings to
+26 determine the effects of these forms of racing on the existing saddle racing program in Montana. The board
+27 shall consider both the economic and safety impacts on the existing racing and breeding industry.
+28 (2) Funds retained by the board in a state special revenue fund pursuant to 23-4-302(1) and (4)
+- 4 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0705.1
+1 are statutorily appropriated to the board as provided in 17-7-502 for the operation of a simulcast parimutuel
+2 network and for other purposes that the board considers appropriate for the good of the existing horseracing
+3 industry."
+4
+5 NEW SECTION. Section 4. Notification to tribal governments. The secretary of state shall send a
+6 copy of [this act] to each federally recognized tribal government in Montana.
+7
+8 NEW SECTION. Section 5. Effective date. [This act] is effective on passage and approval.
+9 - END -
+- 5 - Authorized Print Version – ****

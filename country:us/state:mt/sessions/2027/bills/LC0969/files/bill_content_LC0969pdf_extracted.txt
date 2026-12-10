@@ -1,0 +1,1732 @@
+Title: 
+Official Title: 
+Source: versions - LC0969.pdf
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+70th Legislature 2027 LC0969.1
+1 _____________ BILL NO. _____________
+2 INTRODUCED BY _________________________________________________
+3
+4 A BILL FOR AN ACT ENTITLED: “AN ACT GENERALLY REVISING THE PUBLIC SCHOOL LAWS OF
+5 MONTANA; CREATING THE MONTANA STUDENT OPPORTUNITY, ACCESS, AND RECOGNITION ACT;
+6 PROVIDING LEGISLATIVE FINDINGS, PURPOSES, AND STATE POLICY CONCERNING EDUCATIONAL
+7 OPPORTUNITY AND CHOICE; PROVIDING FOR CONSTRUCTION AND ADMINISTRATION OF THE
+8 MONTANA STUDENT OPPORTUNITY, ACCESS, AND RECOGNITION ACT; LIMITING ADMINISTRATIVE
+9 CONDITIONS ON PUPIL ACCESS TO EDUCATIONAL OPPORTUNITIES; AFFIRMING THE
+10 RESPONSIBILITY OF LOCALLY ELECTED BOARDS OF TRUSTEES TO EXERCISE SUPERVISION AND
+11 CONTROL TO ADVANCE THE FULL EDUCATIONAL POTENTIAL OF EACH CHILD; ESTABLISHING A
+12 CHILD'S RIGHT TO SEEK CERTAIN EDUCATIONAL OPPORTUNITIES THROUGH ANOTHER PUBLIC
+13 SCHOOL DISTRICT WHEN THE DISTRICT OF RESIDENCE DOES NOT PROVIDE OR FACILITATE
+14 ACCESS TO A COMPARABLE OPPORTUNITY; PROVIDING A RIGHT OF ACCESS TO ELIGIBLE
+15 MONTANA DIGITAL ACADEMY COURSES THROUGH A DISTRICT OF RESIDENCE OR, WHEN THE
+16 DISTRICT OF RESIDENCE DECLINES TO FACILITATE ACCESS, THROUGH ANOTHER PUBLIC SCHOOL
+17 DISTRICT; PROVIDING ACCESS TO REMOTE INSTRUCTION THROUGH ANOTHER PUBLIC SCHOOL
+18 DISTRICT WHEN THE DISTRICT OF RESIDENCE DOES NOT PROVIDE A COMPARABLE EDUCATIONAL
+19 OPPORTUNITY; ESTABLISHING STANDARDS FOR DETERMINING COMPARABILITY OF EDUCATIONAL
+20 OPPORTUNITIES, INCLUDING CULTURALLY ROOTED INSTRUCTION, INDIAN LANGUAGE IMMERSION,
+21 AND OTHER CULTURALLY SIGNIFICANT METHODS OF DELIVERY OR EDUCATIONAL SETTINGS;
+22 PROVIDING FOR EXPEDITED REVIEW OF DISPUTED COMPARABILITY DETERMINATIONS BY A PANEL
+23 APPOINTED BY THE BOARD OF PUBLIC EDUCATION; PLACING THE BURDEN OF PROVING
+24 COMPARABILITY BY CLEAR AND CONVINCING EVIDENCE ON THE DISTRICT OF RESIDENCE;
+25 REQUIRING SCHOOL BOARDS AND ADMINISTRATIVE LEADERSHIP TEAMS TO IDENTIFY, DEVELOP,
+26 FACILITATE, AND COMMUNICATE WELL-ROUNDED AND PERSONALIZED EDUCATIONAL
+27 OPPORTUNITIES; EXPANDING PARENTAL ACCESS TO INFORMATION CONCERNING EDUCATIONAL
+28 OPPORTUNITIES THROUGH REQUIRED SCHOOL BOARD POLICY; CLARIFYING THAT NO MORE THAN
+- 1 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0969.1
+1 7 PUPIL-INSTRUCTION-RELATED DAYS MAY BE INCLUDED IN THE CALCULATION OF ANB WHILE
+2 ALLOWING ADDITIONAL PUPIL-INSTRUCTION-RELATED DAYS AT LOCAL DISCRETION; CLARIFYING
+3 THAT A PERSON WORKING UNDER AN EMERGENCY AUTHORIZATION DOES NOT EARN TENURE
+4 THROUGH THAT WORK; PROVIDING THAT PUPIL INSTRUCTION OF LESS THAN 180 HOURS IS
+5 COUNTED AS ONE-EIGHTH ANB; CLARIFYING AND EXPANDING ANB ATTRIBUTABLE TO CERTAIN
+6 EXTRACURRICULAR ACTIVITIES ACCESSED BY NONPUBLIC SCHOOL AND HOME SCHOOL
+7 STUDENTS; PROTECTING ACCESS TO PUBLIC SCHOOL EDUCATIONAL OPPORTUNITIES BY PART-
+8 TIME PUPILS WITHOUT REQUIRING PARTICIPATION IN UNRELATED ASSESSMENTS; CLARIFYING THE
+9 RIGHT OF A PARENT TO DECLINE TO AUTHORIZE A CHILD'S PARTICIPATION IN STATEWIDE
+10 ASSESSMENTS AS PART OF THE PARENT'S RIGHT TO DIRECT THE EDUCATION OF THE PARENT'S
+11 CHILD; RESOLVING CONFLICTING LAWS GOVERNING THE FINANCIAL CONSEQUENCES OF
+12 NONACCREDITED STATUS; CLARIFYING THAT WITHHOLDING OF BASE AID IS A LAST-RESORT
+13 REMEDY FOR PERSISTENT NONACCREDITED STATUS; REQUIRING THE SUPERINTENDENT OF
+14 PUBLIC INSTRUCTION TO SEEK AVAILABLE FEDERAL FLEXIBILITY CONCERNING ASSESSMENT
+15 PARTICIPATION AND ACCOUNTABILITY; PROHIBITING THE TREATMENT OF ASSESSMENT
+16 NONPARTICIPATION AS A MEASURE OF A PUPIL'S OR SCHOOL DISTRICT'S ACADEMIC
+17 PERFORMANCE, EXCEPT AS REQUIRED BY FEDERAL LAW; PROVIDING FOR IMPLEMENTATION AND
+18 RULEMAKING BY THE BOARD OF PUBLIC EDUCATION; PROVIDING FOR COORDINATION BETWEEN
+19 THE MONTANA DIGITAL ACADEMY AND THE OFFICE OF PUBLIC INSTRUCTION REGARDING THE
+20 IMPLEMENTATION OF PUPIL ACCESS UNDER 20-7-118; PROVIDING RULEMAKING AUTHORITY;
+21 ESTABLISHING REPORTING REQUIREMENTS; PROVIDING DEFINITIONS; AMENDING SECTIONS 20-1-
+22 101, 20-1-304, 20-3-106, 20-3-324, 20-5-110, 20-5-112, 20-7-118, 20-7-1201, 20-7-1202, 20-7-1203, 20-7-
+23 1601, 20-9-309, 20-9-311, 20-9-344, AND 40-6-703, MCA; PROVIDING EFFECTIVE DATES; AND
+24 PROVIDING AN APPLICABILITY DATE.”
+25
+26 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF MONTANA:
+27
+28 NEW SECTION. Section 1. Short title. [Sections 1 through 8] may be cited as the "Montana Student
+- 2 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0969.1
+1 Opportunity, Access, and Recognition Act" or the "SOAR Act".
+2
+3 NEW SECTION. Section 2. Findings -- purposes -- policy. (1) The legislature finds and declares
+4 that:
+5 (a) Article X, section 1, of the Montana constitution establishes the development of the full
+6 educational potential of each person as the goal of the people and guarantees equality of educational
+7 opportunity to each person of the state;
+8 (b) Article X, section 8, of the Montana constitution vests supervision and control of the schools of
+9 each district in a locally elected board of trustees, and that authority carries a responsibility to exercise
+10 educational leadership affirmatively, strategically, and responsively for all children entrusted to the public
+11 schools of the district, including full-time pupils and part-time pupils who may also be nonpublic school students
+12 or home school students;
+13 (c) the accreditation standards adopted by the board of public education are the minimum
+14 standards on which the basic system of free quality public elementary and secondary schools is built and do not
+15 define the outer boundary of the excellence, innovation, opportunity, or responsiveness for which a board of
+16 trustees is responsible;
+17 (d) a board of trustees, working with the superintendent, administrators, teachers, parents, pupils,
+18 employers, postsecondary institutions, tribes, neighboring districts, and the community, is uniquely positioned to
+19 identify and expand access to educational opportunities suited to the needs, interests, abilities, aspirations, and
+20 potential of each child, and the preferred means of meeting an individual pupil's educational needs is direct
+21 provision of the opportunity by the district of residence or facilitation of the opportunity by the district of
+22 residence through the Montana digital academy, another district, a multidistrict agreement, a postsecondary
+23 institution, an employer, or another lawful partner;
+24 (e) a well-rounded education includes but is not limited to rigorous classroom instruction, career
+25 and technical education, the arts, music, world languages, advanced coursework, dual credit, advanced
+26 placement, work-based learning, industry-recognized credentials, proficiency-based learning, culturally rooted
+27 instruction, Indian language immersion, remote instruction, transformational learning, individualized learning,
+28 extracurricular and cocurricular opportunities, and other lawful means of developing the full educational
+- 3 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0969.1
+1 potential of each child, and Montana law provides a board of trustees substantial flexibility to personalize
+2 education, recognize demonstrated proficiency, provide advanced opportunities and work-based learning,
+3 share resources among districts, and use remote instruction to expand educational opportunity;
+4 (f) the flexibilities referred to in subsection (1)(e) benefit pupils most when a board of trustees and
+5 its administrative leadership team understand, use, facilitate, and communicate them, invite children and
+6 parents to identify aspirations and educational needs, treat a family's request for an educational opportunity as
+7 one that will receive meaningful consideration, and give parents accessible information about available
+8 educational opportunities and a simple means of requesting consideration of an educational opportunity;
+9 (g) educational choice and a strong system of public education are complementary rather than
+10 competing objectives, and Montana's system of free public schools provides a constitutional means through
+11 which the state can provide Montana public school, nonpublic school, and home school children and families an
+12 expansive range of educational choices within the structure of the constitutional basic system of free quality
+13 elementary and secondary schools;
+14 (h) when a comparable educational opportunity can be provided or facilitated through the existing
+15 system of free public schools, the Montana digital academy, cooperation among districts, postsecondary
+16 partnerships, work-based learning, or other opportunities available through the public school system, the use of
+17 that existing public capacity is a constitutional path through which expansive choice is authorized, and
+18 meaningful educational choice is expanded by strengthening the capacity, flexibility, accessibility, and
+19 interconnectedness of the public schools so that opportunity is not unnecessarily limited by the geographic
+20 boundaries, enrollment, staffing, or course offerings of a single district;
+21 (i) Montana's vast geography, dispersed and often isolated population, and substantial differences
+22 in the size and resources of communities require the state to use limited educational resources efficiently while
+23 ensuring equality of educational opportunity for each child. The Montana digital academy is a statewide public
+24 educational resource, directed by law to make remote instruction available to all school-age children through
+25 public school districts, including pupils enrolled part-time, that allows a public school of any size, staffing, or
+26 enrollment to draw on statewide instructional capacity while preserving supervision and control by its elected
+27 board of trustees.
+28 (j) a child's district of residence has the first obligation and opportunity to facilitate the child's
+- 4 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0969.1
+1 access to an eligible Montana digital academy course and to exercise supervision and control in support of the
+2 child's success, and a child whose district of residence declines to facilitate an eligible course retains access to
+3 that state-supported resource through another school district that is empowered and adequately supported to
+4 facilitate that access. For a pupil enrolled in a district other than the pupil's district of residence under Title 20,
+5 chapter 5, part 3, the district in which the pupil is enrolled stands in the place of the district of residence for the
+6 purposes of this subsection (1)(j) while the pupil remains enrolled in that district.
+7 (k) educational comparability is substantive rather than nominal, because courses bearing similar
+8 names or satisfying similar general curricular requirements may confer materially different educational
+9 advantages through dual credit, advanced placement, credential attainment, sequence, rigor, specialization,
+10 instructional methodology, culturally rooted instruction, or educational setting, and an opportunity incorporating
+11 culturally rooted instruction or an Indian language immersion program recognized in 20-3-363 is not made
+12 comparable merely by instruction in the same grade, subject, or content area;
+13 (l) a pupil has only one opportunity to experience a particular school year, course sequence,
+14 credentialing opportunity, or other time-sensitive educational experience. An available opportunity loses its
+15 value through delay, and a prompt, inexpensive, and narrowly focused final administrative determination of
+16 comparability by a panel appointed by the board of public education serves pupils, districts, and the state better
+17 than a lengthy grievance or contested case and provides statewide consistency without requiring the full board
+18 or its staff to hear individual appeals.
+19 (m) funding, innovation, governance, choice, and opportunity are different responsibilities in service
+20 of the same constitutional purpose of developing the full educational potential of all of Montana's children, and
+21 the state's funding laws serve that purpose by recognizing courses completed, proficiency demonstrated, and
+22 educational responsibility undertaken rather than relying unnecessarily on seat-time measures poorly suited to
+23 remote, proficiency-based, work-based, and personalized learning.
+24 (2) In furtherance of the findings and declarations in subsection (1), the purposes of [sections 1
+25 through 8] are to:
+26 (a) develop the full educational potential of each child by expanding access to well-rounded,
+27 rigorous, innovative, personalized, and culturally responsive educational opportunities;
+28 (b) affirm a locally elected board of trustees as the principal educational leader responsible for
+- 5 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0969.1
+1 supervising and controlling the public schools of the district to advance educational opportunity;
+2 (c) encourage a board of trustees and its administrative leadership team to use the flexibility
+3 available under Montana law to identify, create, facilitate, and communicate educational opportunities
+4 responsive to individual interests, abilities, needs, aspirations, and potential;
+5 (d) give the district of residence the first opportunity to provide or facilitate access to an
+6 educational opportunity sought for a resident child;
+7 (e) ensure that, when the district of residence declines to provide or facilitate access, the child has
+8 guaranteed access to an eligible Montana digital academy course through another public school district that
+9 provides or facilitates access to Montana digital academy courses for any pupil;
+10 (f) maximize the benefit to Montana pupils from the state's investment in the Montana digital
+11 academy;
+12 (g) encourage collaboration and resource sharing among public school districts and other lawful
+13 educational partners; and
+14 (h) recognize educational outcomes, demonstrated learning, and meaningful educational
+15 opportunity without unnecessary reliance on seat time or other inputs when Montana law and accreditation
+16 standards allow an alternative.
+17 (3) It is the policy of the state that meaningful educational choice be expanded by strengthening
+18 the capacity, flexibility, accessibility, and interconnectedness of Montana's system of free public schools, that a
+19 board of trustees exercise its supervision and control to make full and innovative use of the authority provided
+20 by law to create, facilitate, share, and provide educational opportunities, and that the public schools operate,
+21 individually and in collaboration with one another, as an interconnected system capable of providing pupils
+22 meaningful educational choices regardless of geography, level of enrollment, or the size or resources of the
+23 district of residence.
+24 (4) [Sections 1 through 8] establish statewide expectations concerning pupil opportunity while
+25 preserving the supervision and control of the schools of each district in its locally elected board of trustees.
+26
+27 NEW SECTION. Section 3. Construction -- administration -- rules. (1) [Sections 1 through 8] must
+28 be liberally construed to accomplish the findings, purposes, and policy stated in [section 2]. An ambiguity in
+- 6 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0969.1
+1 [sections 1 through 8] or in a provision of Title 20 governing a pupil's access to or credit for an educational
+2 opportunity to which the pupil is entitled under [sections 1 through 8] or Title 20 must be resolved in favor of the
+3 pupil's access to and credit for the educational opportunity. Nothing in this section may be construed to diminish
+4 or impair the constitutional authority of the board of public education under Article X, section 9, of the Montana
+5 constitution.
+6 (2) The superintendent of public instruction and the board of public education shall administer
+7 [sections 1 through 8] and the provisions of Title 20 governing a pupil's access to a comparable educational
+8 opportunity under [sections 1 through 8] consistent with [section 2]. A rule, accreditation standard, guideline,
+9 interpretation, or funding determination adopted or applied by the superintendent or the board that affects a
+10 pupil's access to a comparable educational opportunity under [sections 1 through 8] must be implemented
+11 consistent with [sections 1 through 8].
+12 (3) The superintendent of public instruction and the board of public education may not, by rule,
+13 accreditation standard, guideline, interpretation, or funding determination, impose a condition on, or a
+14 consequence for, a pupil's exercise of an entitlement under [sections 1 through 8] or Title 20 that is not
+15 expressly provided by statute. A rule, accreditation standard, guideline, interpretation, or funding determination
+16 that conflicts with this subsection may not be applied to a district, a pupil, or a parent.
+17 (4) A pupil's nonparticipation in a statewide assessment is a measure of assessment participation
+18 and may not be imputed or otherwise treated as evidence of the pupil's academic performance, proficiency, or
+19 achievement or as evidence of the academic performance of the pupil's school or school district, except to the
+20 extent expressly required by federal law.
+21 (5) The superintendent of public instruction shall report to the education interim committee in
+22 accordance with 5-11-210 on the implementation of [sections 1 through 8], including the number of pupils
+23 accessing a comparable educational opportunity through a district other than the district of residence, the
+24 number of requests declined by a district of residence and the grounds stated, the disposition of each
+25 comparability determination referred to a panel of the board of public education, and any rule, standard,
+26 guideline, or interpretation adopted or revised under subsection (2).
+27
+28 NEW SECTION. Section 4. Definitions. As used in [sections 1 through 8], unless the context clearly
+- 7 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0969.1
+1 indicates otherwise, the following definitions apply:
+2 (1) "District-facilitated educational opportunity" means an educational offering that a district does
+3 not directly provide through its own employees or programs but makes reasonably available to a child through
+4 the Montana digital academy, another public school district, a multidistrict agreement, a postsecondary
+5 institution, an employer or work-based learning partner, or another arrangement authorized by law, with the
+6 district's facilitation subject to the supervision and control of its locally elected board of trustees.
+7 (2) "Educational opportunity" means a course, program, instructional experience, pathway, service,
+8 or combination of educational activities authorized by law and designed to develop a child's full educational
+9 potential.
+10 (3) "Well-rounded education" means a broad range of academic, career and technical, artistic,
+11 cultural, civic, physical, experiential, and other educational opportunities that collectively support development
+12 of the full educational potential of a child and preparation for college, career, community, and life.
+13
+14 NEW SECTION. Section 5. Local educational opportunity leadership. (1) In exercising
+15 supervision and control pursuant to Article X, section 8, of the Montana constitution, a board of trustees,
+16 working in harmony with the superintendent and administrative leadership team of the district, shall exercise
+17 strategic educational leadership directed toward developing the full educational potential of each child.
+18 (2) A board of trustees shall ensure that the district:
+19 (a) periodically identifies the interests, needs, aspirations, and educational opportunities of its
+20 pupils;
+21 (b) considers the range of flexibility and educational opportunities authorized under Montana law,
+22 including:
+23 (i) remote instruction;
+24 (ii) Montana digital academy offerings;
+25 (iii) proficiency-based learning;
+26 (iv) transformational learning;
+27 (v) advanced opportunities;
+28 (vi) dual credit and advanced placement;
+- 8 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0969.1
+1 (vii) career and technical education;
+2 (viii) work-based learning and industry-recognized credentials;
+3 (ix) culturally rooted instruction and Indian language immersion;
+4 (x) multidistrict agreements and resource sharing;
+5 (xi) individualized and specialized educational opportunities; and
+6 (xii) other lawful educational partnerships;
+7 (c) considers whether an opportunity that the district cannot efficiently provide independently may
+8 reasonably be facilitated through collaboration or partnership;
+9 (d) provides children and parents with clear and readily accessible information concerning
+10 educational opportunities available directly through the district or facilitated by the district; and
+11 (e) maintains a simple process through which a child's parent may request consideration of a
+12 district-facilitated educational opportunity not currently provided or facilitated by the district. The process must
+13 include a prompt written acknowledgment of the request and an eventual written response that includes a
+14 timeline for the availability of the opportunity if the request is approved or an explanation if the request is
+15 declined. A district shall report each request received under this subsection (2)(e) and its status, including any
+16 decision to decline the request, to the board of trustees at its next regular meeting.
+17 (3) Nothing in this section requires a district to create a particular course or program, employ
+18 additional personnel, or incur an expenditure to provide or facilitate a particular educational opportunity. Nothing
+19 in this section creates an entitlement to district payment for an educational opportunity except as otherwise
+20 expressly provided by law. This subsection does not limit a child's specific right to seek a comparable
+21 educational opportunity elsewhere when that right is otherwise provided by law. A district's facilitation of access
+22 to, or recognition of credit for, an educational opportunity provided by a postsecondary institution, employer,
+23 work-based learning partner, or other person or entity that is not a public school district or the Montana digital
+24 academy does not, by itself, incorporate the opportunity into the district's program of free public education or
+25 obligate the district to pay a tuition, fee, or other charge imposed by the provider. A district may incorporate an
+26 educational opportunity into its program of free public education by providing or facilitating the opportunity as
+27 part of the district's educational program and assuming responsibility for any charge to the pupil or the pupil's
+28 parent that would otherwise be prohibited under 20-9-214.
+- 9 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0969.1
+1 (4) A district-facilitated educational opportunity may be delivered through an educational
+2 arrangement authorized by law, including instruction by a postsecondary instructor as provided in 20-4-101(3),
+3 work-based learning as provided in 20-7-1510, or remote instruction as provided in 20-7-1201. The facilitation
+4 of an educational opportunity under this subsection does not subject the person providing the instruction,
+5 training, or educational experience to a teacher licensure or endorsement requirement beyond that otherwise
+6 applicable to the person under law or the accreditation standards of the board of public education.
+7
+8 NEW SECTION. Section 6. Statewide student opportunity policy. (1) It is the policy of the state
+9 that a child's district of residence is the preferred and first public school district through which a publicly funded
+10 educational opportunity should be provided or facilitated. Local governance of education by elected trustees
+11 who are accountable to the communities most directly affected by their decisions promotes transparency,
+12 responsiveness, and meaningful local control and is an essential attribute of Montana's system of public
+13 education. For a pupil enrolled in a district other than the pupil's district of residence under Title 20, chapter 5,
+14 part 3, the district in which the pupil is enrolled stands in the place of the district of residence for the purposes of
+15 this section while the pupil remains enrolled in that district.
+16 (2) When Montana law authorizes a child to seek a comparable educational opportunity through
+17 another public school district because the district of residence does not provide a comparable educational
+18 opportunity, comparability must be determined in accordance with the definition of "comparable educational
+19 opportunity" in 20-1-101.
+20 (3) A district may satisfy its responsibility to make a comparable educational opportunity available
+21 by directly providing the opportunity or, when permitted by law, by reasonably facilitating the opportunity
+22 through another lawful public educational provider.
+23 (4) Montana's public school system must be open and available, in whole or in part, at the option
+24 of the child's parents, to meet the educational needs of every child entitled to attend school in this state. A child
+25 may access and participate in the courses, classes, programs, services, activities, and other educational
+26 opportunities offered through a public school, including a district-facilitated educational opportunity, without
+27 being required to enroll in the public school on a full-time basis, as referenced in and subject to 20-5-101(8) and
+28 (9).
+- 10 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0969.1
+1 (5) A school district shall permit access and participation as described in subsection (4), subject to
+2 the same generally applicable eligibility requirements imposed on other children participating in the course,
+3 class, program, service, activity, or educational opportunity, except that enrollment in a nonpublic school,
+4 receipt of home school instruction, or the absence of full-time enrollment in the public school may not constitute
+5 a basis for ineligibility. A school district may not require a child described in this subsection (5) to participate in a
+6 statewide or district assessment, other than an assessment that is part of the course, class, program, or service
+7 in which the child is enrolled, as a condition of enrollment, access, participation, or credit.
+8 (6) Nothing in this section may be construed to require a child to withdraw from a nonpublic school
+9 or home school, discontinue any combination of educational arrangements, or enroll full-time in a public school
+10 as a condition of exercising the rights provided by this section.
+11 (7) A parent of a child enrolled in a public school, whether enrolled full-time or part-time, may
+12 exercise the parent's rights under 40-6-701 by declining the child's participation in a statewide assessment
+13 required under rules adopted pursuant to 20-2-121, and the school district shall honor the parent's decision. A
+14 school district may not solicit or encourage a parent's decision to decline a child's participation.
+15 (8) The standards governing the handling and consequences of a parent's opt out under this
+16 section must vary by enrollment status as follows:
+17 (a) In the case of a child enrolled part-time under this section who is enrolled in a nonpublic school
+18 or receiving home school instruction, the superintendent of public instruction may not require the child to
+19 participate in a statewide assessment required pursuant to 20-2-121, except for an assessment that is part of
+20 the course, class, program, or service in which the child is enrolled. The superintendent shall seek available
+21 federal flexibility, including through amendment of the state plan under the Elementary and Secondary
+22 Education Act of 1965 to exclude a child described in this subsection (8)(a) from the assessment participation
+23 and academic achievement calculations of the school district, to ensure that the child's nonparticipation does
+24 not adversely affect a school district's accountability determination beyond what is required at a minimum by
+25 federal law. The superintendent may not assign, impute, or otherwise characterize the nonparticipation of a
+26 child described in this subsection (8)(a) as a novice, failing, zero, or other measure of academic performance
+27 except to the extent expressly required by federal law. Any adverse determination required by federal law
+28 because of the nonparticipation of a child described in this subsection (8)(a) must be identified as a
+- 11 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0969.1
+1 participation consequence and not as a measure of the child's or district's academic performance.
+2 (b) In the case of any child not described in subsection (8)(a), the superintendent of public
+3 instruction may not assign, impute, or otherwise characterize the nonparticipation of a child whose parent has
+4 declined participation as a novice, failing, zero, or other measure of academic performance except to the extent
+5 expressly required by federal law, shall factor assessment participation into the statewide accountability system
+6 in the manner least adverse to a school district that federal law allows, and shall report annually the number of
+7 children whose parents declined participation, statewide and by district where the number meets the minimum
+8 reporting size established in the state plan. Any adverse determination required by federal law because of
+9 nonparticipation under this subsection (8)(b) must be identified as a participation consequence and not as a
+10 measure of the child's or the district's academic performance.
+11
+12 NEW SECTION. Section 7. Board of public education -- implementation. The board of public
+13 education may adopt rules necessary to implement the appeal procedure provided in 20-7-118 for a district of
+14 residence's denial of access to a Montana digital academy course based on the availability of a comparable
+15 educational opportunity. Rules adopted under this section must:
+16 (1) provide a simple notice of appeal form that may be filed electronically;
+17 (2) allow the board to appoint multiple three-member panels and alternate panel members;
+18 (3) permit all panel proceedings, conferences, and deliberations to occur by electronic means;
+19 (4) minimize administrative demands on the board and its staff;
+20 (5) permit disposition based on written submissions whenever reasonably possible;
+21 (6) preserve the burden on the district of residence to prove comparability by clear and convincing
+22 evidence;
+23 (7) provide for prompt disposition consistent with the time limits in 20-7-118; and
+24 (8) avoid procedures not reasonably necessary to a fair determination of whether the educational
+25 opportunity identified by the district of residence is comparable to the Montana digital academy opportunity
+26 sought by the pupil.
+27
+28 NEW SECTION. Section 8. Montana digital academy access implementation. The superintendent
+- 12 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0969.1
+1 of public instruction and the Montana digital academy shall cooperate with public school districts to have the
+2 electronic access and notification process required by 20-7-118 operational no later than July 1, 2027. The
+3 process must be designed so that:
+4 (1) a pupil or parent begins with the district of residence or, for a pupil enrolled in another district
+5 under Title 20, chapter 5, part 3, with the district of enrollment, consistent with 20-7-118(3)(a)(v);
+6 (2) a district declining to facilitate access can record the declination electronically;
+7 (3) a parent whose district has declined to facilitate access may readily identify and contact public
+8 school districts obligated under 20-7-118(3)(c) to provide or facilitate access to Montana digital academy
+9 courses;
+10 (4) a district may accept responsibility electronically without an attendance agreement or tuition
+11 process otherwise applicable to out-of-district attendance;
+12 (5) the participating districts, Montana digital academy, and superintendent of public instruction
+13 receive the information necessary for enrollment and ANB reporting; and
+14 (6) administrative requirements are no more burdensome than reasonably necessary to verify pupil
+15 eligibility, enrollment, district responsibility, and ANB.
+16
+17 Section 9. Section 20-1-101, MCA, is amended to read:
+18 "20-1-101. Definitions. As used in this title, unless the context clearly indicates otherwise, the
+19 following definitions apply:
+20 (1) "Accreditation standards" means the body of administrative rules adopted and enforced by or
+21 as directed by the board of public education governing standards such as:
+22 (a) school leadership;
+23 (b) educational opportunity;
+24 (c) academic requirements;
+25 (d) program area standards;
+26 (e) content and performance standards;
+27 (f) school facilities and records;
+28 (g) student assessment; and
+- 13 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0969.1
+1 (h) general provisions.
+2 (2) "Aggregate hours" means the hours of pupil instruction for which a school course or program is
+3 offered or for which a pupil is enrolled.
+4 (3) "Agricultural experiment station" means the agricultural experiment station established at
+5 Montana state university-Bozeman.
+6 (4) "At-risk student" means any student who is affected by environmental conditions that negatively
+7 impact the student's educational performance or threaten a student's likelihood of promotion or graduation.
+8 (5) "Average number belonging" or "ANB" means the average number of regularly enrolled, full-
+9 time pupils physically attending a school of the district or an offsite instructional setting or receiving remote
+10 instruction from or through the public schools of a district.
+11 (6) "Board of public education" means the board created by Article X, section 9, subsection (3), of
+12 the Montana constitution and 2-15-1507.
+13 (7) "Board of regents" means the board of regents of higher education created by Article X, section
+14 9, subsection (2), of the Montana constitution and 2-15-1505.
+15 (8) "Career coach" means a person who, pursuant to 20-7-335, provides career technical
+16 education or K-12 career and vocational/technical education postsecondary options to pupils in a district.
+17 (9) "Commissioner" means the commissioner of higher education created by Article X, section 9,
+18 subsection (2), of the Montana constitution and 2-15-1506.
+19 (10) (a) "Comparable educational opportunity" means an educational offering that provides
+20 substantially the same educational value and material educational advantages to the individual pupil as:
+21 (i) the educational offering sought by the pupil; or
+22 (ii) for the purposes of awarding credit for a comparable educational opportunity completed by the
+23 pupil, the course or other educational offering for which comparable credit is sought.
+24 (b) In determining comparability under subsection (10)(a), consideration must be given to all
+25 material characteristics of the opportunities, including, as applicable:
+26 (i) content and rigor;
+27 (ii) unit or credit value;
+28 (iii) sequence and opportunity for subsequent advancement;
+- 14 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0969.1
+1 (iv) advanced placement;
+2 (v) dual credit or other postsecondary credit;
+3 (vi) eligibility for an industry-recognized or other credential attainment;
+4 (vii) work-based learning;
+5 (viii) specialized instruction;
+6 (ix) method of delivery;
+7 (x) educational setting;
+8 (xi) culturally rooted instruction or a culturally significant instructional methodology;
+9 (xii) the pupil's identified educational objective; and
+10 (xiii) any other material educational advantage or characteristic.
+11 (c) For the purposes of determining whether an educational offering of the district is equal to a
+12 comparable educational opportunity sought by a pupil under subsection (10)(a)(i), an educational offering is not
+13 comparable merely because it:
+14 (i) concerns the same subject matter;
+15 (ii) bears the same or a similar course title;
+16 (iii) satisfies the same general graduation, curricular, or accreditation requirement; or
+17 (iv) is assigned the same number of units or credits.
+18 (d) When the opportunity being compared includes culturally rooted instruction or a culturally
+19 significant method of delivery or educational setting, including culturally rooted instruction aligned to a learning
+20 environment for English language learners or an Indian language immersion program of the type recognized in
+21 20-3-363(1)(b), an educational offering is comparable only if it provides the same culturally rooted instruction or
+22 culturally significant method of delivery or educational setting that is material to the opportunity being
+23 compared.
+24 (e) For a child enrolled in a nonpublic school or receiving home school instruction who seeks a
+25 remotely delivered course, an educational opportunity that requires the child to attend a school or other site of
+26 the district in person, whether to receive in-person instruction or to access remotely delivered instruction, is not
+27 a comparable educational opportunity. A child is receiving home school instruction for the purposes of this
+28 subsection (10)(e) if the child's parent or guardian has filed the notification required under 20-5-109 for the
+- 15 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0969.1
+1 current school fiscal year, regardless of whether the child is also enrolled in a public school for one or more
+2 courses, programs, or activities.
+3 (10) (11) "County superintendent" means the county government official who is the school officer
+4 of the county.
+5 (11) (12) "District superintendent" means a person who holds a valid class 3 Montana teacher
+6 certificate with a superintendent's endorsement that has been issued by the superintendent of public instruction
+7 under the provisions of this title and the policies adopted by the board of public education and who has been
+8 employed by a district as a district superintendent.
+9 (12) (13) (a) "Educational program" means a set of educational offerings designed to meet the
+10 program area standards contained in the accreditation standards.
+11 (b) The term does not include an educational program or programs used in 20-4-121 and 20-25-
+12 803.
+13 (13) (14) "K-12 career and vocational/technical education" means organized educational
+14 activities that have been approved by the office of public instruction and that:
+15 (a) offer a sequence of courses that provide a pupil with the academic and technical knowledge
+16 and skills that the pupil needs to prepare for further education and for careers in the current or emerging
+17 employment sectors; and
+18 (b) include competency-based applied learning through advanced opportunities, work-based
+19 learning partnerships, and other experiential learning opportunities that contribute to the academic knowledge,
+20 higher-order reasoning and problem-solving skills, work attitudes, general employability skills, technical skills,
+21 and occupation-specific skills of the pupil.
+22 (14) (15) (a) "Minimum aggregate hours" means the minimum hours of pupil instruction that
+23 must be conducted during the school fiscal year in accordance with 20-1-301 and includes passing time
+24 between classes and includes time spent logging on and off when receiving remote instruction.
+25 (b) The term does not include lunch time and periods of unstructured recess.
+26 (15) (16) "Offsite instructional setting" means an instructional setting that is an extension of a
+27 school of the district, located apart from the school, but within the boundaries of the district, where a school
+28 district provides in-person pupil instruction to a student who is enrolled in the district. A district shall comply with
+- 16 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0969.1
+1 any rules adopted by the board of public education that specify standards for the provision of educational
+2 services at an offsite instructional setting.
+3 (16) (17) "Principal" means a person who holds a valid class 3 Montana teacher certificate with
+4 an applicable principal's endorsement that has been issued by the superintendent of public instruction under
+5 the provisions of this title and the policies adopted by the board of public education and who has been
+6 employed by a district as a principal. For the purposes of this title, any reference to a teacher must be
+7 construed as including a principal.
+8 (17) (18) "Pupil" means an individual who is admitted by the board of trustees pursuant to 20-5-
+9 101 and who is enrolled in a school established and maintained under the laws of the state at public expense.
+10 The eligibility of pupils and calculations for average number belonging are governed by 20-9-311.
+11 (18) (19) "Pupil instruction" means the conduct of organized learning opportunities for pupils
+12 enrolled in public schools while under the supervision of a teacher. The term includes any directed, distributive,
+13 collaborative, or work-based or other experiential learning activity provided, supervised, guided, facilitated, or
+14 coordinated under the supervision of a teacher that is conducted purposely to achieve content proficiency and
+15 facilitate the acquisition of knowledge, skills, and abilities by pupils enrolled in public schools, and to otherwise
+16 fulfill their full educational potential.
+17 (19) (20) "Qualified and effective teacher or administrator" means an educator who is licensed
+18 and endorsed in the areas in which the educator teaches, specializes, or serves in an administrative capacity
+19 as established by the board of public education.
+20 (20) (21) "Regents" means the board of regents of higher education.
+21 (21) (22) "Regular school election" or "trustee election" means the election for school board
+22 members held on the day established in 20-20-105(1).
+23 (22) (23) "Remote instruction" means pupil instruction that occurs through virtual learning
+24 processes incorporating distance and online learning methods that best prepare pupils to meet desired learning
+25 outcomes as authorized in 20-7-118.
+26 (23) (24) "School election" means a regular school election or any election conducted by a
+27 district or community college district for authorizing taxation, authorizing the issuance of bonds by an
+28 elementary, high school, or K-12 district, or accepting or rejecting any proposition that may be presented to the
+- 17 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0969.1
+1 electorate for decision in accordance with the provisions of this title.
+2 (24) (25) "School food services" means a service of providing food for the pupils of a district on a
+3 nonprofit basis and includes any food service financially assisted through funds or commodities provided by the
+4 United States government.
+5 (25) (26) "School of the district" or "school in the district" means an accredited school operated
+6 by the district that is located within the boundaries of the district operating the school.
+7 (26) (27) "Special school election" means an election held on a day other than the day of the
+8 regular school election, primary election, or general election.
+9 (27) (28) "State board of education" means the board composed of the board of public education
+10 and the board of regents as specified in Article X, section 9, subsection (1), of the Montana constitution.
+11 (28) (29) "State university" means Montana state university-Bozeman.
+12 (29) (30) "Student with limited English proficiency" means any student:
+13 (a) (i) who was not born in the United States or whose native language is a language other than
+14 English;
+15 (ii) who is an American Indian and who comes from an environment in which a language other
+16 than English has had a significant impact on the individual's level of English proficiency; or
+17 (iii) who is migratory, whose native language is a language other than English, and who comes
+18 from an environment in which a language other than English is dominant; and
+19 (b) whose difficulties in speaking, reading, writing, or understanding the English language may be
+20 sufficient to deny the student:
+21 (i) the ability to meet the state's proficiency assessments;
+22 (ii) the ability to successfully achieve in classrooms in which the language of instruction is English;
+23 or
+24 (iii) the opportunity to participate fully in society.
+25 (30) (31) "Superintendent of public instruction" means that state government official designated
+26 as a member of the executive branch by the Montana constitution.
+27 (31) (32) "System" means the Montana university system.
+28 (32) (33) "Teacher" means a person, except a district superintendent, who holds a valid
+- 18 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0969.1
+1 Montana teacher certificate that has been issued by the superintendent of public instruction under the
+2 provisions of this title and the policies adopted by the board of public education and who is employed by a
+3 district as a member of its instructional, supervisory, or administrative staff. This definition of a teacher includes
+4 a person for whom an emergency authorization of employment has been issued under the provisions of 20-4-
+5 111. However, employment under an emergency authorization does not confer eligibility for tenure, and service
+6 performed under an emergency authorization may not be counted toward the period of employment required for
+7 tenure.
+8 (33) (34) "Textbook" means a book, digital resource, or manual used as a principal source of
+9 study material for a given class or group of students.
+10 (34) (35) "Textbook dealer" means a party, company, corporation, or other organization selling,
+11 offering to sell, or offering for adoption textbooks to districts in the state.
+12 (35) (36) "Trustees" means the governing board of a district.
+13 (36) (37) "University" means the university of Montana-Missoula.
+14 (37) (38) "Vocational-technical education" means vocational-technical education of vocational-
+15 technical students that is conducted by a unit of the Montana university system, a community college, or a
+16 tribally controlled community college, as designated by the board of regents."
+17
+18 Section 10. Section 20-1-304, MCA, is amended to read:
+19 "20-1-304. Pupil-instruction-related day. A pupil-instruction-related day is a day of teacher activities
+20 devoted to improving the quality of instruction. The activities may include but are not limited to inservice
+21 training, attending state meetings of teacher organizations, and conducting parent conferences. A maximum of
+22 7 pupil-instruction-related days conducted during the school year may be conducted included in the ANB
+23 calculation during a school year, with a minimum of 3 of the days for instructional and professional development
+24 meetings or other appropriate inservice training, if the days are planned in accordance with the policy adopted
+25 by the board of public education. The days may not be included as a part of the required minimum aggregate
+26 hours of pupil instruction. A district may conduct additional pupil-instruction-related days during the school fiscal
+27 year, but those additional days may not be included in the ANB calculation."
+28
+- 19 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0969.1
+1 Section 11. Section 20-3-106, MCA, is amended to read:
+2 "20-3-106. Supervision of schools -- powers and duties. The superintendent of public instruction
+3 has the general supervision of the public schools and districts of the state and shall perform the following duties
+4 or acts in implementing and enforcing the provisions of this title, consistent with and subject to the authority of
+5 the board of public education under Article X, section 9, of the Montana constitution and while respecting the
+6 supervision and control of schools vested in locally elected boards of trustees under Article X, section 8, of the
+7 Montana constitution:
+8 (1) resolve any controversy resulting from the proration of costs by a joint board of trustees under
+9 the provisions of 20-3-362;
+10 (2) issue, renew, or deny teacher certification and emergency authorizations of employment;
+11 (3) negotiate reciprocal tuition agreements with other states in accordance with the provisions of
+12 20-5-314;
+13 (4) approve or disapprove the opening or reopening of a school in accordance with the provisions
+14 of 20-6-502, 20-6-503, 20-6-504, or 20-6-505;
+15 (5) approve or disapprove school isolation within the limitations prescribed by 20-9-302;
+16 (6) generally supervise the school budgeting procedures prescribed by law in accordance with the
+17 provisions of 20-9-102 and prescribe the school budget format in accordance with the provisions of 20-9-103
+18 and 20-9-506;
+19 (7) establish a system of communication for calculating joint district revenue in accordance with the
+20 provisions of 20-9-151;
+21 (8) approve or disapprove the adoption of a district's budget amendment resolution under the
+22 conditions prescribed in 20-9-163 and adopt rules for an application for additional direct state aid for a budget
+23 amendment in accordance with the approval and disbursement provisions of 20-9-166;
+24 (9) generally supervise the school financial administration provisions as prescribed by 20-9-201(2);
+25 (10) prescribe and furnish the annual report forms to enable the districts to report to the county
+26 superintendent in accordance with the provisions of 20-9-213(6) and the annual report forms to enable the
+27 county superintendents to report to the superintendent of public instruction in accordance with the provisions of
+28 20-3-209;
+- 20 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0969.1
+1 (11) approve, disapprove, or adjust an increase of the average number belonging (ANB) in
+2 accordance with the provisions of 20-9-313.
+3 (12) distribute BASE aid and special education allowable cost payments in support of the BASE
+4 funding program in accordance with the provisions of 20-9-331, 20-9-333, 20-9-342, 20-9-346, 20-9-347, and
+5 20-9-366 through 20-9-369;
+6 (13) provide for the uniform and equal provision of transportation by performing the duties
+7 prescribed by the provisions of 20-10-112;
+8 (14) request, accept, deposit, and expend federal money in accordance with the provisions of 20-9-
+9 603;
+10 (15) authorize the use of federal money for the support of an interlocal cooperative agreement in
+11 accordance with the provisions of 20-9-703 and 20-9-704;
+12 (16) prescribe the form and contents of and approve or disapprove interstate contracts in
+13 accordance with the provisions of 20-9-705;
+14 (17) recommend standards of accreditation for all schools to the board of public education in
+15 accordance with the provisions of 20-7-101;
+16 (18) evaluate compliance with the accreditation standards and recommend accreditation status of
+17 every school to the board of public education in accordance with the provisions of 20-7-102;
+18 (19) collect and maintain a file of curriculum guides and assist schools with instructional programs in
+19 accordance with the provisions of 20-7-113 and 20-7-114;
+20 (20) establish and maintain a library of visual, aural, and other educational media in accordance
+21 with the provisions of 20-7-201;
+22 (21) license textbook dealers and initiate prosecution of textbook dealers violating the law in
+23 accordance with the provisions of the textbooks part of this title;
+24 (22) as the governing agent and executive officer of the state of Montana for K-12 career and
+25 vocational/technical education, adopt the policies prescribed by and in accordance with the provisions of 20-7-
+26 301;
+27 (23) supervise and coordinate the conduct of special education in the state in accordance with the
+28 provisions of 20-7-403;
+- 21 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0969.1
+1 (24) administer the traffic education program in accordance with the provisions of 20-7-502;
+2 (25) administer the school food services program in accordance with the provisions of 20-10-201
+3 through 20-10-203;
+4 (26) review school building plans and specifications in accordance with the provisions of 20-6-622;
+5 (27) provide schools with information and technical assistance for compliance with the student
+6 assessment rules provided for in 20-2-121 and collect and summarize the results of the student assessment for
+7 the board of public education and the legislature;
+8 (28) upon request and in compliance with confidentiality requirements of state and federal law,
+9 disclose to interested parties all school district student assessment data for a test required by the board of
+10 public education;
+11 (29) administer the distribution of guaranteed tax base aid in accordance with 20-9-366 through 20-
+12 9-369; and
+13 (30) perform any other duty prescribed from time to time by this title, any other act of the legislature,
+14 or the policies of the board of public education."
+15
+16 Section 12. Section 20-3-324, MCA, is amended to read:
+17 "20-3-324. Powers and duties. As prescribed elsewhere in this title, the trustees of a district shall
+18 exercise supervision and control of the schools of the district in providing its educational program pursuant to
+19 Article X, section 8, of the Montana constitution, and shall:
+20 (1) employ or dismiss a teacher, principal, or other assistant upon the recommendation of the
+21 district superintendent, the county high school principal, or other principal as the board considers necessary,
+22 accepting or rejecting any recommendation as the trustees in their sole discretion determine, in accordance
+23 with the provisions of Title 20, chapter 4;
+24 (2) employ and dismiss administrative personnel, clerks, secretaries, teacher's aides, custodians,
+25 maintenance personnel, school bus drivers, food service personnel, nurses, and any other personnel
+26 considered necessary to carry out the various services of the district;
+27 (3) administer the attendance and tuition provisions and govern the pupils of the district in
+28 accordance with the provisions of the pupils chapter of this title;
+- 22 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0969.1
+1 (4) call, conduct, and certify the elections of the district in accordance with the provisions of the
+2 school elections chapter of this title;
+3 (5) participate in the teachers' retirement system of the state of Montana in accordance with the
+4 provisions of the teachers' retirement system chapter of Title 19;
+5 (6) participate in district boundary change actions in accordance with the provisions of the school
+6 districts chapter of this title;
+7 (7) organize, open, close, or acquire isolation status for the schools of the district in accordance
+8 with the provisions of the school organization part of this title;
+9 (8) adopt and administer the annual budget or a budget amendment of the district in accordance
+10 with the provisions of the school budget system part of this title;
+11 (9) conduct the fiscal business of the district in accordance with the provisions of the school
+12 financial administration part of this title;
+13 (10) establish the ANB, BASE budget revenue requirement, over-BASE budget levy, and operating
+14 reserve amounts for the general fund of the district in accordance with the provisions of the general fund part of
+15 this title;
+16 (11) establish, maintain, budget, and finance the transportation program of the district in accordance
+17 with the provisions of the transportation parts of this title;
+18 (12) issue, refund, sell, budget, and redeem the bonds of the district in accordance with the
+19 provisions of the bonds parts of this title;
+20 (13) when applicable, establish, financially administer, and budget for the tuition fund, retirement
+21 fund, building reserve fund, adult education fund, nonoperating fund, school food services fund, miscellaneous
+22 programs fund, building fund, lease or rental agreement fund, traffic education fund, impact aid fund, interlocal
+23 cooperative fund, and other funds as authorized by the state superintendent of public instruction in accordance
+24 with the provisions of the other school funds parts of this title;
+25 (14) when applicable, administer any interlocal cooperative agreement, gifts, legacies, or devises in
+26 accordance with the provisions of the miscellaneous financial parts of this title;
+27 (15) hold in trust, acquire, and dispose of the real and personal property of the district in accordance
+28 with the provisions of the school sites and facilities part of this title;
+- 23 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0969.1
+1 (16) operate the schools of the district in accordance with the provisions of the school calendar part
+2 of this title;
+3 (17) set the length of the school term, school day, and school week in accordance with 20-1-302;
+4 (18) establish and maintain the educational program of the schools of the district in accordance with
+5 the provisions of the instructional services, textbooks, K-12 career and vocational/technical education, and
+6 special education parts of this title. In undertaking its duties related to the district's educational program, the
+7 board of trustees may:
+8 (a) waive any specific course requirement otherwise required for graduation based on individual
+9 student needs and performance levels, age, maturity, interest, and aspirations of the pupil, in consultation with
+10 the pupil's parents or guardians; and
+11 (b) provide credit for a course satisfactorily completed in a period of time shorter or longer than
+12 normally required as set forth in 20-9-311(4)(d) or through content proficiency gained through alternative
+13 means. Examples of alternative means by which content proficiency may be achieved include but are not
+14 limited to correspondence, extension, and distance learning courses, adult education, summer school, work
+15 study, work-based learning partnerships, and other experiential learning opportunities, custom-designed
+16 courses, and challenges to current courses. Montana schools shall accept units of credit taken with the
+17 approval of the accredited Montana school in which the student was then enrolled and which appear on the
+18 student's official school transcript.
+19 (19) establish and maintain the school food services of the district in accordance with the provisions
+20 of the school food services parts of this title;
+21 (20) make reports from time to time as the county superintendent, superintendent of public
+22 instruction, and board of public education may require;
+23 (21) retain, when considered advisable, a physician or registered nurse to inspect the sanitary
+24 conditions of the school or the general health conditions of each pupil and, upon request, make available to any
+25 parent or guardian any medical reports or health records maintained by the district pertaining to the child;
+26 (22) for each member of the trustees, visit each school of the district not less than once each school
+27 fiscal year to examine its management, conditions, and needs, except that trustees from a first-class school
+28 district may share the responsibility for visiting each school in the district;
+- 24 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0969.1
+1 (23) procure and display outside daily in suitable weather on school days at each school of the
+2 district an American flag representing the United States and manufactured in the United States that measures
+3 not less than 3 feet by 5 feet;
+4 (24) provide that an American flag representing the United States and manufactured in the United
+5 States that measures at least 16 inches by 24 inches be prominently displayed in each classroom in each
+6 school of the district no later than the beginning of the school year, except in a classroom in which the flag may
+7 get soiled. Districts are encouraged to work with military organizations and civic groups to acquire flags through
+8 donation, and this requirement is waived if the flags are not provided by a military organization or civic group.
+9 (25) for grades 7 through 12, provide that legible copies of the United States constitution, the United
+10 States bill of rights, and the Montana constitution printed in the United States or in electronic form are readily
+11 available in every classroom no later than the beginning of the school year. Districts are encouraged to work
+12 with civic groups to acquire the documents through donation, and this requirement is waived if the documents
+13 are not provided by a civic group.
+14 (26) adopt and administer a district policy on assessment for placement of any child who enrolls in a
+15 school of the district from a nonpublic school that is not accredited placement and the award, acceptance, and
+16 recognition of credit, as required in 20-5-110;
+17 (27) upon request and in compliance with confidentiality requirements of state and federal law,
+18 disclose to interested parties school district student assessment data for any test required by the board of
+19 public education;
+20 (28) consider and may enter into an interlocal agreement with a postsecondary institution, as
+21 defined in 20-9-706, that authorizes 11th and 12th grade students to obtain credits through classes available
+22 only at a postsecondary institution;
+23 (29) in exercising supervision and control over the educational program, provide educational
+24 leadership consistent with [sections 1 through 8], including ensuring that the district identifies, considers,
+25 facilitates when appropriate, and communicates educational opportunities available to pupils under Montana
+26 law;
+27 (29) (30) approve or disapprove the conduct of school on a Saturday in accordance with the
+28 provisions of 20-1-303;
+- 25 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0969.1
+1 (30) (31) submit a plan to correct the noncompliance and prevent future instances of
+2 noncompliance to the superintendent of public instruction for failure to implement the district's student
+3 protection policy required in 20-3-323(1)(d); and
+4 (31) (32) perform any other duty and enforce any other requirements for the governance of the
+5 schools pursuant to the constitutional power of supervision and control of schools vested in elected school
+6 boards pursuant to Article X, section 8, of the Montana constitution as prescribed by this title, the policies of the
+7 board of public education, or the rules of the superintendent of public instruction, including the responsibilities
+8 provided in [sections 1 through 8]."
+9
+10 Section 13. Section 20-5-110, MCA, is amended to read:
+11 "20-5-110. School district assessment for placement of a child who enrolls from a
+12 nonaccredited, nonpublic school -- award and recognition of credit. (1) The trustees of a school district
+13 shall:
+14 (1) adopt and administer a district policy on assessment for governing placement of and the award
+15 of credit for any child who enrolls in a school of the district and whose previous place of instruction was a
+16 nonpublic school that is not accredited; who has completed instruction or a comparable educational opportunity
+17 outside the district. The trustees shall administer the policy in a uniform and fair manner.
+18 (2) include in the adopted policy the following provisions:
+19 (a) the specific assessment for placement to be administered to any child subject to the provisions
+20 of subsection (1);
+21 (b) a procedure for grade and program placement of the child based on results of the assessment
+22 for placement, including considerations for the age and identified abilities of the child; and
+23 (c) a hearing process before the board of trustees of the district if the parent or guardian of a child
+24 is not in agreement with the placement of the child and requests a hearing before the board; and
+25 (3) administer the adopted policy required in subsection (1) in a uniform and fair manner.
+26 (2) Placement must be based on the content over which the pupil demonstrates proficiency and
+27 may not be determined solely by the lack of accreditation status of the person, school, institution, organization,
+28 or other provider from which the pupil received instruction.
+- 26 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0969.1
+1 (3) A district shall award credit for a comparable educational opportunity completed by a pupil. A
+2 comparable educational opportunity must be determined in accordance with the definition provided in 20-1-101.
+3 (4) A district may not deny credit for a comparable educational opportunity solely because the
+4 person, school, institution, organization, or other provider of the educational opportunity is not accredited if the
+5 pupil demonstrates proficiency in the content for which credit is sought.
+6 (a) A pupil must be afforded a reasonable opportunity to demonstrate proficiency.
+7 (b) An assessment or other measure used to determine proficiency may not impose a higher
+8 standard of proficiency or be more rigorous than the assessment or other measure used by the district to
+9 determine whether a pupil enrolled in the course for which credit is sought has earned a passing grade.
+10 (c) A pupil who demonstrates proficiency under this subsection (4) must be awarded the same unit
+11 or credit value that the district awards for successful completion of the course for which credit is sought.
+12 (5) A district shall accept and recognize, without additional assessment or demonstration of
+13 proficiency, credit awarded for a course satisfactorily completed by a pupil at another public school that is
+14 accredited by a state educational agency or other state body authorized to accredit public schools if the credit
+15 appears on the pupil's official transcript.
+16 (6) (a) A district shall award credit for a course successfully completed by a pupil at a
+17 postsecondary institution accredited by an accrediting agency recognized by the United States department of
+18 education if the course appears on the pupil's official postsecondary transcript. The district shall award the
+19 credit unless the postsecondary institution, after reviewing the district's course syllabus or other description of
+20 the content, rigor, and requirements of the district course for which credit is sought, affirmatively determines
+21 that the postsecondary course is not equivalent to or as rigorous as the district course.
+22 (b) A determination by the postsecondary institution that the postsecondary course is equivalent to
+23 or more rigorous than the district course for which credit is sought is conclusive. In the absence of an
+24 affirmative determination under this subsection (6) that the postsecondary course is not equivalent to or as
+25 rigorous as the district course, the district shall award the credit without requiring an additional assessment,
+26 demonstration of proficiency, or other condition.
+27 (c) An affirmative determination by the postsecondary institution that the postsecondary course is
+28 not equivalent to or as rigorous as the district course does not preclude the pupil from demonstrating
+- 27 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0969.1
+1 proficiency and earning credit under subsection (4). The district shall provide the pupil a reasonable opportunity
+2 to demonstrate proficiency under subsection (4) and may not deny that opportunity based on the postsecondary
+3 institution's determination.
+4 (7) If a pupil seeks credit for a course or comparable educational opportunity that is a prerequisite
+5 to a higher-level course and asserts readiness to enroll in the higher-level course:
+6 (a) the district shall allow the pupil to enroll in the higher-level course while any assessment or
+7 other determination concerning the pupil's proficiency in or entitlement to credit for the prerequisite course
+8 remains pending;
+9 (b) enrollment in the higher-level course may not be delayed or conditioned on completion of the
+10 assessment or other determination described in subsection (7)(a);
+11 (c) satisfactory progress by the pupil in the higher-level course is conclusive evidence that the
+12 pupil has demonstrated proficiency in the prerequisite course, and the district shall award the pupil credit for the
+13 prerequisite course; and
+14 (d) for the purposes of subsection (7)(c), "satisfactory progress" means performance sufficient for
+15 the pupil to remain enrolled and in good standing in the higher-level course under the same academic and
+16 performance standards applied to other pupils enrolled in the course. A district may not impose an additional or
+17 more rigorous standard on the pupil for the purposes of establishing proficiency in or entitlement to credit for the
+18 prerequisite course.
+19 (8) A district shall award credit for an industry-recognized credential, combination of credentials, or
+20 work-based learning experience included on the list established pursuant to 20-9-382 and completed by a pupil,
+21 whether or not the district arranged or supervised the credential or experience. The district shall award one unit
+22 of credit for each 3 credits of CTE-equivalent credit value assigned pursuant to 20-9-382, including proportional
+23 fractional units of credit for any CTE-equivalent credit value that is less than 3 or is not evenly divisible by 3 and
+24 shall apply the credit to career and technical education or the corresponding content area, or as elective credit if
+25 the district does not offer a corresponding content area. The district may not require an additional assessment
+26 or demonstration of proficiency as a condition of awarding the credit.
+27 (9) A parent or guardian who believes that a determination under this section violates this section
+28 may bring the matter before the board of trustees. If the trustees do not decide the matter by their second
+- 28 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0969.1
+1 regular meeting after it is brought, the trustees are considered to have decided against the parent or guardian.
+2 The trustees' decision may be appealed to the county superintendent under 20-3-210. Review under this
+3 subsection is limited to whether the district complied with this section and does not extend to a proficiency
+4 determination made in the professional academic judgment of the teacher of record."
+5
+6 Section 14. Section 20-5-112, MCA, is amended to read:
+7 "20-5-112. Participation in extracurricular activities. (1) (a) Except as provided in subsection
+8 (1)(b), a school district or an athletic association, conference, or organization with authority over interscholastic
+9 sports may not prohibit or restrict the ability of a student attending a nonpublic or home school meeting the
+10 requirements of 20-5-109 from participating in extracurricular activities at a school in the student's resident
+11 school district solely on the student's enrollment at the public school or on the number of hours the student
+12 physically attends the public school based solely on the student's status as a nonpublic or home school student,
+13 the student's lack of full-time enrollment in the public school, or the number of hours the student physically
+14 attends the public school.
+15 (b) A school district or an athletic association, conference, or organization with authority over
+16 interscholastic sports may prohibit or restrict the participation in extracurricular activities of a student attending a
+17 home school based on one or both of the following factors:
+18 (i) the student's status as a United States citizen; and
+19 (ii) the student's status as a Montana resident, as determined under the provisions of 1-1-215.
+20 (2) (a) Except as provided in subsections (1) and (3), a student attending a nonpublic or home
+21 school who participates in extracurricular activities an extracurricular activity at a public school is subject to:
+22 (a) (i) the same generally applicable standards for participation as those required of full-time students
+23 enrolled in the school; and
+24 (b) (ii) the same generally applicable rules of any interscholastic organization of which the school of
+25 participation is a member.
+26 (b) A school district may not impose an eligibility requirement on a student attending a nonpublic or
+27 home school that requires the student's nonpublic or home school educational program, curriculum, courses,
+28 instructional materials, method of instruction, or academic standards to conform to those of the school district
+- 29 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0969.1
+1 except as expressly required by law.
+2 (c) (i) A student's right to participate in an extracurricular activity under this section is subject to the
+3 same tryouts, auditions, or other selection process applicable to students enrolled full-time in the school. If an
+4 activity does not require a selection process, the student must be allowed to participate subject to the same
+5 generally applicable eligibility requirements, participation standards, and capacity limitations as students
+6 enrolled full-time in the school. A capacity limitation may not give priority to a student based on full-time
+7 enrollment.
+8 (ii) A student's right to participate does not guarantee selection for or continued participation in an
+9 extracurricular activity. A student is subject to the same generally applicable selection criteria, performance
+10 standards, conduct requirements, roster limitations, team or role assignments, and decisions regarding playing
+11 time or other opportunities to participate as students enrolled full-time in the school.
+12 (d) A school district is not required under this section to establish a new extracurricular activity,
+13 expand an existing activity, create additional teams or positions, or waive generally applicable participation
+14 requirements.
+15 (3) (a) The academic eligibility for extracurricular participation for a student attending a nonpublic
+16 school must be attested in writing by the head administrator of the nonpublic school. The school district shall
+17 rely on the attestation for the purposes of determining the student's academic eligibility and may not require an
+18 independent evaluation of the student's nonpublic school educational program, curriculum, courses,
+19 instructional materials, method of instruction, or academic standards.
+20 (b) The academic eligibility for extracurricular participation for a student attending a home school
+21 must be attested in writing by the educator providing the student instruction with verification by the school
+22 principal. The verification may not include any form of student assessment. The school principal shall verify the
+23 student's academic eligibility based on the contents of the written attestation. For the purposes of verification,
+24 the principal shall rely on the written attestation and may determine only whether the eligibility attested to
+25 satisfies the same academic eligibility standard applicable to students enrolled in the school. The principal may
+26 not require or independently evaluate a syllabus, a curriculum, instructional materials, course content, method
+27 of instruction, or other evidence concerning the home school educational program and may not require any
+28 form of student assessment.
+- 30 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0969.1
+1 (4) (a) A student attending a nonpublic school or a home school meeting the requirements of 20-5-
+2 109 may participate in an extracurricular activity in another school district in accordance with this subsection (4)
+3 only if the student's district of residence does not offer the activity for students at the student's applicable grade
+4 level and gender and, if the student attends a nonpublic school, the nonpublic school does not offer the activity
+5 for students at that grade level and gender.
+6 (b) (i) For the purposes of this subsection (4), an extracurricular activity is considered offered by
+7 the student's district of residence if the district sponsors or otherwise makes the activity available to students at
+8 the student's applicable grade level and gender, including through a cooperative arrangement with another
+9 school district. For a student attending a nonpublic school, an extracurricular activity is considered offered by
+10 the nonpublic school if the school sponsors or otherwise makes the activity available to students at the
+11 student's applicable grade level and gender, including through a cooperative arrangement.
+12 (ii) An extracurricular activity is not considered unavailable merely because the student:
+13 (A) is not selected for a team, cast, position, or other opportunity within the activity;
+14 (B) is assigned to a particular team, competitive level, role, or position;
+15 (C) receives limited or no playing time or other opportunities to participate; or
+16 (D) disagrees with a coach, advisor, director, selection decision, or other condition of participation.
+17 (c) A student participating under this subsection (4) remains subject to the generally applicable
+18 eligibility and participation requirements of this section and the rules of an interscholastic organization, except
+19 that a rule of an interscholastic organization may not prohibit or restrict participation authorized under this
+20 subsection (4) based on the student's residence outside the school district offering the activity when the
+21 student's district of residence does not offer the activity as determined under subsection (4)(b), enrollment in a
+22 nonpublic school, or receipt of home school instruction.
+23 (d) A school district that provides an extracurricular activity to a student under this subsection (4)
+24 may include the student's participation in the district's calculation of average number belonging in accordance
+25 with 20-9-311.
+26 (5) For the purposes of this section, "extracurricular activity" has the same meaning as provided in
+27 20-9-311."
+28
+- 31 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0969.1
+1 Section 15. Section 20-7-118, MCA, is amended to read:
+2 "20-7-118. Remote instruction -- Montana digital academy access -- comparability -- appeal. (1)
+3 A school district may provide remote instruction, including the provision of services through electronic means. A
+4 district shall comply with any rules adopted by the board of public education that specify standards for remote
+5 instruction. The provision of remote instruction by a district is limited to pupils:
+6 (a) meeting the residency requirements for that district as provided in 1-1-215;
+7 (b) living in the district and eligible for educational services under the Individuals With Disabilities
+8 Education Act or under 29 U.S.C. 794;
+9 (c) enrolled in the district and physically attending a school or offsite instructional setting of the
+10 district under an attendance agreement pursuant to Title 20, chapter 5, part 3; or
+11 (d) seeking remote instruction in another district when the pupil's district of residence does not
+12 provide remote or in-person instruction in an equivalent course. A course is not equivalent if the course does
+13 not provide the same level of advantage on successful completion, including but not limited to dual credit,
+14 advanced placement, and career certification a comparable educational opportunity through remote instruction
+15 to the offering sought.
+16 (2) A school of a district providing remote instruction shall provide remote instruction to an out-of-
+17 district pupil under subsection (1)(d) unless, because of class size restrictions, the accreditation of the school
+18 would be adversely impacted by providing remote instruction to the pupil.
+19 (3) (a) (i) A child who is entitled to attend a public school under 20-5-101, including a child enrolled
+20 in a nonpublic school or receiving home school instruction, may request access to an eligible Montana digital
+21 academy course through the child's district of residence. The provisions of this subsection (3) govern access to
+22 courses provided by the Montana digital academy and do not limit a child's access under subsection (1)(d) to
+23 remote instruction provided by another public school district.
+24 (ii) A child requesting access under this subsection (3) is entitled to part-time enrollment in a public
+25 school to the extent necessary to receive or facilitate the requested Montana digital academy course, and prior
+26 enrollment in a public school may not be required as a condition of requesting or obtaining access.
+27 (iii) A school district and the superintendent of public instruction may not impose eligibility
+28 requirements for the participation of a child under this subsection (3) beyond the generally applicable academic
+- 32 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0969.1
+1 prerequisites, grade-level and course-specific requirements, and legitimate generally applicable local course
+2 limits.
+3 (iv) A child is considered to be receiving home school instruction under this subsection (3) if the
+4 child's parent or guardian has filed the notification required under 20-5-109 for the current school fiscal year,
+5 regardless of whether the child is also enrolled in a public school for one or more courses, programs, or
+6 activities.
+7 (v) For a pupil enrolled in a district other than the pupil's district of residence under Title 20,
+8 chapter 5, part 3, the district in which the pupil is enrolled stands in the place of the district of residence for the
+9 purposes of this subsection (3) while the pupil remains enrolled in that district.
+10 (b) The district of residence shall:
+11 (i) facilitate the child's access to the requested Montana digital academy course; or
+12 (ii) within 5 school days notify the child and the child's parent or guardian that the district declines
+13 to facilitate access. A district may decline to facilitate access only on the grounds that the district provides a
+14 comparable educational opportunity, subject to the child's right to appeal comparability under subsection (5). A
+15 district's decision to decline a request must be in writing and must be reported to the board of trustees at its
+16 next regular meeting.
+17 (c) If the district of residence declines to facilitate access under subsection (3)(b)(ii), the child may
+18 obtain access to the opportunity through another public school district that provides or facilitates access to
+19 Montana digital academy courses for any pupil. A district that provides or facilitates access to a Montana digital
+20 academy course for any pupil shall provide or facilitate access for a child under this subsection (3).
+21 (d) A district may not charge a child or the child's parent or guardian a fee for access to a Montana
+22 digital academy course under this subsection (3) except as permitted under 20-9-214. For the purposes of 20-
+23 9-214, a Montana digital academy course for which the district awards or recognizes credit toward promotion or
+24 graduation is reasonably related to a recognized academic or educational goal of the district. A course for which
+25 a district claims ANB is considered reasonably related to a recognized academic or educational goal of the
+26 district for the purposes of this subsection (3)(d).
+27 (e) A district of residence may not prevent access under subsection (3)(c) by asserting that it offers
+28 a comparable course unless the opportunity offered by the district is a comparable educational opportunity
+- 33 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0969.1
+1 under 20-1-101.
+2 (f) A district may not require a child enrolled in a nonpublic school or receiving home school
+3 instruction to attend a school or other site of the district in person as a condition of access to, participation in, or
+4 credit for a remotely delivered course, except for an assessment or activity that is part of the course itself.
+5 (g) A district of residence that does not facilitate access or give notice under subsection (3)(b)(ii)
+6 within 5 school days is considered to have declined to facilitate access. A request considered declined under
+7 this subsection (3)(g) must be reported to the board of trustees at its next regular meeting.
+8 (4) (a) The superintendent of public instruction, in consultation with the Montana digital academy,
+9 shall provide a simple uniform electronic process through which a parent or guardian may:
+10 (i) identify the requested Montana digital academy course;
+11 (ii) state that the pupil requested access through the district of residence and that the district
+12 declined to facilitate access;
+13 (iii) invoke the right under subsection (3)(c) to obtain access through another public school district
+14 that provides or facilitates access to Montana digital academy courses for any pupil; and
+15 (iv) provide information reasonably necessary to complete enrollment.
+16 (b) A statement by the parent or guardian that the district of residence does not provide or has
+17 declined to facilitate access to a comparable educational opportunity is sufficient to invoke subsection (1)(d) or
+18 (3)(c) subject to subsection (5) if the district asserts that it provides a comparable educational opportunity.
+19 (c) The process must provide contemporaneous electronic notice, as applicable, to the district of
+20 residence, the facilitating district, the Montana digital academy, and the superintendent of public instruction.
+21 (d) After the district of residence has declined the original request, the pupil or parent may not be
+22 required to obtain additional consent or approval from the district of residence to obtain access through another
+23 public school district.
+24 (e) The unavailability of the electronic process does not limit or delay a right under this section.
+25 Until the process is operational, and at any time it is unavailable, a written request or statement delivered by a
+26 parent or guardian to a district has the same effect as one made through the process.
+27 (5) (a) The comparability appeal procedure in this subsection (5) applies to a determination of
+28 comparability arising from a request for access to a Montana digital academy course under subsection (3) or
+- 34 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0969.1
+1 from a child's access to remote instruction provided by another public school district under subsection (1)(d).
+2 (b) If the district of residence declines a request under subsection (3) on the ground that the district
+3 provides a comparable educational opportunity or asserts for the purposes of subsection (1)(d) that it provides
+4 a comparable educational opportunity to remote instruction sought in another district, the district shall promptly
+5 provide the parent or guardian written notice:
+6 (i) identifying the educational opportunity the district asserts is comparable;
+7 (ii) briefly stating the basis for the assertion of comparability; and
+8 (iii) informing the parent or guardian of the right to appeal under this subsection (5).
+9 (c) A parent or guardian who disagrees with the district's determination may appeal directly to the
+10 board of public education by filing a simple notice of appeal in a form prescribed by the board. Exhaustion of a
+11 district grievance procedure or another administrative remedy is not required.
+12 (d) The board of public education may appoint one or more three-member student opportunity
+13 appeal panels to finally determine appeals under this subsection (5). The board may appoint members of the
+14 board or other persons determined by the board to be qualified to serve. A majority of a panel constitutes a
+15 quorum, and the concurrence of a majority of the panel is the final decision of the board of public education.
+16 (e) Within 5 business days after receiving notice of an appeal, the district of residence shall submit
+17 a concise statement and supporting information upon which it relies to establish comparability.
+18 (f) The district of residence bears the burden of establishing by clear and convincing evidence that
+19 the educational opportunity offered by the district is comparable to the opportunity sought by the pupil.
+20 (g) The panel shall apply the definition of "comparable educational opportunity" provided in 20-1-
+21 101. When culturally rooted instruction or a culturally significant method of delivery or educational setting is
+22 material to the opportunity sought, including culturally rooted instruction aligned to a learning environment for
+23 English language learners or an Indian language immersion program of the type recognized in 20-3-363(1)(b),
+24 the district satisfies its burden only by clear and convincing evidence that the opportunity offered by the district
+25 provides the same culturally rooted instruction or culturally significant method of delivery or educational setting.
+26 (h) The panel may determine the appeal based solely on the written submissions. If the panel
+27 determines that discussion would materially assist its decision, the panel may conduct an informal conference
+28 with the parties by electronic means. An in-person hearing is not required.
+- 35 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0969.1
+1 (i) The procedure under this subsection (5) must be expedited and informal. Formal discovery,
+2 application of formal rules of evidence, and testimony under oath are not required. If the board does not appoint
+3 a panel, the board is subject to the procedures and deadlines that apply to a panel under this subsection (5).
+4 (j) The panel shall issue a brief written determination as soon as practicable and not later than 10
+5 business days after the district's submission under subsection (5)(e) is due. The determination need only
+6 identify the opportunity sought, the opportunity asserted by the district to be comparable, and whether the
+7 district satisfied its burden.
+8 (k) If the district does not timely make the submission required by subsection (5)(e), the panel shall
+9 determine that the pupil may seek access under subsection (3)(c) unless the panel finds good cause for the
+10 district's failure.
+11 (l) Pending a decision of the panel, the child is entitled to provisional enrollment in the requested
+12 Montana digital academy course through either the district of residence or another public school district that
+13 provides or facilitates access to Montana digital academy courses, at the option of the child's parent or
+14 guardian. Final allocation of ANB must conform to the panel's determination.
+15 (m) If the district of residence fails to timely submit the information required under subsection (5)(e)
+16 or the panel determines that the district does not provide a comparable educational opportunity, the district of
+17 residence shall facilitate the child's access to the requested Montana digital academy course within 5 school
+18 days after the deadline for submission or the panel's decision, as applicable, or by the applicable enrollment
+19 deadline, whichever occurs first. The child and the child's parent or guardian may instead elect to obtain access
+20 through another public school district as provided in subsection (3)(c).
+21 (3) (6) (a) A district providing remote instruction shall include pupils in enrollment counts for ANB
+22 calculation purposes as described in 20-9-311.
+23 (b) Except as provided in subsection (1)(c) of this section, the provisions of out-of-district
+24 attendance and tuition laws under Title 20, chapter 5, part 3, do not apply to remote instruction.
+25 (4) (7) The superintendent of public instruction shall adopt rules for the administration and
+26 enforcement of this section necessary to administer the superintendent's ministerial and administrative
+27 responsibilities under this section. Rules adopted under this subsection (7) must preserve the simple and
+28 expedited nature of the access process established by this section and may not:
+- 36 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0969.1
+1 (a) define, interpret, supplement, or establish criteria for determining a comparable educational
+2 opportunity under 20-1-101 or subsection (5);
+3 (b) govern the filing, consideration, adjudication, or determination of an appeal under subsection
+4 (5), except for administrative functions expressly assigned to the superintendent by this section;
+5 (c) alter the burden or standard of proof established in subsection (5);
+6 (d) impose an additional approval, exhaustion, documentation, or procedural requirement on a
+7 pupil or parent beyond a requirement expressly authorized by this section; or
+8 (e) limit or condition a power or duty assigned by this section to the board of public education or a
+9 student opportunity appeal panel."
+10
+11 Section 16. Section 20-7-1201, MCA, is amended to read:
+12 "20-7-1201. Montana digital academy -- purposes -- governance. (1) There is a Montana digital
+13 academy at a unit of the Montana university system. The purpose of the Montana digital academy is to enhance
+14 the state's system of education and support the development of the full educational potential of each person
+15 consistent with the provisions of Article X, section 1(1), of the Montana constitution.
+16 (2) The Montana digital academy shall:
+17 (a) make remote instruction opportunities available to all school-age children through public school
+18 districts in the state, including students who are enrolled on a part-time basis. Remote instruction opportunities
+19 provided through the academy must include:
+20 (i) remote instruction developed in Montana and provided by highly qualified educators licensed in
+21 Montana; and
+22 (ii) additional high-quality remote instruction offerings through the Montana digital academy
+23 clearinghouse under 20-7-1203.
+24 (b) maximize access to high-quality remote instruction through flexibility in licensure and
+25 endorsement. Remote instructors may include teachers who are licensed and endorsed in Montana or
+26 elsewhere in the area of instruction taught. When the remote instructor is not licensed and endorsed in
+27 Montana or elsewhere, the school district providing remote instruction through the academy shall assign an
+28 individual with a class 1, 2, 3, or 4 license under 20-4-106 to facilitate pupil access to the remote instruction.
+- 37 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0969.1
+1 (c) provide courses that empower pupils to become community, college, and career ready,
+2 including but not limited to:
+3 (i) core subject matters required under accreditation standards or school board policy;
+4 (ii) innovative educational programs, as defined in 15-30-3102; and
+5 (iii) proficiency-based courses.
+6 (3) The academy shall support pupil access under 20-7-118 by providing the course and
+7 enrollment information necessary for districts, pupils, and parents to use the access process established in 20-
+8 7-118.
+9 (3) (4) The Montana digital academy is governed by a board as follows:
+10 (a) The voting members of the governing board include:
+11 (i) a member of the board of regents or a designee;
+12 (ii) a member of the board of public education or a designee;
+13 (iii) the superintendent of public instruction or a designee;
+14 (iv) a trustee of a Montana school district appointed by the governor from a list of three candidates
+15 provided by a state professional organization of school district trustees; and
+16 (v) the governor or a designee
+17 (b) The nonvoting members of the governing board include:
+18 (i) a member of the senate appointed by the president of the senate in consultation with the
+19 presiding officer of the senate education standing committee and the vice presiding officer of the joint
+20 appropriations education standing subcommittee;
+21 (ii) a member of the house of representatives appointed by the speaker of the house of
+22 representatives in consultation with the presiding officer of the house of representatives education standing
+23 committee and the presiding officer of the joint appropriations education standing subcommittee;
+24 (iii) a Montana-licensed and Montana-endorsed classroom teacher appointed by the voting
+25 members of the governing board;
+26 (iv) a Montana-licensed school district administrator appointed by the voting members of the
+27 governing board in consultation with a state professional organization of school administrators; and
+28 (v) the program director provided for in subsection (5) (6).
+- 38 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0969.1
+1 (4) (5) The governing board shall select one of the legislators appointed pursuant to subsection
+2 (3)(b)(i) or (3)(b)(ii) (4)(b)(i) or (4)(b)(ii) to be the presiding officer of the governing board and select a vice
+3 presiding officer to 2-year terms without limitation on the number of terms.
+4 (5) (6) The governing board shall hire a program director and a curriculum director. The program
+5 director shall develop and, upon approval of the governing board, implement and publish policies and
+6 guidelines for the Montana digital academy pertaining to:
+7 (a) course offerings;
+8 (b) software and hardware selection;
+9 (c) instructor selection;
+10 (d) partnering school agreements;
+11 (e) instructor training and curriculum development;
+12 (f) course evaluation;
+13 (g) grant opportunities; and
+14 (h) other activities that are essential to the success of a statewide distance learning program,
+15 including efficient implementation of pupil access under 20-7-118.
+16 (6) (7) The governing board shall provide a biennial report to the education interim committee and
+17 education interim budget committee in accordance with the provisions of 5-11-210. The report must include but
+18 is not limited to the following information:
+19 (a) the number of students served and number of enrollments;
+20 (b) a list of school districts served, including data about size and geographic location of the districts
+21 served;
+22 (c) the number and type of courses offered, including a breakdown of:
+23 (i) regular courses;
+24 (ii) dual credit, advanced placement, and college courses;
+25 (iii) credit recovery courses; and
+26 (iv) courses offering industry-recognized credentials;
+27 (d) the number of credits earned, including a breakdown of:
+28 (i) regular credits;
+- 39 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0969.1
+1 (ii) dual credit, advanced placement, and college credits;
+2 (iii) credit recovery credits;
+3 (iv) industry-recognized credentials; and
+4 (v) career and technical education credits;
+5 (e) information about third-party services provided through the clearinghouse and a breakdown of
+6 enrollments in Montana digital academy courses compared to enrollments in third-party courses;
+7 (f) results of student satisfaction surveys; and
+8 (g) any recommendations for proposed legislation."
+9
+10 Section 17. Section 20-7-1202, MCA, is amended to read:
+11 "20-7-1202. Funding -- rulemaking authority. (1) (a) In addition to any amount appropriated to the
+12 Montana digital academy by the legislature, beginning July 1, 2016, school districts enrolling students at the
+13 digital academy shall pay to the digital academy any supplemental fee established by the digital academy that
+14 is required to pay for the prorated costs of course delivery that exceed the amount appropriated to the digital
+15 academy by the legislature. The fee must be established by the governing board of the digital academy by rule
+16 and must be commensurate with the costs of operating the digital academy that exceed the appropriation
+17 provided by the legislature.
+18 (b) (2) Fees collected under subsection (1)(a) (1) may be spent only on the operating costs of the
+19 digital academy.
+20 (c) (3) The governing board of the digital academy shall adopt rules regarding the establishment of
+21 any fees required under subsection (1)(a) (1).
+22 (2) A school district is prohibited from charging a fee to a student who enrolls in a class provided
+23 by the Montana digital academy that the school district requires for graduation."
+24
+25 Section 18. Section 20-7-1203, MCA, is amended to read:
+26 "20-7-1203. Montana digital academy clearinghouse. (1) There is a Montana digital academy
+27 clearinghouse. The purpose of the clearinghouse is to provide additional choice and flexibility to build local
+28 capacity for serving pupils with remote instruction courses, models, and materials.
+- 40 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0969.1
+1 (2) The Montana digital academy staff shall develop a clearinghouse interface to provide pupils
+2 with access to additional course providers, content, services, and formats. The clearinghouse must provide
+3 access to the full range of offerings available through the Montana digital academy.
+4 (3) Services provided through the clearinghouse must include at a minimum but are not limited to:
+5 (a) digital content and platform services;
+6 (b) courses fostering community, college, and career readiness for pupils, including courses to:
+7 (i) satisfy promotion and graduation requirements of the board of public education and the local
+8 school district;
+9 (ii) provide access to college credit through direct access to college courses, advanced placement
+10 courses, and dual credit courses; and
+11 (iii) provide access to industry-recognized credentials, including stackable credentials on the list
+12 maintained under 20-9-382; and
+13 (iv) provide elementary-level courses, content, and instructional materials for pupils in kindergarten
+14 through 5th grade for use under the supervision of the pupil's district to supplement or extend the district's
+15 instructional program or to provide a comparable educational opportunity under 20-7-118;
+16 (c) third-party services; and
+17 (d) proficiency assessment services.
+18 (4) In administering the clearinghouse, the Montana digital academy staff shall:
+19 (a) select, evaluate, and monitor high-quality providers, courses, and services; and
+20 (b) provide technical assistance on the offered services."
+21
+22 Section 19. Section 20-7-1601, MCA, is amended to read:
+23 "20-7-1601. Forms of personalized learning -- legislative intent. (1) The legislature finds and
+24 declares pursuant to Article X, section 1, of the 1972 Montana constitution that forms of personalized learning
+25 authorized under Montana law, including but not limited to work-based learning pursuant to 20-7-1510,
+26 proficiency-based learning as defined in subsection (2) of this section, determinations of course equivalency by
+27 an elected board of trustees under 20-3-324(18), remote instruction under 20-7-118, and transformational
+28 learning, are appropriate means of fulfilling the people's goal of developing the full educational potential of each
+- 41 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0969.1
+1 person. The legislature further finds that personalized learning may include advanced opportunities, Montana
+2 digital academy courses, dual credit, advanced placement, career and technical education, culturally rooted
+3 instruction, Indian language immersion, industry-recognized credentials, and other educational opportunities
+4 facilitated by a district pursuant to [sections 1 through 8]. Equality of educational opportunity does not require
+5 identical educational experiences for all pupils but requires meaningful opportunity for each pupil to develop the
+6 pupil's full educational potential. The provision of and participation in forms of personalized learning under this
+7 part and in compliance with accreditation standards of the board of public education are constitutionally
+8 compliant and protected. The legislature declares that any public or private regulation that discriminates against
+9 a district or pupil participating in forms of personalized learning referenced in this section is inconsistent with
+10 constitutional goals and guarantees under Article X of the Montana constitution. The legislature encourages
+11 boards of trustees to incorporate personalized learning as a routine component of strategic educational
+12 leadership and to exercise supervision and control in a manner that expands lawful opportunities suited to
+13 individual pupil needs, interests, aspirations, and demonstrated learning.
+14 (2) As used in this title, unless the context clearly indicates otherwise, the following definitions
+15 apply:
+16 (a) "Proficiency" means a measure of competence that is demonstrated through application in a
+17 performance assessment.
+18 (b) "Proficiency-based learning" means an education system in which student progress is based
+19 on a student's demonstration of competence rather than on the basis of seat time or the age or grade level of
+20 the student.
+21 (c) "Transformational learning" means a flexible system of pupil-centered and proficiency-based
+22 learning that is designed to develop the full educational potential of each pupil that:
+23 (i) is customized to address each pupil's strengths, needs, and interests; and
+24 (ii) actively engages each pupil in determining what, how, when, and where each pupil learns."
+25
+26 Section 20. Section 20-9-309, MCA, is amended to read:
+27 "20-9-309. Basic system of free quality public elementary and secondary schools defined --
+28 identifying educationally relevant factors -- establishment of funding formula and budgetary structure --
+- 42 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0969.1
+1 legislative review. (1) Pursuant to Article X, section 1, of the Montana constitution, the legislature is required to
+2 provide a basic system of free quality public elementary and secondary schools throughout the state of
+3 Montana that will guarantee equality of educational opportunity to all the obligation to provide and maintain the
+4 basic system of free quality public elementary and secondary schools defined in this section and to guarantee
+5 equality of educational opportunity to all is a responsibility of each public entity vested with constitutional
+6 authority or responsibility for Montana's system of public education, including the legislature, the board of public
+7 education, the superintendent of public instruction, and locally elected boards of trustees. Each entity shall
+8 exercise its respective constitutional and statutory authority in furtherance of that obligation.
+9 (2) As used in this section, a "basic system of free quality public elementary and secondary
+10 schools" means:
+11 (a) the educational program specified by the accreditation standards provided for in 20-7-111,
+12 which represent the minimum standards upon which a basic system of free quality public elementary and
+13 secondary schools is built;
+14 (b) educational programs to provide for students with special needs, such as:
+15 (i) a child with a disability, as defined in 20-7-401;
+16 (ii) an at-risk student;
+17 (iii) a student with limited English proficiency;
+18 (iv) a child who is qualified for services under 29 U.S.C. 794; and
+19 (v) gifted and talented children, as defined in 20-7-901;
+20 (c) educational programs to implement the provisions of Article X, section 1(2), of the Montana
+21 constitution and Title 20, chapter 1, part 5, through development of curricula designed to integrate the distinct
+22 and unique cultural heritage of American Indians into the curricula, with particular emphasis on Montana
+23 Indians;
+24 (d) qualified and effective teachers or administrators and qualified staff to implement the programs
+25 in subsections (2)(a) through (2)(c);
+26 (e) facilities and distance learning technologies associated with meeting the accreditation
+27 standards;
+28 (f) transportation of students pursuant to Title 20, chapter 10;
+- 43 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0969.1
+1 (g) a procedure to assess and track student achievement in the programs established pursuant to
+2 subsections (2)(a) through (2)(c); and
+3 (h) preservation of local control of schools in each district vested in a board of trustees pursuant to
+4 Article X, section 8, of the Montana constitution; and
+5 (i) sufficient flexibility within the basic system to allow locally elected boards of trustees to provide
+6 or facilitate personalized and well-rounded educational opportunities authorized by law, including collaboration
+7 among public school districts, remote instruction, and other forms of personalized learning.
+8 (3) In developing a mechanism to fund the basic system of free quality public elementary and
+9 secondary schools and in making adjustments to the funding formula, the legislature shall, at a minimum,
+10 consider the following educationally relevant factors:
+11 (a) the number of students in a district;
+12 (b) the needs of isolated schools with low population density;
+13 (c) the needs of urban schools with high population density;
+14 (d) the needs of students with special needs, such as a child with a disability, an at-risk student, a
+15 student with limited English proficiency, a child who is qualified for services under 29 U.S.C. 794, and gifted and
+16 talented children;
+17 (e) the needs of American Indian students; and
+18 (f) the ability of school districts to attract and retain qualified educators and other personnel; and
+19 (g) the reasonable costs and efficiencies associated with providing educational opportunities
+20 through collaboration, remote instruction, resource sharing, advanced opportunities, work-based learning, and
+21 other forms of personalized learning authorized by law.
+22 (4) The legislature shall:
+23 (a) determine the costs of providing the basic system of free quality public elementary and
+24 secondary schools;
+25 (b) establish a funding formula that:
+26 (i) is based on the definition of a basic system of free quality public elementary and secondary
+27 schools and reflects the costs associated with providing that system as determined in subsection (4)(a);
+28 (ii) allows the legislature to adjust the funding formula based on the educationally relevant factors
+- 44 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0969.1
+1 identified in this section;
+2 (iii) is self-executing and includes a mechanism for annual inflationary adjustments;
+3 (iv) is based on state laws;
+4 (v) is based on federal education laws consistent with Montana's constitution and laws; and
+5 (vi) distributes to school districts in an equitable manner the state's share of the costs of the basic
+6 system of free quality public elementary and secondary schools; and
+7 (c) consolidate the budgetary fund structure to create the number and types of funds necessary to
+8 provide school districts with the greatest budgetary flexibility while ensuring accountability and efficiency.
+9 (5) At least every 10 years, the legislature shall form the school funding interim commission
+10 pursuant to 5-20-301 for the purpose of reassessing the state's school funding formula."
+11
+12 Section 21. Section 20-9-311, MCA, is amended to read:
+13 "20-9-311. Calculation of ANB -- 3-year averaging. (1) Average number belonging must be
+14 computed for each budget unit as follows:
+15 (a) compute an average enrollment by adding a count of regularly enrolled pupils who were
+16 enrolled as of the first Monday in October of the prior school fiscal year to a count of regularly enrolled pupils on
+17 the first Monday in February of the prior school fiscal year or the next school day if those dates do not fall on a
+18 school day, and divide the sum by two; and
+19 (b) multiply the average enrollment calculated in subsection (1)(a) by the sum of 180 and the
+20 approved pupil-instruction-related days for the current school fiscal year and divide by 180.
+21 (2) For the purpose of calculating ANB under subsection (1), up to 7 approved pupil-instruction-
+22 related days may be included in the calculation. A district may conduct additional pupil-instruction-related days
+23 during the school fiscal year, but those additional days may not be included in the ANB calculation.
+24 (3) When a school district has approval to operate less than the minimum aggregate hours under
+25 20-9-806, the total ANB must be calculated in accordance with the provisions of 20-9-805.
+26 (4) (a) Except as provided in subsection (4)(d), for the purpose of calculating ANB, enrollment in
+27 an education program:
+28 (i) providing less than 180 aggregate hours of pupil instruction per school year is counted as one-
+- 45 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0969.1
+1 eighth ANB;
+2 (i) (ii) from 180 to 359 aggregate hours of pupil instruction per school year is counted as one-quarter-
+3 time enrollment;
+4 (ii) (iii) from 360 to 539 aggregate hours of pupil instruction per school year is counted as half-time
+5 enrollment;
+6 (iii) (iv) from 540 to 719 aggregate hours of pupil instruction per school year is counted as three-
+7 quarter-time enrollment; and
+8 (iv) (v) 720 or more aggregate hours of pupil instruction per school year is counted as full-time
+9 enrollment.
+10 (b) Except as provided in subsection (4)(d), enrollment in a program intended to provide fewer than
+11 180 aggregate hours of pupil instruction per school year may not be included for purposes of ANB must be
+12 counted as one-eighth ANB as provided in subsection (4)(a)(i).
+13 (c) Enrollment in a self-paced program or course may be converted to an hourly equivalent based
+14 on the hours necessary and appropriate to provide the course within a regular classroom schedule.
+15 (d) A school district may include in its calculation of ANB a pupil who is enrolled in a program
+16 providing fewer than the required aggregate hours of pupil instruction required under subsection (4)(a) or (4)(b)
+17 if the pupil has demonstrated proficiency in the content ordinarily covered by the instruction as determined by
+18 the school board using district assessments. The ANB of a pupil under this subsection (4)(d) must be converted
+19 to an hourly equivalent based on the hours of instruction ordinarily provided for the content over which the
+20 student has demonstrated proficiency.
+21 (e) (i) Except as provided in subsection (4)(e)(ii), a pupil who is concurrently enrolled in more than
+22 one public school, program, or district may not be counted as more than one full-time pupil for ANB purposes.
+23 When a pupil is concurrently enrolled in more than one district, any fractional enrollment under subsection
+24 (4)(a) must be attributed first to a pupil's nonresident district.
+25 (ii) A pupil who participates in a jumpstart program under Title 20, chapter 7, part 18, may be
+26 counted as up to 1 1/4 enrollment for ANB purposes. A district providing a jumpstart program shall add one-
+27 quarter enrollment for a pupil who participated in the district's jumpstart program to the pupil's regular
+28 enrollment count under this subsection (4) in both the October and February enrollment counts following the
+- 46 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0969.1
+1 student's participation in the jumpstart program.
+2 (5) When a pupil has been absent, with or without excuse, for more than 10 consecutive school
+3 days, the pupil may not be included in the enrollment count used in the calculation of the ANB unless the pupil
+4 resumes attendance prior to the day of the enrollment count.
+5 (6) (a) (i) The enrollment of preschool pupils in preschool programs created at the discretion of
+6 trustees as provided in 20-7-117 may not be included in the ANB calculations.
+7 (ii) Preschool children with disabilities receiving special education services as required under 20-7-
+8 411(3) may be included in ANB calculations based on the aggregate hours of pupil instruction as provided in
+9 subsection (4) of this section.
+10 (b) Except as provided in subsection (6)(c), a pupil who has reached 19 years of age by
+11 September 10 of the school year may not be included in the ANB calculations.
+12 (c) A pupil with disabilities who is over 19 years of age and has not yet reached 21 years of age by
+13 September 10 of the school year and who is receiving special education services from a school district pursuant
+14 to 20-7-411(4)(a) may be included in the ANB calculations if:
+15 (i) the student has not graduated;
+16 (ii) the student is eligible for special education services and is likely to be eligible for adult services
+17 for individuals with developmental disabilities due to the significance of the student's disability; and
+18 (iii) the student's individualized education program has identified transition goals that focus on
+19 preparation for living and working in the community following high school graduation since age 16 or the
+20 student's disability has increased in significance after age 16.
+21 (d) A school district providing special education services pursuant to subsection (6)(c) is
+22 encouraged to collaborate with agencies and programs that serve adults with developmental disabilities in
+23 meeting the goals of a student's transition plan.
+24 (7) The ANB of the regularly enrolled pupils for the public schools of a district must be based on
+25 the aggregate of all the regularly enrolled pupils attending the schools of the district, except that:
+26 (a) the ANB is calculated as a separate budget unit when:
+27 (i) a school of the district is located more than 20 miles beyond the incorporated limits of a city or
+28 town located in the district and at least 20 miles from any other school of the district, the number of regularly
+- 47 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0969.1
+1 enrolled pupils of the school must be calculated as a separate budget unit for ANB purposes and the district
+2 must receive a basic entitlement for the school calculated separately from the other schools of the district;
+3 (ii) a school of the district is located more than 20 miles from any other school of the district and
+4 incorporated territory is not involved in the district, the number of regularly enrolled pupils of the school must be
+5 calculated separately for ANB purposes and the district must receive a basic entitlement for the school
+6 calculated separately from the other schools of the district;
+7 (iii) the superintendent of public instruction approves an application not to aggregate when
+8 geographic barriers exist affecting transportation, such as poor roads, mountains, rivers, or other obstacles to
+9 travel, that would result in an unusual hardship to the pupils of the school if they were transported to another
+10 school, the number of regularly enrolled pupils of the school must be calculated separately for ANB purposes
+11 and the district must receive a basic entitlement for the school calculated separately from the other schools of
+12 the district; or
+13 (iv) two or more districts reorganize or annex under the provisions of 20-6-422 or 20-6-423, the
+14 ANB and the basic entitlements of the component districts must be calculated separately for a period of 3 years
+15 following the reorganization or annexation. Each district shall retain a percentage of its basic entitlement for 3
+16 additional years as follows:
+17 (A) 75% of the basic entitlement for the fourth year;
+18 (B) 50% of the basic entitlement for the fifth year; and
+19 (C) 25% of the basic entitlement for the sixth year.
+20 (b) when a junior high school has been approved and accredited as a junior high school, all of the
+21 regularly enrolled pupils of the junior high school must be considered as high school district pupils for ANB
+22 purposes; or
+23 (c) when a middle school has been approved and accredited, all pupils below the 7th grade must
+24 be considered elementary school pupils for ANB purposes and the 7th and 8th grade pupils must be considered
+25 high school pupils for ANB purposes; or
+26 (d) when a school has been designated as nonaccredited by the board of public education
+27 because of failure to meet the board of public education's assurance and performance standards, the regularly
+28 enrolled pupils attending the nonaccredited school are not eligible for ANB calculation purposes, nor will an
+- 48 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0969.1
+1 ANB for the nonaccredited school be used in determining the BASE funding program for the district.
+2 (8) The district shall provide the superintendent of public instruction with semiannual reports of
+3 school attendance, absence, and enrollment for regularly enrolled students, using a format determined by the
+4 superintendent.
+5 (9) (a) Except as provided in subsections (9)(b) and (9)(c), enrollment in a basic education
+6 program provided by the district through any combination of in-person or remote instruction consistent with 20-
+7 7-118 may be included for ANB purposes only if the pupil is offered access to the complete range of
+8 educational services for the basic education program required by the accreditation standards adopted by the
+9 board of public education.
+10 (b) Access to school programs and services for a student placed by the trustees in a private
+11 program for special education may be limited to the programs and services specified in an approved individual
+12 education plan supervised by the district.
+13 (c) Access to school programs and services for a student who is incarcerated in a facility, other
+14 than a youth detention center, may be limited to the programs and services provided by the district at district
+15 expense under an agreement with the incarcerating facility.
+16 (d) This subsection (9) may not be construed to require a school district to offer access to activities
+17 governed by an organization having jurisdiction over interscholastic activities, contests, and tournaments to a
+18 pupil who is not otherwise eligible under the rules of the organization.
+19 (10) A district may include only, for ANB purposes, an enrolled pupil who is otherwise eligible under
+20 this title and who is:
+21 (a) a resident of the district or a nonresident student admitted by trustees under a student
+22 attendance agreement and who is attending a school or an offsite instructional setting of the district;
+23 (b) unable to attend school due to a medical reason certified by a medical doctor and receiving
+24 individualized educational services supervised by the district, at district expense, at a home or facility that does
+25 not offer an educational program;
+26 (c) unable to attend school due to the student's incarceration in a facility, other than a youth
+27 detention center, and who is receiving individualized educational services supervised by the district, at district
+28 expense, at a home or facility that does not offer an educational program;
+- 49 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0969.1
+1 (d) receiving special education and related services, other than day treatment, under a placement
+2 by the trustees at a private nonsectarian school or private program if the pupil's services are provided at the
+3 district's expense under an approved individual education plan supervised by the district;
+4 (e) participating in the running start program at district expense under 20-9-706;
+5 (f) receiving educational services, provided by the district, using appropriately licensed district staff
+6 at a private residential program or private residential facility licensed by the department of public health and
+7 human services;
+8 (g) enrolled in an educational program or course provided at district expense using remote delivery
+9 methods, including but not limited to tutoring, distance learning programs, online programs, and technology
+10 delivered learning programs. The pupil:
+11 (i) must meet the residency requirements for that district as provided in 1-1-215;
+12 (ii) shall live in the district and must be eligible for educational services under the Individuals With
+13 Disabilities Education Act or under 29 U.S.C. 794; or
+14 (iii) must be enrolled in the educational program or course under a mandatory attendance
+15 agreement as provided in 20-5-321; or
+16 (iv) must be receiving remote instruction under 20-7-118(1)(c).
+17 (h) a resident of the district attending the Montana youth challenge program or a Montana job
+18 corps program under an interlocal agreement with the district under 20-9-707.
+19 (11) A district shall, for ANB purposes, calculate the enrollment of an eligible Montana youth
+20 challenge program participant as half-time enrollment.
+21 (12) (a) A district may, for ANB purposes, include in the October and February enrollment counts
+22 claim ANB under this subsection (12), in addition to ANB calculated under subsection (1), for an individual who
+23 is otherwise eligible under this title and who during the prior school year:
+24 (i) resided in the district or participated in the extracurricular activity in the district pursuant to 20-
+25 5-112(4);
+26 (ii) was not enrolled in the district or was not enrolled full time; and
+27 (iii) completed an extracurricular activity with a duration of at least 6 weeks.
+28 (b) (i) Except as provided in subsection (12)(b)(ii), each completed extracurricular activity under
+- 50 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0969.1
+1 subsection (12)(a) may be counted as one-sixteenth enrollment ANB for the individual, but under this
+2 subsection (12) the individual may not be counted as more than one full-time enrollment for ANB purposes.
+3 (ii) Each completed extracurricular activity lasting longer than 18 weeks may be counted as one-
+4 eighth enrollment ANB.
+5 (c) When an individual participates in a cooperative extracurricular activity jointly sponsored by two
+6 or more school districts and one of the school districts is the individual's resident school district, only the
+7 resident school district may claim the ANB for the individual under this subsection (12).
+8 (d) An extracurricular activity in which an individual participates pursuant to 20-5-112(4) may be
+9 counted for average number belonging purposes only by the district providing that activity, or in the case of a
+10 cooperative extracurricular activity jointly sponsored by two or more school districts, the district designated in
+11 the cooperative agreement. The same extracurricular activity may not be counted by more than one district.
+12 (c) (e) (i) For the purposes of this section title, "extracurricular activity" means:
+13 (i) (A) a sport or activity sanctioned by an organization having jurisdiction over interscholastic
+14 activities, contests, and tournaments;
+15 (B) an organized sport or other extracurricular activity sponsored or recognized by a school district
+16 for participation by pupils that involves practices, meetings, competitions, performances, or other ongoing
+17 participation outside the regular instructional program;
+18 (ii) (C) an approved career and technical student organization, pursuant to 20-7-306; or
+19 (iii) (D) a school theater production.
+20 (ii) The term does not include a graduation or commencement ceremony, class trip, school dance,
+21 recognition ceremony, or other social or ceremonial event inherently associated with enrollment in or
+22 completion of a grade, class, course, or program.
+23 (13) (a) For an elementary or high school district that has been in existence for 3 years or more, the
+24 district's maximum general fund budget and BASE budget for the ensuing school fiscal year must be calculated
+25 using the current year ANB for all budget units or the 3-year average ANB for all budget units, whichever
+26 generates the greatest maximum general fund budget.
+27 (b) For a K-12 district that has been in existence for 3 years or more, the district's maximum
+28 general fund budget and BASE budget for the ensuing school fiscal year must be calculated separately for the
+- 51 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0969.1
+1 elementary and high school programs pursuant to subsection (13)(a) and then combined.
+2 (14) The term "3-year ANB" means an average ANB over the most recent 3-year period, calculated
+3 by:
+4 (a) adding the ANB for the budget unit for the ensuing school fiscal year to the ANB for each of the
+5 previous 2 school fiscal years; and
+6 (b) dividing the sum calculated under subsection (14)(a) by three."
+7
+8 Section 22. Section 20-9-344, MCA, is amended to read:
+9 "20-9-344. Duties of board of public education for distribution of BASE aid. (1) The board of
+10 public education shall administer and distribute the BASE aid and state advances for county equalization in the
+11 manner and with the powers and duties provided by law. The board of public education:
+12 (a) shall adopt policies for regulating the distribution of BASE aid and state advances for county
+13 equalization in accordance with the provisions of law;
+14 (b) may require reports from the county superintendents, county treasurers, and trustees that it
+15 considers necessary; and
+16 (c) shall order the superintendent of public instruction to distribute the BASE aid on the basis of
+17 each district's annual entitlement to the aid as established by the superintendent of public instruction. In
+18 ordering the distribution of BASE aid, the board of public education may not increase or decrease the BASE aid
+19 distribution to any district on account of any difference that may occur during the school fiscal year between
+20 budgeted and actual receipts from any other source of school revenue.
+21 (2) The (a) Upon issuance of an order adopted by the board of public education, may order the
+22 superintendent of public instruction to shall withhold distribution of BASE aid from a district when the district
+23 fails to:
+24 (a) (i) submit reports or budgets as required by law or rules adopted by the board of public education;
+25 or
+26 (b) (ii) maintain accredited status because of failure to meet the board of public education's assurance
+27 and performance standards.
+28 (b) Withholding BASE aid under subsection (2)(a)(ii) is a remedy of last resort and may be ordered
+- 52 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0969.1
+1 only if:
+2 (i) the district has proceeded through the corrective and intensive assistance processes
+3 established by the board of public education for enforcement of the standards of accreditation and has received
+4 collaborative and supportive assistance from the superintendent of public instruction for at least 2 years after
+5 nonaccredited status was first proposed;
+6 (ii) the board determines that the district has failed to make reasonable progress toward correcting
+7 the deficiencies giving rise to nonaccredited status;
+8 (iii) the board determines that the district's failure to make reasonable progress is attributable to the
+9 district's failure or refusal to take reasonable corrective action within its authority and capacity and is not
+10 primarily attributable to inadequate financial resources, inability to recruit or retain qualified personnel,
+11 geographic isolation, housing availability, or other circumstances beyond the district's reasonable control;
+12 (iv) the board determines that withholding BASE aid will not materially impair the district's ability to
+13 correct the deficiencies giving rise to nonaccredited status or materially diminish the educational opportunities
+14 available to pupils of the district; and
+15 (v) the board has submitted a report describing the proposed withholding of BASE aid, the
+16 accreditation deficiencies giving rise to the proposed action, the corrective and intensive assistance provided to
+17 the district, the district's progress toward correcting the deficiencies, and the basis for the determinations
+18 required under subsections (2)(b)(ii) through (2)(b)(iv) to the education interim budget committee established in
+19 5-12-501 or, during a regular legislative session, the joint appropriations subcommittee on education.
+20 (3) Prior to the final adoption of any proposed order by the board of public education to withhold
+21 distribution of BASE aid or county equalization money, the district is entitled to a contested case hearing before
+22 the board of public education, as provided under the Montana Administrative Procedure Act.
+23 (4) If a district or county receives more BASE aid than it is entitled to, the county treasurer shall
+24 return the overpayment to the state upon the request of the superintendent of public instruction in the manner
+25 prescribed by the superintendent of public instruction.
+26 (5) Except as provided in 20-9-347(2), the BASE aid payment must be distributed according to the
+27 following schedule:
+28 (a) from August to November of the school fiscal year, to each district 10% of:
+- 53 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0969.1
+1 (i) direct state aid;
+2 (ii) the total quality educator and qualified staff payment;
+3 (iii) the total at-risk student payment;
+4 (iv) the total Indian education for all payment;
+5 (v) the total American Indian achievement gap payment; and
+6 (vi) the total data-for-achievement payment;
+7 (b) from January to April of the school fiscal year, to each district 10% of:
+8 (i) direct state aid;
+9 (ii) the total quality educator and qualified staff payment;
+10 (iii) the total at-risk student payment;
+11 (iv) the total Indian education for all payment;
+12 (v) the total American Indian achievement gap payment; and
+13 (vi) the total data-for-achievement payment;
+14 (c) in December of the school fiscal year, one-half of the guaranteed tax base aid payment to each
+15 district or county that has submitted a final budget to the superintendent of public instruction in accordance with
+16 the provisions of 20-9-134;
+17 (d) in May of the school fiscal year, the remainder of the guaranteed tax base aid payment to each
+18 district or county; and
+19 (e) in June of the school fiscal year, the remaining payment to each district of direct state aid, the
+20 total quality educator and qualified staff payment, the total at-risk student payment, the total Indian education
+21 for all payment, the total American Indian achievement gap payment, and the total data-for-achievement
+22 payment.
+23 (6) The distribution provided for in subsection (5) must occur by the last working day of each
+24 month."
+25
+26 Section 23. Section 40-6-703, MCA, is amended to read:
+27 "40-6-703. Parental involvement in education. (1) The board of trustees of a school district, in
+28 consultation with parents, teachers, and administrators, shall develop and adopt a policy to promote the
+- 54 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0969.1
+1 involvement of parents of children enrolled in the school district, including:
+2 (a) a plan for parent participation in the school district, which must be designed to improve parent
+3 and teacher cooperation in homework, attendance, and discipline;
+4 (b) a plan to provide parents with information about how to participate in the governance of the
+5 school district through the locally elected board of trustees;
+6 (c) procedures by which a parent may learn about the course of study for the parent's child,
+7 including educational opportunities available directly through the district or facilitated by the district pursuant to
+8 [sections 1 through 8];
+9 (d) procedures by which a parent may withdraw the parent's child from instruction or presentations,
+10 assemblies, guest lectures, or other educational events facilitated by a school's faculty or staff, including those
+11 conducted by outside individuals or organizations, that offend the parent's beliefs or practices;
+12 (e) procedures by which a parent may learn about the nature and purpose of clubs and
+13 extracurricular activities that have been approved by the school or that the school is required to allow under the
+14 provisions of the federal Equal Access Act of 1984 and may withdraw the parent's child from any club or
+15 extracurricular activity. A student shall provide a signed parental permission form prior to participating in any
+16 school-sponsored club or extracurricular activity.
+17 (f) procedures by which a parent shall provide written consent before the parent's child uses a
+18 pronoun that does not align with the child's sex, as defined in 1-1-209. If a parent provides written consent
+19 under this subsection (1)(f), a person may not be compelled to use pronouns that do not align with the child's
+20 sex, as defined in 1-1-209.
+21 (g) procedures by which a parent may learn about parental rights and responsibilities under the
+22 laws of this state; and
+23 (h) procedures by which a parent may:
+24 (i) communicate the parent's child's educational interests, needs, and aspirations to the district;
+25 (ii) request consideration of a comparable educational opportunity not currently provided or
+26 facilitated by the district;
+27 (iii) receive information concerning remote instruction and Montana digital academy opportunities
+28 available under 20-7-118; and
+- 55 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0969.1
+1 (iv) receive notice of the right to seek access through another public school district and the right to
+2 appeal a disputed comparability determination when applicable under 20-7-118.
+3 (2) The board of trustees of a school district may adopt a policy providing that parents may submit
+4 and receive the information required by this section in electronic form. A district may satisfy subsection (1)(h)
+5 through an electronic process that is readily accessible to parents."
+6
+7 NEW SECTION. Section 24. Codification instruction. [Sections 1 through 8] are intended to be
+8 codified as a new part in Title 20, chapter 7, and the provisions of Title 20, chapter 7, apply to [sections 1
+9 through 8].
+10
+11 NEW SECTION. Section 25. Effective dates. (1) [Section 6(7) and (8) and sections 7 and 8] and this
+12 section are effective on passage and approval.
+13 (2) Except as provided in subsection (1), [this act] is effective July 1, 2027.
+14
+15 NEW SECTION. Section 26. Applicability. [This act] applies to school years beginning on or after
+16 July 1, 2027.
+17 - END -
+- 56 - Authorized Print Version – ****

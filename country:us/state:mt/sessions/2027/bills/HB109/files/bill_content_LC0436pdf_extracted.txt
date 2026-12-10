@@ -1,0 +1,260 @@
+Title: 
+Official Title: 
+Source: versions - LC0436.pdf
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+70th Legislature 2027 LC 0436
+1 _____________ BILL NO. _____________
+2 INTRODUCED BY _________________________________________________
+(Primary Sponsor)
+3 BY REQUEST OF THE DEPARTMENT OF ADMINISTRATION
+4
+5 A BILL FOR AN ACT ENTITLED: “AN ACT ELIMINATING THE INFORMATION TECHNOLOGY BOARD;
+6 ELIMINATING REPORTING REQUIREMENTS RELATED TO THE INFORMATION TECHNOLOGY BOARD;
+7 AMENDING SECTIONS 2-17-506, 2-17-512, 2-17-516, 2-17-521, 44-15-108, AND 44-15-111, MCA;
+8 REPEALING SECTIONS 2-15-1021 AND 2-17-513, MCA; AND PROVIDING AN IMMEDIATE EFFECTIVE
+9 DATE.”
+10
+11 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF MONTANA:
+12
+13 Section 1. Section 2-17-506, MCA, is amended to read:
+14 "2-17-506. Definitions. In this part, unless the context requires otherwise, the following definitions
+15 apply:
+16 (1) "Board" means the information technology board established in 2-15-1021.
+17 (2) (1) "Chief data privacy officer" means a person appointed by the department to serve as chief data
+18 policy advisor to the director of the department on privacy protection issues, including the implementation of
+19 data privacy protections, compliance with federal laws, regulations, and policies relating to data privacy,
+20 management of data privacy risks at the department, and development and evaluation of legislative, regulatory,
+21 and other policy proposals.
+22 (3) (2) "Chief information officer" means a person appointed by the director of the department to carry
+23 out the duties and responsibilities of the department relating to information technology.
+24 (4) (3) "Commercial off-the-shelf information technology resources" means commercially available
+25 information technology resources that are ready-made, are primarily configurable, and can be adapted after
+26 purchase to meet the needs of the state.
+27 (5) (4) "Data" means any information stored on information technology resources.
+28 (6) (5) "Department" means the department of administration established in 2-15-1001.
+- 1 - LC 436
+
+70th Legislature 2027 LC 0436
+1 (7) (6) "Digital" means electronic data and the information technology resources used to store,
+2 retrieve, and send data.
+3 (8) (7) "Digital access system" means a system capable of making data accessible by means of an
+4 information technology resource.
+5 (9) (8) "Information technology resource" means any hardware, software, and associated services,
+6 including state and third-party platforms, networks, systems, or facilities, used to store or transmit information in
+7 any form.
+8 (10) (9) "Long-range information technology capital project" means a discrete long-range information
+9 technology system or application, including the replacement or upgrade to existing systems.
+10 (11) (10) "State agency" means any entity of the executive branch, including the university
+11 system.
+12 (12) (11) "State telecommunications network" means information technology resources
+13 administered by the department for the transmission of voice, video, or electronic data from one device to
+14 another."
+15
+16 Section 2. Section 2-17-512, MCA, is amended to read:
+17 "2-17-512. Powers and duties of department. (1) The department is responsible for carrying out the
+18 planning and program responsibilities for information technology for state government, except the national
+19 guard. The department shall:
+20 (a) encourage and foster the use of new and innovative information technology within state
+21 government;
+22 (b) promote, coordinate, and approve the procurement or development of shared information
+23 technology application software, management systems, and information that provide similar functions for
+24 multiple state agencies;
+25 (c) cooperate with the office of economic development to promote economic development
+26 initiatives based on information technology;
+27 (d) establish and enforce a state strategic information technology plan as provided for in 2-17-521;
+28 (e) establish and enforce statewide information technology policies, framework, controls,
+- 2 - LC 436
+
+70th Legislature 2027 LC 0436
+1 standards, procedures, and guidelines;
+2 (f) review and approve state agency information technology plans provided for in 2-17-523;
+3 (g) coordinate with the office of budget and program planning to evaluate budget requests that
+4 include information technology resources. The department shall make recommendations to the office of budget
+5 and program planning for the approval or disapproval of information technology budget requests, including an
+6 estimate of the useful life of the asset proposed for purchase and whether the amount should be expensed or
+7 capitalized, based on state accounting policy established by the department. An unfavorable recommendation
+8 must be based on a determination that the request is not provided for in the approved agency information
+9 technology plan provided for in 2-17-523.
+10 (h) staff the information technology board provided for in 2-15-1021 ;
+11 (i) fund the administrative costs of the information technology board provided for in 2-15-1021 ;
+12 (j) (h) review the use of information technology resources for all state agencies;
+13 (k) (i) review and approve state agency specifications and procurement methods for the acquisition of
+14 information technology resources;
+15 (l) (j) review, approve, and sign all state agency contracts and shall review and approve other formal
+16 agreements for information technology resources provided by the private sector and other government entities;
+17 (m) (k) broker, operate, and maintain information technology resources for the use of state
+18 government, political subdivisions, and other participating entities under terms and conditions established by
+19 the department;
+20 (n) (l) operate and maintain a state telecommunications network for the use of state government,
+21 political subdivisions, and other participating entities under terms and conditions established by the department;
+22 (o) (m) ensure that the state telecommunications network is properly maintained. The department may
+23 establish a centralized maintenance program for the state telecommunications network.
+24 (p) (n) provide access to digital information and services of the state as provided for in 2-17-532;
+25 (q) (o) provide assistance to the legislature, the judiciary, the governor, and state agencies relative to
+26 state and interstate information technology matters;
+27 (r) (p) establish rates and other charges for services provided by the department;
+28 (s) (q) accept federal funds granted by congress or by executive order and gifts, grants, and
+- 3 - LC 436
+
+70th Legislature 2027 LC 0436
+1 donations for any purpose of this section;
+2 (t) (r) dispose of personal property owned by it in a manner provided by law when, in the judgment of
+3 the department, the disposal best promotes the purposes for which the department is established;
+4 (u) (s) implement this part and all other laws for the use of information technology in state
+5 government;
+6 (v) (t) provide a biennial report to the state administration and veterans' affairs interim committee and
+7 to the legislature as provided in 5-11-210 on the information technology activities of the department;
+8 (w) (u) represent the state with public and private entities on matters of information technology; and
+9 (x) (v) provide full oversight authority over all custom-developed code for all state agencies.
+10 (2) If it is in the state's best interest, the department may contract with qualified private
+11 organizations, foundations, or individuals to carry out the purposes of this section.
+12 (3) The director of the department shall appoint the chief information officer to assist in carrying out
+13 the department's information technology duties."
+14
+15 Section 3. Section 2-17-516, MCA, is amended to read:
+16 "2-17-516. Exemptions -- department of justice -- secretary of state -- university system -- state
+17 auditor -- office of public instruction -- national guard. (1) Unless the proposed activities would
+18 detrimentally affect the operation of any information technology resource or the state telecommunications
+19 network, the office of public instruction, the office of the state auditor, and the secretary of state are exempt
+20 from 2-17-512(1)(k) (i) and (1)(l) (j).
+21 (2) Unless the proposed activities would detrimentally affect the operation of any information
+22 technology resource or the state telecommunications network, the department of justice and the university
+23 system are exempt from:
+24 (a) the enforcement provisions of 2-17-512(1)(d) and (1)(e) and 2-17-514;
+25 (b) the approval provisions of 2-17-512(1)(f), 2-17-523, and 2-17-527;
+26 (c) the budget approval provisions of 2-17-512(1)(g); and
+27 (d) the provisions of 2-17-512(1)(k) (i) and (1)(l) (j).
+28 (3) The department of justice, the secretary of state, the university system, the office of the state
+- 4 - LC 436
+
+70th Legislature 2027 LC 0436
+1 auditor, and the office of public instruction shall notify the department of proposed activities by using the
+2 department's approved process, and the department shall determine if any information technology resource or
+3 the state telecommunications network would be detrimentally affected by the proposed activity.
+4 (4) (a) For purposes of this section, a proposed activity affects the operation of any information
+5 technology resource or the state telecommunications network if it detrimentally affects the processing workload,
+6 reliability, cost of providing service, or support service requirements of any information technology resource or
+7 the state telecommunications network or fails to meet the minimum security policies and standards set by the
+8 department.
+9 (b) Potential loss of revenue from fees paid by the department of justice, the secretary of state, the
+10 university system, the office of the state auditor, or the office of public instruction for not utilizing services
+11 offered by the department are not considered a detrimental effect to any information technology resource or the
+12 state telecommunications network. If the department of justice, the secretary of state, the university system, the
+13 office of the state auditor, or the office of public instruction does not utilize a service program after the
+14 department's rate was set for the biennium, the agency shall continue to pay any fees associated with the
+15 service or program for the remainder of the biennium.
+16 (5) When reviewing proposed activities of the university system, the department shall consider and
+17 make reasonable allowances for the unique educational needs and characteristics and the welfare of the
+18 university system as determined by the board of regents.
+19 (6) When reviewing proposed activities of the office of public instruction, the department shall
+20 consider and make reasonable allowances for the unique educational needs and characteristics of the office of
+21 public instruction to communicate and share data with school districts.
+22 (7) When reviewing proposed activities of the department of justice or the office of the state
+23 auditor, the department shall consider and make reasonable allowances for the unique safety and security
+24 needs and characteristics of the department of justice or the office of the state auditor to communicate and
+25 share data with federal, state, and local law enforcement entities.
+26 (8) Section 2-17-512(1)(s) (q) may not be construed to prohibit the university system from
+27 accepting federal funds or gifts, grants, or donations related to information technology or telecommunications.
+28 (9) The national guard, as defined in 10-1-101(3), is exempt from 2-17-512."
+- 5 - LC 436
+
+70th Legislature 2027 LC 0436
+1
+2 Section 4. Section 2-17-521, MCA, is amended to read:
+3 "2-17-521. State strategic information technology plan -- biennial report. (1) The department
+4 shall prepare a state strategic information technology plan. The department shall seek the advice of the board
+5 in the development of the plan.
+6 (2) The plan must:
+7 (a) reflect the policies as set forth in 2-17-505 and 2-17-512 and be in accordance with statewide
+8 policies, framework, controls, standards, procedures, and guidelines established by the department;
+9 (b) establish the statewide mission, goals, and objectives for the use of information technology,
+10 including goals for electronic access to government records, information, and services; and
+11 (c) establish the strategic direction for how state agencies will develop and use information
+12 technology resources to provide state government services.
+13 (3) The department shall update the plan as necessary. The plan and any updates must be
+14 distributed as provided in 2-17-522.
+15 (4) The department shall prepare a biennial report on information technology based on agency
+16 information technology plans and performance reports required under 2-17-524 and other information
+17 considered appropriate by the department. The biennial report must include:
+18 (a) an analysis of the state's information technology infrastructure, including its value, condition,
+19 and capacity;
+20 (b) an evaluation of performance relating to information technology;
+21 (c) an assessment of progress made toward implementing the state strategic information
+22 technology plan;
+23 (d) an inventory of information technology resources;
+24 (e) agency budget requests for major projects; and
+25 (f) other information as determined by the department or requested by the governor or the
+26 legislature."
+27
+28 Section 5. Section 44-15-108, MCA, is amended to read:
+- 6 - LC 436
+
+70th Legislature 2027 LC 0436
+1 "44-15-108. Use of facial recognition technology by state and local government agencies --
+2 when permitted -- restrictions on use -- exemption. (1) A state or local government agency may use, or
+3 contract with a third-party vendor for the use of, facial verification if the state or local government agency first
+4 provides a written use and privacy policy regarding facial recognition technology. The written policy must
+5 include, at a minimum:
+6 (a) the specific purpose for facial verification by the state or local government agency;
+7 (b) the length of term for which facial biometric data is being collected or stored; and
+8 (c) notice that facial biometric data may not be collected on an individual without prior written
+9 consent by the individual.
+10 (2) The state or local government agency must include an option for access to services without the
+11 use of facial verification.
+12 (3) A third-party vendor who is contracted with a state or local government agency shall provide a
+13 copy of its written policies in accordance with 44-15-109 for use with the notice requirement outlined in
+14 subsection (1).
+15 (4) A state or local government agency shall report the use of facial recognition technology
+16 pursuant to subsection (1) to the information technology board created in 2-15-1021 criminal intelligence
+17 information section established in 44-5-501.
+18 (5) This part does not apply to a state or local government agency that uses facial verification in
+19 association with a federal agency to verify the identity of individuals presenting themselves for travel at an
+20 airport or other port."
+21
+22 Section 6. Section 44-15-111, MCA, is amended to read:
+23 "44-15-111. Audit -- reporting. (1) The criminal intelligence information section shall adopt an audit
+24 process to ensure that facial recognition technology is only used for legitimate law enforcement purposes,
+25 including audits of uses or requests made by law enforcement agencies.
+26 (2) By June 30 of each year, a local law enforcement agency that utilized facial recognition
+27 technology shall submit a report to the criminal intelligence information section established in 44-5-501
+28 containing all of the following information based on data from the previous calendar year:
+- 7 - LC 436
+
+70th Legislature 2027 LC 0436
+1 (a) the number of facial recognition searches run;
+2 (b) the offenses that the searches were used to investigate; and
+3 (c) the number of arrests and convictions that resulted from the searches.
+4 (3) By September 1 of each year, in accordance with 5-11-210, the department of justice shall
+5 submit a report to the economic affairs interim committee and the law and justice interim committee containing
+6 all the following information based on data from the previous calendar year:
+7 (a) the information submitted to the department of justice pursuant to subsection (2);
+8 (b) the names of the law enforcement agencies and other entities requesting facial recognition
+9 services;
+10 (c) the number of searches run;
+11 (d) the offenses that the searches were used to investigate; and
+12 (e) the number of arrests and convictions that resulted from the searches.
+13 (4) (a) By June 30 of each year, a third-party vendor providing facial recognition services to a state
+14 agency because of a contract under 44-15-108 shall submit a report to the state agency containing all the
+15 following information based on data from the previous calendar year:
+16 (i) the number of warrants, subpoenas, or court orders received requesting facial recognition
+17 services; and
+18 (ii) a summary of an audit completed by the third-party vendor.
+19 (b) The state agency receiving the report from the third-party vendor shall submit a copy of the
+20 report to the economic affairs interim committee, and the law and justice interim committee, and the information
+21 technology board created in 2-15-1021, by September 1 of each year, in accordance with 5-11-210."
+22
+23 NEW SECTION. Section 7. Repealer. The following sections of the Montana Code Annotated are
+24 repealed:
+25 2-15-1021. Information technology board -- membership -- qualifications -- vacancies -- compensation.
+26 2-17-513. Duties of board.
+27
+28 NEW SECTION. Section 8. Effective date. [This act] is effective on passage and approval.
+- 8 - LC 436
+
+70th Legislature 2027 LC 0436
+1 - END -
+- 9 - LC 436

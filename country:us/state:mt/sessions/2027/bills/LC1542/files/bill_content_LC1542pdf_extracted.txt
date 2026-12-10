@@ -1,0 +1,440 @@
+Title: 
+Official Title: 
+Source: versions - LC1542.pdf
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+70th Legislature 2027 LC1542.1
+1 _____________ BILL NO. _____________
+2 INTRODUCED BY _________________________________________________
+3
+4 A BILL FOR AN ACT ENTITLED: “AN ACT GENERALLY REVISING DUI PENALTIES; AND AMENDING
+5 SECTIONS 46-1-202, 61-8-1007, 61-8-1008, AND 61-8-1009, MCA.”
+6
+7 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF MONTANA:
+8
+9 Section 1. Section 46-1-202, MCA, is amended to read:
+10 "46-1-202. Definitions. As used in this title, unless the context requires otherwise, the following
+11 definitions apply:
+12 (1) "Advanced practice registered nurse" means an individual certified as an advanced practice
+13 registered nurse provided for in 37-8-202, with a clinical specialty in psychiatric mental health nursing.
+14 (2) "Arraignment" means the formal act of calling the defendant into open court to enter a plea
+15 answering a charge.
+16 (3) "Arrest" means taking a person into custody in the manner authorized by law.
+17 (4) "Arrest warrant" means a written order from a court directed to a peace officer or to some other
+18 person specifically named commanding that officer or person to arrest another. The term includes the original
+19 warrant of arrest and a copy certified by the issuing court.
+20 (5) "Bail" means the security given for the primary purpose of ensuring the presence of the
+21 defendant in a pending criminal proceeding.
+22 (6) "Charge" means a written statement that accuses a person of the commission of an offense,
+23 that is presented to a court, and that is contained in a complaint, information, or indictment.
+24 (7) "Conviction" means a judgment or sentence entered upon a guilty or nolo contendere plea or
+25 upon a verdict or finding of guilty rendered by a legally constituted jury or by a court of competent jurisdiction
+26 authorized to try the case without a jury.
+27 (8) "Court" means a place where justice is judicially administered and includes the judge of the
+28 court.
+- 1 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1542.1
+1 (9) "Included offense" means an offense that:
+2 (a) is established by proof of the same or less than all the facts required to establish the
+3 commission of the offense charged;
+4 (b) consists of an attempt to commit the offense charged or to commit an offense otherwise
+5 included in the offense charged; or
+6 (c) differs from the offense charged only in the respect that a less serious injury or risk to the same
+7 person, property, or public interest or a lesser kind of culpability suffices to establish its commission.
+8 (10) "Judge" means a person who is vested by law with the power to perform judicial functions.
+9 (11) "Judgment" means an adjudication by a court that the defendant is guilty or not guilty, and if the
+10 adjudication is that the defendant is guilty, it includes the sentence pronounced by the court.
+11 (12) "Make available for examination and reproduction" means to make material and information
+12 that is subject to disclosure available upon request at a designated place during specified reasonable times and
+13 to provide suitable facilities or arrangements for reproducing it. The term does not mean that the disclosing
+14 party is required to make copies at its expense, to deliver the materials or information to the other party, or to
+15 supply the facilities or materials required to carry out tests on disclosed items. The parties may by mutual
+16 consent make other or additional arrangements.
+17 (13) "New trial" means a reexamination of the issue in the same court before another jury after a
+18 verdict or finding has been rendered.
+19 (14) "Notice to appear" means a written direction that is issued by a peace officer and that requests
+20 a person to appear before a court at a stated time and place to answer a charge for the alleged commission of
+21 an offense.
+22 (15) "Offense" means a violation of any penal statute of this state or any ordinance of its political
+23 subdivisions.
+24 (16) "Parole" means the release to the community of a prisoner by a decision of the board of
+25 pardons and parole prior to the expiration of the prisoner's term subject to conditions imposed by the board of
+26 pardons and parole and the supervision of the department of corrections.
+27 (17) "Peace officer" means any person who by virtue of the person's office or public employment is
+28 vested by law with a duty to maintain public order and make arrests for offenses while acting within the scope of
+- 2 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1542.1
+1 the person's authority.
+2 (18) "Persistent felony offender" means an offender who has previously been convicted of two
+3 separate felonies and who is presently being sentenced for a third felony committed on a different occasion
+4 than either of the first two felonies, except for an offender who was on conditional release, felony probation, or
+5 felony parole at the time the felony for which the offender is presently being sentenced was committed. At least
+6 one of the three felonies must be a sexual offense or a violent offense as those terms are defined in 46-23-502.
+7 An offender is considered to have previously been convicted of two separate felonies if:
+8 (a) the two previous felonies were for offenses that were committed in this state or any other
+9 jurisdiction for which a sentence of imprisonment in excess of 1 year could have been imposed;
+10 (b) less than 5 years have elapsed between the commission of the present offense and either:
+11 (i) the most recent of the two felony convictions; or
+12 (ii) the offender's release on parole or otherwise from prison or other commitment imposed as a
+13 result of a previous felony conviction; and
+14 (c) the offender has not been pardoned on the ground of innocence and the conviction has not
+15 been set aside at a postconviction hearing.
+16 (19) (a) "Persistent felony offender under supervision" means an offender who:
+17 (i) was on conditional release, felony probation, or felony parole at the time the offense for which
+18 the offender is presently being sentenced was committed;
+19 (ii) has previously been convicted of two separate felonies; and
+20 (iii) is presently being sentenced for a third felony, except as provided in subsection (19)(c).
+21 (b) An offender is considered to have previously been convicted of two separate felonies if:
+22 (i) the two previous felonies were for offenses that were committed in this state or any other
+23 jurisdiction for which a sentence of imprisonment in excess of 1 year could have been imposed;
+24 (ii) less than 5 years have elapsed between the commission of the present offense and either:
+25 (A) the most recent of the two felony convictions; or
+26 (B) the offender's release on parole or otherwise from prison or other commitment imposed as a
+27 result of a previous felony conviction; and
+28 (iii) the offender has not been pardoned on the ground of innocence and the conviction has not
+- 3 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1542.1
+1 been set aside at a postconviction hearing.
+2 (c) A third felony may not include criminal possession of dangerous drugs pursuant to 45-9-102, a
+3 fourth third or subsequent offense of driving under the influence pursuant to 61-8-1002, or failure to register
+4 pursuant to Title 46, chapter 23.
+5 (20) "Place of trial" means the geographical location and political subdivision in which the court that
+6 will hear the cause is situated.
+7 (21) "Preliminary examination" means a hearing before a judge for the purpose of determining if
+8 there is probable cause to believe a felony has been committed by the defendant.
+9 (22) "Probation" means release by the court without imprisonment of a defendant found guilty of a
+10 crime. The release is subject to the supervision of the department of corrections upon direction of the court.
+11 (23) "Prosecutor" means an elected or appointed attorney who is vested by law with the power to
+12 initiate and carry out criminal proceedings on behalf of the state or a political subdivision.
+13 (24) "Same transaction" means conduct consisting of a series of acts or omissions that are
+14 motivated by:
+15 (a) a purpose to accomplish a criminal objective and that are necessary or incidental to the
+16 accomplishment of that objective; or
+17 (b) a common purpose or plan that results in the repeated commission of the same offense or
+18 effect upon the same person or the property of the same person.
+19 (25) "Search warrant" means an order that is:
+20 (a) in writing;
+21 (b) in the name of the state;
+22 (c) signed by a judge;
+23 (d) a particular description of the place, object, or person to be searched and the evidence,
+24 contraband, or person to be seized; and
+25 (e) directed to a peace officer and commands the peace officer to search for evidence,
+26 contraband, or persons.
+27 (26) "Sentence" means the judicial disposition of a criminal proceeding upon a plea of guilty or nolo
+28 contendere or upon a verdict or finding of guilty.
+- 4 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1542.1
+1 (27) "Statement" means:
+2 (a) a writing signed or otherwise adopted or approved by a person;
+3 (b) a video or audio recording of a person's communications or a transcript of the communications;
+4 and
+5 (c) a writing containing a summary of a person's oral communications or admissions.
+6 (28) "Summons" means a written order issued by the court that commands a person to appear
+7 before a court at a stated time and place to answer a charge for the offense set forth in the order.
+8 (29) "Superseded notes" means handwritten notes, including field notes, that have been
+9 substantially incorporated into a statement. The notes may not be considered a statement and are not subject
+10 to disclosure except as provided in 46-15-324.
+11 (30) "Temporary road block" means any structure, device, or means used by a peace officer for the
+12 purpose of controlling all traffic through a point on the highway where all vehicles may be slowed or stopped.
+13 (31) "Witness" means a person whose testimony is desired in a proceeding or investigation by a
+14 grand jury or in a criminal action, prosecution, or proceeding.
+15 (32) "Work product" means legal research, records, correspondence, reports, and memoranda, both
+16 written and oral, to the extent that they contain the opinions, theories, and conclusions of the prosecutor,
+17 defense counsel, or their staff or investigators."
+18
+19 Section 2. Section 61-8-1007, MCA, is amended to read:
+20 "61-8-1007. Penalty for driving under influence -- first through third and second offenses. (1)
+21 (a) Except as provided in subsection (1)(b) or (1)(c), a person convicted of a violation of 61-8-1002(1)(a) shall
+22 be punished as follows:
+23 (i) for a first violation, by imprisonment for not less than 24 consecutive hours or more than 6
+24 months and by a fine of not less than $600 or more than $1,000, except that if one or more passengers under
+25 16 years of age were in the vehicle at the time of the offense, the person shall be punished by imprisonment for
+26 not less than 48 consecutive hours or more than 1 year and by a fine of not less than $1,200 or more than
+27 $2,000; or
+28 (ii) for a second violation, by imprisonment for not less than 7 days or more than 1 year and by a
+- 5 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1542.1
+1 fine of not less than $1,200 or more than $2,000, except that if one or more passengers under 16 years of age
+2 were in the vehicle at the time of the offense, the person shall be punished by imprisonment for not less than 14
+3 days or more than 1 year and a fine of not less than $2,400 or more than $4,000.; or
+4 (iii) for a third violation, by imprisonment for not less than 30 days or more than 1 year and by a
+5 fine of not less than $2,500 or more than $5,000, except that if one or more passengers under 16 years of age
+6 were in the vehicle at the time of the offense, the person shall be punished by imprisonment for not less than 60
+7 days or more than 1 year and by a fine of not less than $5,000 or more than $10,000.
+8 (b) If the person has a prior conviction under 45-5-106 or 45-5-107, the person shall be punished
+9 as provided in 61-8-1008.
+10 (c) If the person has a prior conviction or pending charge for a violation of driving under the
+11 influence, including 61-8-1002(1)(a), (1)(b), (1)(c), or (1)(d), or (1)(f), or a similar offense under previous laws of
+12 this state or the laws of another state that meets the definition of aggravated driving under the influence in 61-8-
+13 1001, the person shall be punished as provided in subsection (4).
+14 (d) The mandatory minimum imprisonment term may not be served under home arrest and may
+15 not be suspended unless the judge finds that the imposition of the imprisonment sentence will pose a risk to the
+16 person's physical or mental well-being result in the correctional institution, as defined in 45-2-101, incurring
+17 unreasonably burdensome costs in order to provide care or service for the person's medical condition.
+18 (e) The remainder of the imprisonment sentence may be suspended for a period of up to 1 year
+19 pending the person's successful completion of a chemical dependency treatment program pursuant to 61-8-
+20 1009. During any suspended portion of sentence imposed by the court:
+21 (i) the person is subject to all conditions of the suspended sentence imposed by the court,
+22 including mandatory participation in drug or DUI courts, if available;
+23 (ii) the person is subject to all conditions of the 24/7 sobriety and drug monitoring program, if
+24 available and if imposed by the court; and
+25 (iii) if the person violates any condition of the suspended sentence or any treatment requirement,
+26 the court may impose the remainder of any imprisonment term that was imposed and suspended.
+27 (2) (a) Except as provided in subsection (2)(b) or (2)(c), a person convicted of a violation of 61-8-
+28 1002(1)(b), (1)(c), (1)(d), or (1)(f) shall be punished as follows:
+- 6 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1542.1
+1 (i) for a first violation, by imprisonment for not more than 6 months and by a fine of not less than
+2 $600 or more than $1,000, except that if one or more passengers under 16 years of age were in the vehicle at
+3 the time of the offense, the person shall be punished by imprisonment for not more than 6 months and by a fine
+4 of not less than $1,200 or more than $2,000; or
+5 (ii) for a second violation, by imprisonment for not less than 5 days or more than 1 year and by a
+6 fine of not less than $1,200 or more than $2,000, except that if one or more passengers under 16 years of age
+7 were in the vehicle at the time of the offense, the person shall be punished by imprisonment for not less than 10
+8 days or more than 1 year and by a fine of not less than $2,400 or more than $4,000.; or
+9 (iii) for a third violation, by imprisonment for not less than 30 days or more than 1 year and by a
+10 fine of not less than $2,500 or more than $5,000, except that if one or more passengers under 16 years of age
+11 were in the vehicle at the time of the offense, the person shall be punished by imprisonment for not less than 60
+12 days or more than 1 year and by a fine of not less than $5,000 or more than $10,000.
+13 (b) If the person has a prior conviction under 45-5-106 or 45-5-107, the person shall be punished
+14 as provided in 61-8-1008.
+15 (c) If the person has a prior conviction or pending charge for a violation of driving under the
+16 influence, including 61-8-1002(1)(a), (1)(b), (1)(c), or (1)(d), or (1)(f), or a similar offense under previous laws of
+17 this state or the laws of another state that meets the definition of aggravated driving under the influence in 61-8-
+18 1001, the person shall be punished as provided in subsection (4).
+19 (d) The mandatory minimum imprisonment term may not be served under home arrest and may
+20 not be suspended unless the judge finds that the imposition of the imprisonment sentence will pose a risk to the
+21 person's physical or mental well-being result in the correctional institution, as defined in 45-2-101, incurring
+22 unreasonably burdensome costs in order to provide care or services for the person's medical condition.
+23 (e) The remainder of the imprisonment sentence may be suspended for a period of up to 1 year
+24 pending the person's successful completion of a chemical dependency treatment program pursuant to 61-8-
+25 1009. During any suspended portion of sentence imposed by the court:
+26 (i) the person is subject to all conditions of the suspended sentence imposed by the court,
+27 including mandatory participation in drug or DUI courts, if available;
+28 (ii) the person is subject to all conditions of the 24/7 sobriety and drug monitoring program, if
+- 7 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1542.1
+1 available and if imposed by the court; and
+2 (iii) if the person violates any condition of the suspended sentence or any treatment requirement,
+3 the court may impose the remainder of any imprisonment term that was imposed and suspended.
+4 (3) (a) A person convicted of a violation of 61-8-1002(1)(e) shall be punished as follows:
+5 (i) Upon a first conviction under this section, a person shall be punished by a fine of not less than
+6 $100 or more than $500.
+7 (ii) Upon a second conviction under this section, a person shall be punished by a fine of not less
+8 than $200 or more than $500 and, if the person is 18 years of age or older, by incarceration for not more than
+9 10 days.
+10 (iii) (ii) Upon a third second or subsequent conviction under this section, a person shall be punished
+11 by a fine of not less than $300 or more than $500 and, if the person is 18 years of age or older, by incarceration
+12 for not less than 24 consecutive hours or more than 60 days.
+13 (iv) (iii) In addition to the punishment provided in this section, regardless of disposition:
+14 (A) the person shall comply with the chemical dependency education course and chemical
+15 dependency treatment provisions in 61-8-1009 as ordered by the court; and
+16 (B) the department shall suspend the person's driver's license for 90 days upon the first conviction,
+17 6 months upon the second conviction, and 1 year upon the third or subsequent conviction. A restricted or
+18 probationary driver's license may not be issued during the suspension period until the person has paid a license
+19 reinstatement fee in accordance with 61-2-107 and, if the person was under the age of 18 at the time of the
+20 offense, has completed at least 30 days of the suspension period.
+21 (b) A conviction under this section may not be counted as a prior offense or conviction under 61-8-
+22 1007, 61-8-1008, and 61-8-1011.
+23 (4) (a) A person convicted of a violation under 61-8-1002 charged as aggravated driving under the
+24 influence, as defined in 61-8-1001, shall be punished as follows:
+25 (i) for a first violation, by imprisonment for not less than 2 days or more than 1 year and by a fine
+26 of $1,000, except that if one or more passengers under 16 years of age were in the vehicle at the time of the
+27 offense, the person shall be punished by imprisonment for not less than 4 consecutive days or more than 1
+28 year and by a fine of $2,000; or
+- 8 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1542.1
+1 (ii) for a second violation, by imprisonment for not less than 15 days or more than 1 year and by a
+2 fine of $2,500, except that if one or more passengers under 16 years of age were in the vehicle at the time of
+3 the offense, the person shall be punished by imprisonment for not less than 45 days or more than 1 year and by
+4 a fine of $5,000.; or
+5 (iii) for a third violation, by imprisonment for not less than 40 consecutive days or more than 1 year
+6 and by a fine of $5,000, except that if one or more passengers under 16 years of age were in the vehicle at the
+7 time of the offense, the person shall be punished by imprisonment for not less than 90 consecutive days or
+8 more than 1 year and by a fine of $10,000.
+9 (b) The mandatory minimum imprisonment term may not be served under home arrest and may
+10 not be suspended unless the judge finds that the imposition of the imprisonment sentence will pose a risk to the
+11 person's physical or mental well-being result in the correctional institution, as defined in 45-2-101, incurring
+12 unreasonably burdensome costs in order to provide care or service for the person's medical condition.
+13 (c) The remainder of the imprisonment sentence may be suspended for a period of up to 1 year
+14 pending the person's successful completion of a chemical dependency treatment program pursuant to 61-8-
+15 1009. During any suspended portion of sentence imposed by the court:
+16 (i) the person is subject to all conditions of the suspended sentence imposed by the court,
+17 including mandatory participation in drug or DUI courts, if available;
+18 (ii) the person is subject to all conditions of the 24/7 sobriety and drug monitoring program, if
+19 available and if imposed by the court; and
+20 (iii) if the person violates any condition of the suspended sentence or any treatment requirement,
+21 the court may impose the remainder of any imprisonment term that was imposed and suspended.
+22 (d) If the person has a prior conviction under 45-5-106 or 45-5-107, the person shall be punished
+23 as provided in 61-8-1008.
+24 (5) In addition to the punishment provided in this section, regardless of disposition, the person
+25 shall comply with the chemical dependency education course and chemical dependency treatment provisions in
+26 61-8-1009 as ordered by the court.
+27 (6) A person punished pursuant to this section is subject to mandatory revocation or suspension of
+28 the person's driver's license as provided in chapter 5."
+- 9 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1542.1
+1
+2 Section 3. Section 61-8-1008, MCA, is amended to read:
+3 "61-8-1008. Penalty for driving under influence -- fourth third and subsequent offenses. (1) (a)
+4 A person convicted of a violation of driving under the influence, including 61-8-1002(1)(a), (1)(b), (1)(c), (1)(d),
+5 or (1)(f), an offense that meets the definition of aggravated driving under the influence in 61-8-1001, or a similar
+6 offense under previous laws of this state or the laws of another state, who has also been convicted under 45-5-
+7 106 or 45-5-107, or any combination of three two or more convictions under 45-5-104, 45-5-205, 45-5-
+8 628(1)(e), driving under the influence, including 61-8-1002(1)(a), (1)(b), (1)(c), (1)(d), or (1)(f), an offense that
+9 meets the definition of aggravated driving under the influence in 61-8-1001, or a similar offense under previous
+10 laws of this state or the laws of another state, and the offense under 45-5-104 occurred while the person was
+11 operating a vehicle while under the influence of alcohol, any drug, or any combination of alcohol and any drug,
+12 as provided in 61-8-1002(1)(a), is guilty of a felony and shall be punished by:
+13 (i) (A) being sentenced to the department of corrections for a term of not less than 13 months or
+14 more than 2 years for placement in either an appropriate correctional facility or a program;, followed by
+15 (B) a consecutive term of 5 years to the Montana state prison or the Montana women's prison, all
+16 of which must be suspended;, and
+17 (C) a fine of not less than $5,000 or more than $10,000; or
+18 (ii) being sentenced to a term of up to 5 years in an appropriate treatment court program, with
+19 required completion, and a fine of not less than $5,000 or more than $10,000. If sentenced under this
+20 alternative, the person may be entitled to a suspended sentence but is not eligible for a deferred imposition of
+21 sentence.
+22 (b) Regarding the sentence provided for in subsection (1)(a)(i):
+23 (i) the imposition or execution of the sentence may not be deferred or suspended, and the person
+24 is not eligible for parole;
+25 (ii) the program in subsection (1)(a)(i) may be a residential alcohol treatment program approved by
+26 the department of corrections;
+27 (iii) following initial placement of a defendant in a residential alcohol treatment program facility, the
+28 department of corrections may, at its discretion, place the offender in another facility or program;
+- 10 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1542.1
+1 (iv) the court shall order that if the person successfully completes a residential alcohol treatment
+2 program approved by the department of corrections, the remainder of the 13-month to 2-year term must be
+3 served on probation with the conditions that:
+4 (A) the person abide by the standard conditions of probation promulgated by the department of
+5 corrections;
+6 (B) a person who is financially able to pay the costs of imprisonment, probation, and alcohol
+7 treatment under this section does so;
+8 (C) the person may not frequent an establishment where alcoholic beverages are served;
+9 (D) the person may not consume alcoholic beverages;
+10 (E) the person may not operate a motor vehicle unless authorized by the person's probation officer;
+11 (F) the person enter in and remain in an aftercare treatment program for the entirety of the
+12 probationary period;
+13 (G) the person submit to random or routine drug and alcohol testing; and
+14 (H) if the person is permitted to operate a motor vehicle, the vehicle be equipped with an ignition
+15 interlock system; and
+16 (v) the sentencing judge may impose on the defendant any other reasonable restrictions or
+17 conditions during the period of probation. Reasonable restrictions or conditions may include but are not limited
+18 to:
+19 (A) payment of a fine as provided in 46-18-231;
+20 (B) payment of costs as provided in 46-18-232 and 46-18-233;
+21 (C) payment of costs of assigned counsel as provided in 46-8-113;
+22 (D) community service;
+23 (E) any other reasonable restrictions or conditions considered necessary for rehabilitation or for the
+24 protection of society; or
+25 (F) any combination of the restrictions or conditions listed in subsections (1)(b)(v)(A) through
+26 (1)(b)(v)(E).
+27 (2) A person convicted of a violation of driving under the influence, including 61-8-1002(1)(a),
+28 (1)(b), (1)(c), (1)(d), or (1)(f), an offense that meets the definition of aggravated driving under the influence in
+- 11 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1542.1
+1 61-8-1001, or a similar offense under previous laws of this state or the laws of another state, and who has also
+2 been convicted under either 45-5-106 or any combination of four three or more prior convictions under 45-5-
+3 104, 45-5-205, 45-5-628(1)(e), driving under the influence, including 61-8-1002(1)(a), (1)(b), (1)(c), (1)(d), or
+4 (1)(f), an offense that meets the definition of aggravated driving under the influence in 61-8-1001, or a similar
+5 offense under previous laws of this state or the laws of another state, and the offense under 45-5-104 occurred
+6 while the person was operating a vehicle while under the influence of alcohol, a dangerous drug, any other
+7 drug, or any combination of the three, as provided in 61-8-1002(1)(a), and the person was previously sentenced
+8 under subsection (1)(a)(i) or (1)(a)(ii), the person shall be punished by a fine of not less than $5,000 or more
+9 than $10,000, and by imprisonment in the state prison for a term of not more than 10 years. The person is not
+10 eligible for a deferred imposition of sentence.
+11 (3) If a person has previously been convicted and sentenced under subsection (2), the person
+12 shall be punished by a fine of not less than $5,000 or more than $10,000 and by imprisonment in the state
+13 prison for a term of not more than 25 years. The person is not eligible for a deferred imposition of sentence.
+14 (4) If a person who is presently being sentenced has previously been convicted and sentenced
+15 under subsection (3) on one or more occasions, the person shall be punished by a fine of not less than $5,000
+16 or more than $10,000 and by imprisonment in the state prison for a term of not less than 5 years or more than
+17 25 years. The first 5 years of the sentence may not be suspended.
+18 (5) The provisions of 46-18-203, 46-23-1001 through 46-23-1005, 46-23-1011 through 46-23-
+19 1014, and 46-23-1031 apply to a person sentenced under this section.
+20 (6) A person punished pursuant to this section is subject to mandatory revocation or suspension of
+21 the person's driver's license as provided in chapter 5."
+22
+23 Section 4. Section 61-8-1009, MCA, is amended to read:
+24 "61-8-1009. Driving under influence -- assessment, education, and treatment required. (1) In
+25 addition to the punishments provided in 61-8-1007 and 61-8-1008, regardless of disposition, a defendant
+26 convicted of a violation of driving under the influence, including 61-8-1002, an offense that meets the definition
+27 of aggravated driving under the influence in 61-8-1001, or a similar offense under previous laws of this state or
+28 the laws of another state shall complete a chemical dependency assessment and:
+- 12 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1542.1
+1 (a) for a first conviction, except as provided in subsection (8)(b), a chemical dependency education
+2 course; and
+3 (b) for a second or subsequent conviction for a violation of driving under the influence, including
+4 61-8-1002(1)(a), (1)(b), (1)(c), (1)(d), or (1)(f), an offense that meets the definition of aggravated driving under
+5 the influence in 61-8-1001, or a similar offense under previous laws of this state or the laws of another state,
+6 except a fourth third or subsequent conviction for which the defendant completes a residential alcohol treatment
+7 program under 61-8-1008(1)(a)(i), or as required by subsection (8) of this section, chemical dependency
+8 treatment.
+9 (2) The sentencing judge may, in the judge's discretion, require the defendant to complete the
+10 chemical dependency assessment prior to sentencing the defendant. If the assessment is not ordered or
+11 completed before sentencing, the judge shall order the chemical dependency assessment as part of the
+12 sentence.
+13 (3) The chemical dependency assessment and the chemical dependency education course must
+14 be completed at a treatment program approved by the department of public health and human services and
+15 must be conducted by a licensed addiction counselor. Approved programs must be evidence-based programs.
+16 The defendant may attend a treatment program of the defendant's choice as long as the treatment services are
+17 provided by a licensed addiction counselor. The defendant shall pay the cost of the assessment, the education
+18 course, and chemical dependency treatment and may use health insurance to cover the costs when possible.
+19 (4) The assessment must describe the defendant's level of addiction, if any, and contain a
+20 recommendation as to education, treatment, or both. The assessment must conform to quality standards
+21 required by the department of public health and human services. A defendant who disagrees with the initial
+22 assessment may, at the defendant's cost, obtain a second assessment provided by a licensed addiction
+23 counselor or a program approved by the department of public health and human services.
+24 (5) The treatment provided to the defendant at a treatment program must be at a level appropriate
+25 to the defendant's alcohol or drug problem, or both, as determined by a licensed addiction counselor pursuant
+26 to diagnosis and patient placement rules adopted by the department of public health and human services. The
+27 rules must include evidence-based treatment programs or courses approved by the department that are likely
+28 to reduce recidivism. Upon determination, the court shall order the defendant's appropriate level of treatment. If
+- 13 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1542.1
+1 more than one counselor makes a determination as provided in this subsection, the court shall order an
+2 appropriate level of treatment based on the determination of one of the counselors.
+3 (6) Each counselor providing education or treatment shall, at the commencement of the education
+4 or treatment, notify the court that the defendant has been enrolled in a chemical dependency education course
+5 or treatment program. If the defendant fails to attend the course or treatment program, the counselor shall notify
+6 the court of the failure.
+7 (7) A court or counselor may not require attendance at a self-help program other than at an open
+8 meeting, as that term is defined by the self-help program. A defendant may voluntarily participate in self-help
+9 programs.
+10 (8) (a) Chemical dependency treatment must be ordered for a first-time or second-time offender
+11 convicted of a violation of driving under the influence, including 61-8-1002, an offense that meets the definition
+12 of aggravated driving under the influence in 61-8-1001, or a similar offense under previous laws of this state or
+13 the laws of another state upon a finding of moderate or severe alcohol or drug use disorder made by a licensed
+14 addiction counselor pursuant to diagnosis and patient placement rules adopted by the department of public
+15 health and human services.
+16 (b) If treatment is ordered under subsection (8)(a) for a first-time offender, the offender may not
+17 also be required to attend a chemical dependency education course.
+18 (9) (a) On a second or subsequent conviction, the treatment program provided for in subsection (5)
+19 must be followed by monthly monitoring for a period of at least 1 year from the date of admission to the
+20 program.
+21 (b) If a defendant fails to comply with the monitoring program imposed under subsection (9)(a), the
+22 court shall revoke the suspended sentence, if any, impose any remaining portion of the suspended sentence,
+23 and may include additional monthly monitoring for up to an additional 1 year.
+24 (10) Notwithstanding 46-18-201(2), whenever a judge suspends a sentence imposed under 61-8-
+25 1007 and orders the person to complete chemical dependency treatment under this section, the judge retains
+26 jurisdiction to impose any suspended sentence for up to 1 year."
+27 - END -
+- 14 - Authorized Print Version – ****
