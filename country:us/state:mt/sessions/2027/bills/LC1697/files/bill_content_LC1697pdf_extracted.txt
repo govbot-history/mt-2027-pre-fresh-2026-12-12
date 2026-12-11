@@ -1,0 +1,129 @@
+Title: 
+Official Title: 
+Source: versions - LC1697.pdf
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+70th Legislature 2027 LC1697.1
+1 _____________ BILL NO. _____________
+2 INTRODUCED BY _________________________________________________
+3
+4 A BILL FOR AN ACT ENTITLED: “AN ACT PROVIDING FOR MISDEMEANOR PROBATION/PRETRIAL
+5 SERVICE OFFICER MEMBERSHIP IN THE GAME WARDENS' AND PEACE OFFICERS' RETIREMENT
+6 SYSTEM; AMENDING SECTIONS 19-8-101, 19-8-301, AND 19-8-302, MCA; AND PROVIDING AN
+7 EFFECTIVE DATE.”
+8
+9 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF MONTANA:
+10
+11 Section 1. Section 19-8-101, MCA, is amended to read:
+12 "19-8-101. Definitions. Unless the context requires otherwise, the following definitions apply in this
+13 chapter:
+14 (1) (a) "Compensation" means remuneration paid from funds controlled by an employer in payment
+15 for the member's services or for time during which the member is excused from work because the member has
+16 taken compensatory leave, sick leave, annual leave, banked holiday time, or a leave of absence before any
+17 pretax deductions allowed by state or federal law are made.
+18 (b) Compensation does not include:
+19 (i) per diems, maintenance, allowances, and expenses; or
+20 (ii) bonuses provided after July 1, 2013, that are one-time or temporary payments in addition to
+21 and not considered part of base pay.
+22 (2) "Game warden" means a state fish and game warden hired by the department of fish, wildlife,
+23 and parks and includes all warden supervisory personnel whose salaries or compensation is paid out of the
+24 department of fish, wildlife, and parks money.
+25 (3) (a) "Highest average compensation" means:
+26 (i) for members hired prior to July 1, 2011, the highest average monthly compensation during any
+27 36 consecutive months of membership service;
+28 (ii) for members hired on or after July 1, 2011, the highest average monthly compensation during
+- 1 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1697.1
+1 any 60 consecutive months of membership service; or
+2 (iii) in the event a member has not served the minimum specified period of membership service,
+3 the total compensation earned divided by the number of months of service.
+4 (b) Lump-sum payments for compensatory leave, sick leave, annual leave, and banked holiday
+5 time paid to the member upon termination of employment may be used in the calculation of a retirement benefit
+6 only to the extent that they are used to replace, on a month-for-month basis, the normal compensation for a
+7 month or months included in the calculation of the highest average compensation. A lump-sum payment may
+8 not be added to a single month's compensation.
+9 (c) Excess earnings limits must be applied to the calculation of the highest average compensation
+10 pursuant to 19-2-1005(2).
+11 (4) (a) "Misdemeanor probation/pretrial service officer" means a publicly employed public safety
+12 officer who regularly performs the following functions as part of their work assignment:
+13 (i) gathers information about pretrial defendants or misdemeanants through interviews and
+14 records checks;
+15 (ii) reports information regarding pretrial defendants or misdemeanants to a judge so the judge
+16 can determine the propriety of pretrial supervision, detainment, or sentence revocation;
+17 (iii) monitors pretrial defendants' or misdemeanants' compliance with court-ordered pretrial release
+18 or misdemeanor probation conditions;
+19 (iv) provides information and resources to pretrial defendants or misdemeanants to help prevent
+20 violations of court-ordered conditions; and
+21 (v) reports violations of court-ordered conditions to the court.
+22 (b) The term does not include an individual on a private contract with a local government.
+23 (4) (5) "Motor carrier officer" means an employee of the department of transportation designated or
+24 appointed as a peace officer pursuant to 61-10-154 or 61-12-201.
+25 (5) (6) "Peace officer" or "state peace officer" means a person who by virtue of the person's
+26 employment with the state is vested by law with a duty to maintain public order or make arrests for offenses
+27 while acting within the scope of the person's authority or who is charged with specific law enforcement
+28 responsibilities on behalf of the state."
+- 2 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1697.1
+1
+2 Section 2. Section 19-8-301, MCA, is amended to read:
+3 "19-8-301. Membership -- inactive vested members -- inactive nonvested members. (1) Except
+4 as provided in 19-8-302, the following state peace officers must be covered under the game wardens' and
+5 peace officers' retirement system and, beginning on the first day of employment, must become and shall remain
+6 active members for as long as they are employed as peace officers:
+7 (a) game wardens who are assigned to law enforcement in the department of fish, wildlife, and
+8 parks;
+9 (b) motor carrier officers employed by the department of transportation;
+10 (c) campus security officers employed by the university system;
+11 (d) wardens and deputy wardens employed by the department of corrections;
+12 (e) corrections officers employed by the department of corrections;
+13 (f) probation and parole officers employed by the department of corrections;
+14 (g) stock inspectors and detectives employed by the department of livestock; and
+15 (h) drill instructors employed by the department of corrections; and
+16 (i) misdemeanor probation/pretrial service officers employed by a local government, except as
+17 provided in subsection (2).
+18 (2) A misdemeanor probation/pretrial service officer who was a member of the public employees'
+19 retirement system on [the effective date of this act] may remain in the public employees' retirement system or
+20 elect to become a member of the game wardens' and peace officers' retirement system by filing a written
+21 election with the board before May 1, 2028.
+22 (2) (3) (a) An inactive member with at least 5 years of membership service is an inactive vested
+23 member and retains the right to purchase service credit and to receive a retirement benefit under the provisions
+24 of this chapter.
+25 (b) If an inactive vested member chooses to take a lump-sum payment rather than a retirement
+26 benefit, the lump-sum payment consists of only the member's accumulated contributions and not the
+27 employer's contributions.
+28 (3) (4) (a) An inactive member with less than 5 years of membership service is an inactive nonvested
+- 3 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1697.1
+1 member and is not eligible for any benefits from the retirement system.
+2 (b) An inactive nonvested member is eligible only for a refund of the member's accumulated
+3 contributions."
+4
+5 Section 3. Section 19-8-302, MCA, is amended to read:
+6 "19-8-302. Public employees' retirement system -- transfer of membership. (1) Except as
+7 provided in subsection (3), an eligible peace officer shall become a member of the game wardens' and peace
+8 officers' retirement system on the first day of service.
+9 (2) A person who is a member of the game wardens' and peace officers' retirement system
+10 assigned to law enforcement who transfers to a position involving duties other than law enforcement within the
+11 same state agency may retain membership in the game wardens' and peace officers' retirement system by
+12 filing a written election with the board no later than 90 days after transfer to the new position.
+13 (3) (a) A person who is a member of the public employees' retirement system who transfers to a
+14 position covered by the game wardens' and peace officers' retirement system may elect to become a member
+15 of the retirement system or may continue membership in the public employees' retirement system by filing a
+16 written election with the board no later than 90 days after transfer to the new position.
+17 (b) After July 1, 2027, a misdemeanor probation/pretrial service officer is not eligible to become a
+18 member of the public employees' retirement system and the provisions of the public employees' retirement
+19 system do not apply to misdemeanor probation/pretrial service officers, except as provided in subsection (2).
+20 (4) Failure to make an election as provided in subsection (3) is considered an election to remain in
+21 the public employees' retirement system."
+22
+23 NEW SECTION. Section 4. Effective date. [This act] is effective July 1, 2027.
+24 - END -
+- 4 - Authorized Print Version – ****

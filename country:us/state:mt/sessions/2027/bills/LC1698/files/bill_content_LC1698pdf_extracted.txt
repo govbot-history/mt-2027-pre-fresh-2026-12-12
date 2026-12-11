@@ -1,0 +1,88 @@
+Title: 
+Official Title: 
+Source: versions - LC1698.pdf
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+70th Legislature 2027 LC1698.1
+1 _____________ BILL NO. _____________
+2 INTRODUCED BY _________________________________________________
+3
+4 A BILL FOR AN ACT ENTITLED: “AN ACT AUTHORIZING COUNTIES TO CHARGE FOR SERVICES FROM
+5 A COUNTY WATER SYSTEM OR A COUNTY SEWER SYSTEM; PROVIDING FOR THE COLLECTION OF
+6 SERVICE CHARGES; AUTHORIZING THE ASSESSMENT OF ARREARAGES AS A TAX; AND
+7 AUTHORIZING A COUNTY TO BRING SUIT TO COLLECT ARREARAGES.”
+8
+9 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF MONTANA:
+10
+11 NEW SECTION. Section 1. Authority to charge for services from county water system or
+12 county sewer system. (1) The board of county commissioners operating a water system or sewer system in a
+13 district formed under this chapter may fix and establish, by ordinance or resolution, and collect rates, rentals,
+14 and charges for the services, facilities, and benefits directly or indirectly afforded by the system, taking into
+15 account services provided and benefits received.
+16 (2) Sewer charges authorized under this section must take into consideration the quantity of
+17 sewage produced and its concentration and water pollution qualities in general and the cost of disposal of
+18 sewage and storm waters. The charges may be fixed on the basis of water consumption or any other equitable
+19 basis the board of county commissioners considers appropriate. The rates for charges may be fixed in advance
+20 or otherwise and must be uniform for similar services in all parts of the district. If the board of county
+21 commissioners determines that the sewage treatment or storm water disposal prevents the pollution of sources
+22 of the water supply, the sewer charges may be established as a surcharge on the water bills of water
+23 consumers or on any other equitable basis of measuring the use and benefits of the facilities and services.
+24 (3) An original charge for the connecting sewerline between the lot line and the sewer main may
+25 be assessed when the connecting sewerline is installed.
+26 (4) The water and sewer rates, charges, or rentals authorized under this section must be equitable
+27 as nearly as possible in proportion to the services and benefits rendered.
+28 (5) The rates and charges established for the services and facilities afforded by this system
+- 1 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1698.1
+1 pursuant to this section must be sufficient in each year to provide income and revenue adequate for the:
+2 (a) payment of the reasonable expenses of operation and maintenance;
+3 (b) payment of the sums required to be paid into the sinking fund;
+4 (c) accumulation of reserves;
+5 (d) payment of rates, fees, and charges levied by a regional authority established pursuant to Title
+6 75, chapter 6, part 3; and
+7 (e) payment of expenditures for depreciation and replacement of the system as determined
+8 necessary by the board of county commissioners or as covenanted in the ordinances and resolutions
+9 authorizing the outstanding bonds.
+10 (6) The board of county commissioners may change and readjust from time to time the rates and
+11 charges, provided the aggregate of the rates and charges must always be sufficient to meet the requirements in
+12 subsection (5).
+13 (7) To use the system, a person, firm, or corporation shall pay the full and established rate for the
+14 service. In the event of nonpayment of charges for either water or sewer service and benefits to any premises,
+15 the board of county commissioners may direct the supply of water or provision of sewer service to the premises
+16 to be discontinued until the charges are paid. The service may not be reestablished unless the person, firm, or
+17 corporation has paid in full the amount past due, any interest or penalty on the past-due amount, and any
+18 required reestablishment deposit.
+19 (8) The county treasurer shall collect charges under this section.
+20 (9) On or before July 7 of each year, the county treasurer or county clerk shall give notice to the
+21 owners of all lots or parcels of real estate to which sewer or water service has been furnished prior to July 1 by
+22 the county and the county has established charges pursuant to this section. The notice must specify the
+23 assessment owing and in arrears at the time of giving notice. The notice must be in writing and must state the
+24 amount of arrearage, including any penalty and interest assessed pursuant to the provisions of the county
+25 ordinance, and that unless the amount is paid within 30 days of the notice, the amount will be levied as a tax
+26 against the lot or parcel of real estate to which sewer or water service was furnished and for which payment is
+27 delinquent. The notice must also state that the county may by suit collect past-due assessments, interest, and
+28 penalties as a debt owing the county in any court of competent jurisdiction. The notice may be delivered to the
+- 2 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1698.1
+1 owner personally or by letter addressed to the owner at the post-office address of the owner as shown in the
+2 property tax records maintained by the department of revenue.
+3 (10) At the time that the annual tax levy is certified by the county clerk, the county treasurer or
+4 county clerk shall certify and file with the department of revenue a list of all lots or parcels of real estate, giving
+5 the legal description of the lot or parcel, to the owners of which notices of arrearage in payments were given
+6 and which arrearage remains unpaid and stating the amount of the arrearage, including any penalty and
+7 interest. The department of revenue shall insert the amount as a tax against the lot or parcel of real estate.
+8 (11) The county may, in addition to pursuing the collection of assessments in the same manner as a
+9 tax, bring suit in any court of competent jurisdiction to collect the amount due and owing, including penalties
+10 and interest, as a debt owing the county.
+11
+12 NEW SECTION. Section 2. Codification instruction. [Section 1] is intended to be codified as an
+13 integral part of Title 7, chapter 12, part 23, and the provisions of Title 7, chapter 12, part 23, apply to [section 1].
+14 - END -
+- 3 - Authorized Print Version – ****

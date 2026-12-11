@@ -1,0 +1,27 @@
+Title: 
+Official Title: 
+Source: versions - LC0689.pdf
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+70th Legislature 2027 LC 0689
+1 _____________ BILL NO. _____________
+2 INTRODUCED BY _________________________________________________
+(Primary Sponsor)
+3
+4 A BILL FOR AN ACT ENTITLED: “AN ACT REPEALING THE 2-YEAR BAN ON LOBBYING FOR PUBLIC
+5 EMPLOYEES; REPEALING SECTION 5-7-310, MCA; AND PROVIDING AN IMMEDIATE EFFECTIVE DATE.”
+6
+7 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF MONTANA:
+8
+9 NEW SECTION. Section 1. Repealer. The following section of the Montana Code Annotated is
+10 repealed:
+11 5-7-310. Prohibition of lobbying by former government personnel.
+12
+13 NEW SECTION. Section 2. Effective date. [This act] is effective on passage and approval.
+14 - END -
+- 1 - LC 689
