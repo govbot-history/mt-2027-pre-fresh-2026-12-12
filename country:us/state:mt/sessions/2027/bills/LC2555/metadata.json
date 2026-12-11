@@ -1,7 +1,7 @@
 {
   "legislative_session": "2027",
   "identifier": "LC2555",
-  "title": "Generally revise reserve and auxiliary officer laws",
+  "title": "Generally revise reserve officer laws",
   "from_organization": "~{\"classification\": \"legislature\"}",
   "classification": [
     "bill"
@@ -27,6 +27,16 @@
       "_processing": {
         "log_file_created": "2026-12-04T14:32:46Z"
       }
+    },
+    {
+      "description": "(LC) Draft in Legal Review",
+      "date": "2026-12-11T22:39:48+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-11T23:36:34Z"
+      }
     }
   ],
   "sponsorships": [],
@@ -51,7 +61,7 @@
     "division_id": "ocd-division/country:us/state:mt"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-04T14:32:46Z",
+    "logs_latest_update": "2026-12-11T23:36:34Z",
     "text_extraction_latest_update": "2026-12-11T05:38:44.466203Z"
   }
 }

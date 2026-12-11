@@ -1,12 +1,15 @@
 {
   "legislative_session": "2027",
   "identifier": "LC2486",
-  "title": "Generally revise property tax",
+  "title": "Revise eligibility for homestead reduced tax rate",
   "from_organization": "~{\"classification\": \"legislature\"}",
   "classification": [
     "bill"
   ],
   "subject": [
+    "Revenue, Local",
+    "Revenue, State",
+    "Rule Making",
     "Taxation",
     "Taxation--Property"
   ],

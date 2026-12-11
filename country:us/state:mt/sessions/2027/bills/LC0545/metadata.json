@@ -1,7 +1,7 @@
 {
   "legislative_session": "2027",
   "identifier": "LC0545",
-  "title": "Student safety and educator misconduct reporting act",
+  "title": "Revise laws regarding reporting of educator misconduct",
   "from_organization": "~{\"classification\": \"legislature\"}",
   "classification": [
     "bill"
@@ -12,6 +12,7 @@
     "Education - Teachers",
     "Information Technology",
     "Law Enforcement",
+    "Rule Making",
     "Safety"
   ],
   "abstracts": [],
@@ -30,6 +31,16 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-11-28T06:43:36Z"
+      }
+    },
+    {
+      "description": "(LC) Draft in Legal Review",
+      "date": "2026-12-11T22:16:23+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-11T23:36:34Z"
       }
     }
   ],
@@ -55,7 +66,7 @@
     "division_id": "ocd-division/country:us/state:mt"
   },
   "_processing": {
-    "logs_latest_update": "2026-11-28T06:43:36Z",
+    "logs_latest_update": "2026-12-11T23:36:34Z",
     "text_extraction_latest_update": "2026-12-11T05:38:44.410499Z"
   }
 }
